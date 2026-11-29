@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-11-28T23:01:02.983Z",
+  "actualizado": "2026-11-29T04:08:45.087Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511",
+      "sitio": "El Destape",
+      "titulo": "El viceministro Daza dio la pista",
+      "url": "https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511",
+      "detectado": "2026-11-29T04:08:44.434Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/fracaso-tecnico-milei-amenaza-bullrich-cierre-ano-perdido-modelo-agoniza-202611290511",
+      "sitio": "El Destape",
+      "titulo": "El fracaso técnico de Milei y el cierre de un año perdido para un modelo que agoniza",
+      "url": "https://www.eldestapeweb.com/politica/fracaso-tecnico-milei-amenaza-bullrich-cierre-ano-perdido-modelo-agoniza-202611290511",
+      "detectado": "2026-11-29T04:08:44.434Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/opinion/mercados-cuento-buena-pipa-202611290511",
+      "sitio": "El Destape",
+      "titulo": "Los mercados y el cuento de la buena pipa",
+      "url": "https://www.eldestapeweb.com/opinion/mercados-cuento-buena-pipa-202611290511",
+      "detectado": "2026-11-29T04:08:44.434Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "sitio": "El Destape",
+      "titulo": "Por Claudio Scaletta",
+      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "detectado": "2026-11-29T04:08:44.434Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/elecciones-en-espana",
+      "sitio": "El Destape",
+      "titulo": "Elecciones en España",
+      "url": "https://www.eldestapeweb.com/tag/elecciones-en-espana",
+      "detectado": "2026-11-29T04:08:44.434Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/recesion-golpea-bolsillos-trabajadores-desnuda-dogmas-milei-caputo-20261128184724",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "El Coro del Consejo celebra 35 años de música",
       "url": "https://www.cpba.com.ar/noticias/item/16039-el-coro-del-consejo-celebra-35-anos-de-musica",
       "detectado": "2026-11-25T01:40:22.769Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/vaca-muerta-litio-exportan-economia-no-arranca-esta-pasando-dolares-industria-20261124191449",
-      "sitio": "El Destape",
-      "titulo": "La recesión avanza",
-      "url": "https://www.eldestapeweb.com/economia/vaca-muerta-litio-exportan-economia-no-arranca-esta-pasando-dolares-industria-20261124191449",
-      "detectado": "2026-11-25T01:40:24.673Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/reservas-bcra-cayeron-usd-618-millones-dolar-mayorista-cerro-record-1-593-2026112419954",
-      "sitio": "El Destape",
-      "titulo": "La crisis financiera y la suba del dólar hacen caer las reservas internacionales del BCRA",
-      "url": "https://www.eldestapeweb.com/economia/reservas-bcra-cayeron-usd-618-millones-dolar-mayorista-cerro-record-1-593-2026112419954",
-      "detectado": "2026-11-25T01:40:24.673Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/jugada-menem-dejo-afuera-ley-malvinas-salida-anticipada-bullrich-medio-interna-oficialista-20261124164135",
-      "sitio": "El Destape",
-      "titulo": "Menem retiró la ley de Caputo, Bullrich se fue antes y el Gobierno es un polvorín",
-      "url": "https://www.eldestapeweb.com/politica/jugada-menem-dejo-afuera-ley-malvinas-salida-anticipada-bullrich-medio-interna-oficialista-20261124164135",
-      "detectado": "2026-11-25T01:40:24.673Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/f-u-t-u-r-o-suma-cuestionamientos-empresariales-y-pedidos-de-revision/",
-      "sitio": "Ignacio Online",
-      "titulo": "F.U.T.U.R.O. suma cuestionamientos empresariales y pedidos de revisión",
-      "url": "https://www.ignacioonline.com.ar/f-u-t-u-r-o-suma-cuestionamientos-empresariales-y-pedidos-de-revision/",
-      "detectado": "2026-11-24T16:33:55.081Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/rubrica-de-libros-de-sueldos-en-caba-plazo-hasta-el-31-de-diciembre-para-regularizar-periodos-pendientes/",
-      "sitio": "Ignacio Online",
-      "titulo": "Rúbrica de libros de sueldos en CABA: plazo hasta el 31 de diciembre para regularizar períodos pendientes",
-      "url": "https://www.ignacioonline.com.ar/rubrica-de-libros-de-sueldos-en-caba-plazo-hasta-el-31-de-diciembre-para-regularizar-periodos-pendientes/",
-      "detectado": "2026-11-24T16:33:55.081Z"
     }
   ]
 }
