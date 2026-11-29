@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-11-29T14:38:32.992Z",
+  "actualizado": "2026-11-29T23:24:27.062Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-vivo-resultados-minuto-minuto-ultimas-noticias-domingo-29-noviembre-202611299012",
+      "sitio": "El Destape",
+      "titulo": "El PP ganó y Feijóo podrá gobernar España con el apoyo de la ultraderecha de Vox",
+      "url": "https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-vivo-resultados-minuto-minuto-ultimas-noticias-domingo-29-noviembre-202611299012",
+      "detectado": "2026-11-29T23:24:26.512Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/obras-sociales-borde-quiebra-alerta-cgt-no-descartan-paro-visibilizar-problema-20261129181514",
+      "sitio": "El Destape",
+      "titulo": "Crisis de las obras sociales: la CGT pide explicaciones por los fondos y reclama cambios",
+      "url": "https://www.eldestapeweb.com/politica/obras-sociales-borde-quiebra-alerta-cgt-no-descartan-paro-visibilizar-problema-20261129181514",
+      "detectado": "2026-11-29T23:24:26.513Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/gino-viglianco",
+      "sitio": "El Destape",
+      "titulo": "Por Gino Viglianco",
+      "url": "https://www.eldestapeweb.com/perfil/gino-viglianco",
+      "detectado": "2026-11-29T23:24:26.513Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "sitio": "El Destape",
+      "titulo": "Seguimiento Minuto A Minuto",
+      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "detectado": "2026-11-29T23:24:26.513Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042",
+      "sitio": "El Destape",
+      "titulo": "Milei felicitó al PP y a Vox por su triunfo en las elecciones de España",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042",
+      "detectado": "2026-11-29T23:24:26.513Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "El dólar cripto bordea los $ 1.800 y el oficial marca un nuevo récord",
       "url": "https://www.eldestapeweb.com/economia/precio-del-dolar-hoy-y-dolar-blue-hoy-en-vivo-cual-es-su-cotizacion-este-miercoles-25-de-noviembre-202611253013",
       "detectado": "2026-11-25T16:16:44.355Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/hablo-caputo-riesgo-pais-disparo-cuanto-subio-par-minutos-cuanto-subio-ano-20261125102432",
-      "sitio": "El Destape",
-      "titulo": "Habló Caputo y se volvió a disparar el riesgo país: ya está en 1.130 puntos",
-      "url": "https://www.eldestapeweb.com/economia/hablo-caputo-riesgo-pais-disparo-cuanto-subio-par-minutos-cuanto-subio-ano-20261125102432",
-      "detectado": "2026-11-25T16:16:44.355Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-arranca-semana-clave-futuro-paso-elecciones-2027-2026112563425",
-      "sitio": "El Destape",
-      "titulo": "Ludopatía: acuerdan que el proyecto se trate en recinto",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-arranca-semana-clave-futuro-paso-elecciones-2027-2026112563425",
-      "detectado": "2026-11-25T16:16:44.355Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/caputo-nego-recesion-justifico-suba-dolar-arbitrario-2026112592639",
-      "sitio": "El Destape",
-      "titulo": "Economía en retroceso",
-      "url": "https://www.eldestapeweb.com/economia/caputo-nego-recesion-justifico-suba-dolar-arbitrario-2026112592639",
-      "detectado": "2026-11-25T16:16:44.355Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/encuestas-milei-pierde-indecisos-vuelcan-kicillof-balotaje-202611250548",
-      "sitio": "El Destape",
-      "titulo": "Encuestas: Milei pierde a los indecisos que se vuelcan por Kicillof en un balotaje",
-      "url": "https://www.eldestapeweb.com/politica/encuestas-milei-pierde-indecisos-vuelcan-kicillof-balotaje-202611250548",
-      "detectado": "2026-11-25T16:16:44.355Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16039-el-coro-del-consejo-celebra-35-anos-de-musica",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "El Coro del Consejo celebra 35 años de música",
-      "url": "https://www.cpba.com.ar/noticias/item/16039-el-coro-del-consejo-celebra-35-anos-de-musica",
-      "detectado": "2026-11-25T01:40:22.769Z"
     }
   ]
 }
