@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-11-29T23:24:27.062Z",
+  "actualizado": "2026-11-30T04:43:01.381Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/energia-aporto-usd-6-000-millones-2025-argentina-pais-region-recorto-crecimiento-202611300540",
+      "sitio": "El Destape",
+      "titulo": "Argentina, el país de la región que más recortó su crecimiento pese al boom energético",
+      "url": "https://www.eldestapeweb.com/economia/energia-aporto-usd-6-000-millones-2025-argentina-pais-region-recorto-crecimiento-202611300540",
+      "detectado": "2026-11-30T04:43:00.804Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "sitio": "El Destape",
+      "titulo": "Por Eugenia Rodríguez",
+      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "detectado": "2026-11-30T04:43:00.804Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-quien-alberto-nunez-feijoo-gallego-austero-acerca-ultraderecha-llegar-moncloa-202611299012",
+      "sitio": "El Destape",
+      "titulo": "Eleccones en España",
+      "url": "https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-quien-alberto-nunez-feijoo-gallego-austero-acerca-ultraderecha-llegar-moncloa-202611299012",
+      "detectado": "2026-11-30T04:43:00.804Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/gabriel-santana",
+      "sitio": "El Destape",
+      "titulo": "Por Gabriel Santana",
+      "url": "https://www.eldestapeweb.com/perfil/gabriel-santana",
+      "detectado": "2026-11-30T04:43:00.804Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/agn-confirmo-envio-20-oro-banco-central-londres-reavivo-debate-riesgo-embargo-202611300541",
+      "sitio": "El Destape",
+      "titulo": "¿Riesgo de embargo? La advertencia de los expertos sobre el oro del BCRA en Londres",
+      "url": "https://www.eldestapeweb.com/economia/agn-confirmo-envio-20-oro-banco-central-londres-reavivo-debate-riesgo-embargo-202611300541",
+      "detectado": "2026-11-30T04:43:00.804Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/internacionales/elecciones-espana-2026-vivo-resultados-minuto-minuto-ultimas-noticias-domingo-29-noviembre-202611299012",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "Valor Suma Fija ART Noviembre 2026 para ambos regímenes. Disposición 11/2026",
       "url": "https://contadoresenred.com/valor-suma-fija-art-noviembre-2026-para-ambos-regimenes-disposicion-11-2026/",
       "detectado": "2026-11-25T16:16:37.055Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/que-cambia-para-las-cooperativas-y-como-deben-acreditar-su-condicion-mipyme/",
-      "sitio": "Contadores en Red",
-      "titulo": "FAL. Qué cambia para las cooperativas y cómo deben acreditar su condición MiPyME",
-      "url": "https://contadoresenred.com/que-cambia-para-las-cooperativas-y-como-deben-acreditar-su-condicion-mipyme/",
-      "detectado": "2026-11-25T16:16:37.055Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2643-riesgos-trabajo-cuota-noviembre-2026.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Riesgos del Trabajo - La Cuota Fija aumenta a $ 2.010 en Noviembre 2026 (vencimiento Diciembre)",
-      "url": "https://jorgevega.com.ar/laboral/2643-riesgos-trabajo-cuota-noviembre-2026.html",
-      "detectado": "2026-11-25T16:16:38.002Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2642-arca-rg-5928-26-fal-las-cooperativas-deberan-tramitar-el-certificado-mipyme-para-su-caracterizacion.html",
-      "sitio": "Jorge Vega",
-      "titulo": "ARCA - RG 5928/26 - FAL: Las Cooperativas deberán tramitar el Certificado MiPyME para su caracterización",
-      "url": "https://jorgevega.com.ar/laboral/2642-arca-rg-5928-26-fal-las-cooperativas-deberan-tramitar-el-certificado-mipyme-para-su-caracterizacion.html",
-      "detectado": "2026-11-25T16:16:38.002Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-arca-modifica-los-requisitos-para-cooperativas-y-entidades-sin-fines-de-lucro/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: ARCA modifica los requisitos para cooperativas y entidades sin fines de lucro",
-      "url": "https://www.ignacioonline.com.ar/fal-arca-modifica-los-requisitos-para-cooperativas-y-entidades-sin-fines-de-lucro/",
-      "detectado": "2026-11-25T16:16:38.941Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/precio-del-dolar-hoy-y-dolar-blue-hoy-en-vivo-cual-es-su-cotizacion-este-miercoles-25-de-noviembre-202611253013",
-      "sitio": "El Destape",
-      "titulo": "El dólar cripto bordea los $ 1.800 y el oficial marca un nuevo récord",
-      "url": "https://www.eldestapeweb.com/economia/precio-del-dolar-hoy-y-dolar-blue-hoy-en-vivo-cual-es-su-cotizacion-este-miercoles-25-de-noviembre-202611253013",
-      "detectado": "2026-11-25T16:16:44.355Z"
     }
   ]
 }
