@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-11-30T17:33:14.378Z",
+  "actualizado": "2026-12-01T07:58:14.120Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/asignaciones-familiares-diciembre-2026-anses-oficializo-un-aumento-del-217-y-nuevos-topes/",
+      "sitio": "Ignacio Online",
+      "titulo": "Asignaciones familiares diciembre 2026: ANSES oficializó un aumento del 2,17% y nuevos topes",
+      "url": "https://www.ignacioonline.com.ar/asignaciones-familiares-diciembre-2026-anses-oficializo-un-aumento-del-217-y-nuevos-topes/",
+      "detectado": "2026-12-01T07:58:08.090Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/gobierno-intervino-dolar-todos-mercados-le-disparo-tasa-2026113019424",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno intervino el dólar en todos los mercados y se le disparó la tasa",
+      "url": "https://www.eldestapeweb.com/economia/gobierno-intervino-dolar-todos-mercados-le-disparo-tasa-2026113019424",
+      "detectado": "2026-12-01T07:58:13.379Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Alonso",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "detectado": "2026-12-01T07:58:13.379Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-acelera-ongs-exponen-mundo-hay-detras-sanciones-ley-malvinas-20261130225416",
+      "sitio": "El Destape",
+      "titulo": "Milei acelera contra las ONGs que lo exponen ante el mundo",
+      "url": "https://www.eldestapeweb.com/politica/milei-acelera-ongs-exponen-mundo-hay-detras-sanciones-ley-malvinas-20261130225416",
+      "detectado": "2026-12-01T07:58:13.379Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/noelia-barral-grigera",
+      "sitio": "El Destape",
+      "titulo": "Por Noelia Barral Grigera",
+      "url": "https://www.eldestapeweb.com/perfil/noelia-barral-grigera",
+      "detectado": "2026-12-01T07:58:13.379Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/resolucion-ministerio-salud-nacion-dejaria-medicamentos-gratuitos-miles-pacientes-cobertura-2026113017328",
+      "sitio": "El Destape",
+      "titulo": "Exclusivo: una resolución dejaría sin medicamentos a miles de pacientes sin cobertura",
+      "url": "https://www.eldestapeweb.com/sociedad/resolucion-ministerio-salud-nacion-dejaria-medicamentos-gratuitos-miles-pacientes-cobertura-2026113017328",
+      "detectado": "2026-12-01T07:58:13.379Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/arca-prorroga-de-solvencia-aduanera-hasta-el-18-de-diciembre/",
       "sitio": "Ignacio Online",
@@ -174,13 +216,6 @@
       "sitio": "El Destape",
       "titulo": "Los pasivos remunerados del BCRA alcanzaron el récord de 6 billones de pesos",
       "url": "https://www.eldestapeweb.com/economia/pasivos-remunerados-bcra-alcanzaron-record-6-billones-pesos-20261128161046",
-      "detectado": "2026-11-28T23:01:02.327Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Alonso",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
       "detectado": "2026-11-28T23:01:02.327Z"
     },
     {
@@ -385,41 +420,6 @@
       "titulo": "Milei se vuelve a mostrar con Caputo en medio de rumores de renuncia",
       "url": "https://www.eldestapeweb.com/politica/milei-vuelve-mostrar-caputo-medio-rumores-renuncia-20261126151153",
       "detectado": "2026-11-27T01:11:49.256Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/srt-la-suma-fija-del-ffep-sera-de-2-010-para-noviembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "SRT: la suma fija del FFEP será de $2.010 para noviembre 2026",
-      "url": "https://www.ignacioonline.com.ar/srt-la-suma-fija-del-ffep-sera-de-2-010-para-noviembre-2026/",
-      "detectado": "2026-11-26T15:53:21.042Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/corrida-cambiaria-posible-derrota-milei-estados-unidos-lanzaron-alerta-descuentan-este-resultado-elecciones-2027-20261126111842",
-      "sitio": "El Destape",
-      "titulo": "El JP Morgan afirma que los bonos ya anticipan un 50% de chances de derrota de Milei",
-      "url": "https://www.eldestapeweb.com/economia/corrida-cambiaria-posible-derrota-milei-estados-unidos-lanzaron-alerta-descuentan-este-resultado-elecciones-2027-20261126111842",
-      "detectado": "2026-11-26T15:53:25.052Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-arranca-semana-clave-futuro-paso-elecciones-2027-2026112651552",
-      "sitio": "El Destape",
-      "titulo": "El Senado debate la suspensión de las PASO y modificó el temario de la sesión",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-arranca-semana-clave-futuro-paso-elecciones-2027-2026112651552",
-      "detectado": "2026-11-26T15:53:25.052Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/nueva-marcha-universitaria-corre-riesgo-presupuesto-convocan-urgente-medida-fuerza-20261126121846",
-      "sitio": "El Destape",
-      "titulo": "Corre riesgo el presupuesto universitario y convocan a marcha urgente al Congreso",
-      "url": "https://www.eldestapeweb.com/politica/nueva-marcha-universitaria-corre-riesgo-presupuesto-convocan-urgente-medida-fuerza-20261126121846",
-      "detectado": "2026-11-26T15:53:25.052Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/gobierno-emite-deuda-182-000-millones-pagos-transporte-obra-publica-2026112685157",
-      "sitio": "El Destape",
-      "titulo": "Milei emite deuda por $182.000 millones para pagos en transporte y obra pública",
-      "url": "https://www.eldestapeweb.com/economia/gobierno-emite-deuda-182-000-millones-pagos-transporte-obra-publica-2026112685157",
-      "detectado": "2026-11-26T15:53:25.052Z"
     }
   ]
 }
