@@ -1,6 +1,160 @@
 {
-  "actualizado": "2026-12-02T09:34:47.630Z",
+  "actualizado": "2026-12-03T13:57:14.648Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/buenos-aires-nuevos-controles-y-reportes-de-operaciones-inmobiliarias-ante-la-uif/",
+      "sitio": "Contadores en Red",
+      "titulo": "Buenos Aires: nuevos controles y reportes de operaciones inmobiliarias ante la UIF",
+      "url": "https://contadoresenred.com/buenos-aires-nuevos-controles-y-reportes-de-operaciones-inmobiliarias-ante-la-uif/",
+      "detectado": "2026-12-03T13:57:06.040Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/transparencia-fiscal-crean-el-agente-de-calculo-para-medir-el-impacto-de-los-impuestos-en-los-precios/",
+      "sitio": "Contadores en Red",
+      "titulo": "Transparencia Fiscal: crean el “Agente de Cálculo” para medir el impacto de los impuestos en los precios",
+      "url": "https://contadoresenred.com/transparencia-fiscal-crean-el-agente-de-calculo-para-medir-el-impacto-de-los-impuestos-en-los-precios/",
+      "detectado": "2026-12-03T13:57:06.040Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/convenio-internacional-sobre-seguridad-social-entra-en-vigor-argentina-canada/",
+      "sitio": "Contadores en Red",
+      "titulo": "Convenio internacional sobre Seguridad Social: entra en vigor Argentina – Canadá",
+      "url": "https://contadoresenred.com/convenio-internacional-sobre-seguridad-social-entra-en-vigor-argentina-canada/",
+      "detectado": "2026-12-03T13:57:06.040Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/buenos-aires-nueva-tasa-para-apelar-ante-el-tribunal-fiscal-ley-15-713/",
+      "sitio": "Contadores en Red",
+      "titulo": "Buenos Aires: nueva tasa para apelar ante el Tribunal Fiscal. Ley 15.713",
+      "url": "https://contadoresenred.com/buenos-aires-nueva-tasa-para-apelar-ante-el-tribunal-fiscal-ley-15-713/",
+      "detectado": "2026-12-03T13:57:06.040Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/facturas-y-remitos-nuevos-requisitos-para-la-venta-de-semillas/",
+      "sitio": "Contadores en Red",
+      "titulo": "Facturas y remitos. Nuevos requisitos para la venta de semillas.",
+      "url": "https://contadoresenred.com/facturas-y-remitos-nuevos-requisitos-para-la-venta-de-semillas/",
+      "detectado": "2026-12-03T13:57:06.040Z"
+    },
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/814-aguinaldo-sac-diciembre-2026.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Aguinaldo diciembre 2026: cómo calcularlo, plazos de pago y guía práctica de liquidación",
+      "url": "https://jorgevega.com.ar/laboral/814-aguinaldo-sac-diciembre-2026.html",
+      "detectado": "2026-12-03T13:57:06.800Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/utedyc-gimnasios-nuevas-escalas-salariales-de-noviembre-y-diciembre-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "UTEDYC Gimnasios: nuevas escalas salariales de noviembre y diciembre 2026",
+      "url": "https://www.ignacioonline.com.ar/utedyc-gimnasios-nuevas-escalas-salariales-de-noviembre-y-diciembre-2026/",
+      "detectado": "2026-12-03T13:57:07.942Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-turismo-aumento-del-57-y-suma-de-50-000-para-el-cct-547-08/",
+      "sitio": "Ignacio Online",
+      "titulo": "Empleados de Comercio Turismo: aumento del 5,7% y suma de $50.000 para el CCT 547/08",
+      "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-turismo-aumento-del-57-y-suma-de-50-000-para-el-cct-547-08/",
+      "detectado": "2026-12-03T13:57:07.942Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-rama-acopio-aumento-del-1087-y-suma-de-80-000/",
+      "sitio": "Ignacio Online",
+      "titulo": "Empleados de Comercio rama acopio: aumento del 10,87% y suma de $80.000",
+      "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-rama-acopio-aumento-del-1087-y-suma-de-80-000/",
+      "detectado": "2026-12-03T13:57:07.942Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16078-futuro-nueva-charla-con-autoridades-del-ministerio-de-trabajo-en-la-dlg-avellaneda",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "FUTURO: Nueva charla con autoridades del Ministerio de Trabajo en la Dlg. Avellaneda",
+      "url": "https://www.cpba.com.ar/noticias/item/16078-futuro-nueva-charla-con-autoridades-del-ministerio-de-trabajo-en-la-dlg-avellaneda",
+      "detectado": "2026-12-03T13:57:11.677Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16076-cada-vez-somos-mas-nueva-jura-en-sede-provincial",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Cada vez somos más: Nueva jura en Sede Provincial",
+      "url": "https://www.cpba.com.ar/noticias/item/16076-cada-vez-somos-mas-nueva-jura-en-sede-provincial",
+      "detectado": "2026-12-03T13:57:11.677Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16077-un-reconocimiento-a-la-trayectoria-entrega-de-medallas-en-trenque-lauquen",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Un reconocimiento a la trayectoria: Entrega de medallas en Trenque Lauquen",
+      "url": "https://www.cpba.com.ar/noticias/item/16077-un-reconocimiento-a-la-trayectoria-entrega-de-medallas-en-trenque-lauquen",
+      "detectado": "2026-12-03T13:57:11.677Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-amplio-temario-sesiones-extraordinarias-dos-proyectos-incluyo-202612384446",
+      "sitio": "El Destape",
+      "titulo": "Milei envió 2 nuevos proyectos a extraordinarias con bajas impositivas a grandes empresas",
+      "url": "https://www.eldestapeweb.com/politica/milei-amplio-temario-sesiones-extraordinarias-dos-proyectos-incluyo-202612384446",
+      "detectado": "2026-12-03T13:57:13.254Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
+      "sitio": "El Destape",
+      "titulo": "Javier Milei presidente",
+      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
+      "detectado": "2026-12-03T13:57:13.254Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/sturzenegger-reconocio-desregulacion-aerea-llevo-cierre-empresas-202612310499",
+      "sitio": "El Destape",
+      "titulo": "Sturzenegger reconoció que la desregulación aérea llevó al cierre de empresas",
+      "url": "https://www.eldestapeweb.com/politica/sturzenegger-reconocio-desregulacion-aerea-llevo-cierre-empresas-202612310499",
+      "detectado": "2026-12-03T13:57:13.254Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/empeora-situacion-economica-familias-crece-pesimismo-ano-electoral-20261230528",
+      "sitio": "El Destape",
+      "titulo": "Encuesta Atlas Intel",
+      "url": "https://www.eldestapeweb.com/politica/empeora-situacion-economica-familias-crece-pesimismo-ano-electoral-20261230528",
+      "detectado": "2026-12-03T13:57:13.254Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/opinion/tribulaciones-capitalismo-tarifado-tercera-alianza-20261230528",
+      "sitio": "El Destape",
+      "titulo": "Tribulaciones del capitalismo tarifado bajo la tercera Alianza",
+      "url": "https://www.eldestapeweb.com/opinion/tribulaciones-capitalismo-tarifado-tercera-alianza-20261230528",
+      "detectado": "2026-12-03T13:57:13.254Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fal-arranco-cnv-63-entidades-primer-cierre-10-diciembre/",
+      "sitio": "Blog del Contador",
+      "titulo": "FAL: arrancó el fondo de despidos con 63 entidades habilitadas y el primer cierre de la CNV es el 10 de diciembre",
+      "url": "https://blogdelcontador.com.ar/fal-arranco-cnv-63-entidades-primer-cierre-10-diciembre/",
+      "detectado": "2026-12-03T13:57:14.647Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/djve-exportaciones-agricolas-resolucion-2101-2026/",
+      "sitio": "Blog del Contador",
+      "titulo": "Retenciones a los granos: cambia cuándo se pagan los derechos de exportación y cómo se registran las ventas",
+      "url": "https://blogdelcontador.com.ar/djve-exportaciones-agricolas-resolucion-2101-2026/",
+      "detectado": "2026-12-03T13:57:14.647Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/agente-de-calculo-incidencia-impuestos-precios-consumidor/",
+      "sitio": "Blog del Contador",
+      "titulo": "Impuestos en los precios: el Gobierno creará un consejo para medir cuánto paga el consumidor en cada compra",
+      "url": "https://blogdelcontador.com.ar/agente-de-calculo-incidencia-impuestos-precios-consumidor/",
+      "detectado": "2026-12-03T13:57:14.647Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/plan-pagos-arca-pymes-deudas-31-octubre-2026-adhesion-junio-2027/",
+      "sitio": "Blog del Contador",
+      "titulo": "Plan de pagos de ARCA para pymes: incluye deudas vencidas hasta el 31 de octubre y se puede adherir hasta junio de 2027",
+      "url": "https://blogdelcontador.com.ar/plan-pagos-arca-pymes-deudas-31-octubre-2026-adhesion-junio-2027/",
+      "detectado": "2026-12-03T13:57:14.647Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-formales-arca-reduccion-50-hasta-18-diciembre-2026/",
+      "sitio": "Blog del Contador",
+      "titulo": "Multas formales de ARCA: la rebaja del 50% exige cumplir la obligación omitida hasta el 18 de diciembre",
+      "url": "https://blogdelcontador.com.ar/multas-formales-arca-reduccion-50-hasta-18-diciembre-2026/",
+      "detectado": "2026-12-03T13:57:14.647Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/pba-prorroga-la-simplificacion-contable-mipyme-hasta-2028-a-quienes-alcanza/",
       "sitio": "Contadores en Red",
@@ -266,160 +420,6 @@
       "titulo": "Por Gino Viglianco",
       "url": "https://www.eldestapeweb.com/perfil/gino-viglianco",
       "detectado": "2026-11-29T23:24:26.513Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "sitio": "El Destape",
-      "titulo": "Seguimiento Minuto A Minuto",
-      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "detectado": "2026-11-29T23:24:26.513Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042",
-      "sitio": "El Destape",
-      "titulo": "Milei felicitó al PP y a Vox por su triunfo en las elecciones de España",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-29-noviembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-2026112995042",
-      "detectado": "2026-11-29T23:24:26.513Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511",
-      "sitio": "El Destape",
-      "titulo": "El viceministro Daza dio la pista",
-      "url": "https://www.eldestapeweb.com/economia/economia-milei-lleva-19-meses-recesion-metodologia-jorrat-pista-viceministro-daza-202611290511",
-      "detectado": "2026-11-29T04:08:44.434Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/fracaso-tecnico-milei-amenaza-bullrich-cierre-ano-perdido-modelo-agoniza-202611290511",
-      "sitio": "El Destape",
-      "titulo": "El fracaso técnico de Milei y el cierre de un año perdido para un modelo que agoniza",
-      "url": "https://www.eldestapeweb.com/politica/fracaso-tecnico-milei-amenaza-bullrich-cierre-ano-perdido-modelo-agoniza-202611290511",
-      "detectado": "2026-11-29T04:08:44.434Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/opinion/mercados-cuento-buena-pipa-202611290511",
-      "sitio": "El Destape",
-      "titulo": "Los mercados y el cuento de la buena pipa",
-      "url": "https://www.eldestapeweb.com/opinion/mercados-cuento-buena-pipa-202611290511",
-      "detectado": "2026-11-29T04:08:44.434Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "sitio": "El Destape",
-      "titulo": "Por Claudio Scaletta",
-      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "detectado": "2026-11-29T04:08:44.434Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/elecciones-en-espana",
-      "sitio": "El Destape",
-      "titulo": "Elecciones en España",
-      "url": "https://www.eldestapeweb.com/tag/elecciones-en-espana",
-      "detectado": "2026-11-29T04:08:44.434Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/recesion-golpea-bolsillos-trabajadores-desnuda-dogmas-milei-caputo-20261128184724",
-      "sitio": "El Destape",
-      "titulo": "La recesión avanza",
-      "url": "https://www.eldestapeweb.com/economia/recesion-golpea-bolsillos-trabajadores-desnuda-dogmas-milei-caputo-20261128184724",
-      "detectado": "2026-11-28T23:01:02.327Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
-      "sitio": "El Destape",
-      "titulo": "Por Sebastián Premici",
-      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
-      "detectado": "2026-11-28T23:01:02.327Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/pasivos-remunerados-bcra-alcanzaron-record-6-billones-pesos-20261128161046",
-      "sitio": "El Destape",
-      "titulo": "Los pasivos remunerados del BCRA alcanzaron el récord de 6 billones de pesos",
-      "url": "https://www.eldestapeweb.com/economia/pasivos-remunerados-bcra-alcanzaron-record-6-billones-pesos-20261128161046",
-      "detectado": "2026-11-28T23:01:02.327Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/l-gesto-inesperado-patricia-bullrich-mauricio-macri-rural-sacude-interna-oficialista-cara-2027-2026112818010",
-      "sitio": "El Destape",
-      "titulo": "Bullrich, entre el reencuentro con Macri y su armado propio rumbo a 2027",
-      "url": "https://www.eldestapeweb.com/politica/l-gesto-inesperado-patricia-bullrich-mauricio-macri-rural-sacude-interna-oficialista-cara-2027-2026112818010",
-      "detectado": "2026-11-28T23:01:02.327Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/malvinas-argentinas",
-      "sitio": "El Destape",
-      "titulo": "Malvinas Argentinas",
-      "url": "https://www.eldestapeweb.com/tag/malvinas-argentinas",
-      "detectado": "2026-11-28T14:37:36.334Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/malvinas-tribunal-mar-rechazo-reclamo-argentina-reino-unido-podra-avanzar-sea-lion-2026112885448",
-      "sitio": "El Destape",
-      "titulo": "Malvinas: el Tribunal del Mar rechazó el reclamo de Argentina",
-      "url": "https://www.eldestapeweb.com/politica/malvinas-tribunal-mar-rechazo-reclamo-argentina-reino-unido-podra-avanzar-sea-lion-2026112885448",
-      "detectado": "2026-11-28T14:37:36.335Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/sospechosos-derrapes-pablo-quirno-fuego-amigo-jp-morgan-toto-caputo-dolar-bonelli-cumbre-urgente-pj-definir-interna-20261128101928",
-      "sitio": "El Destape",
-      "titulo": "Los sospechosos derrapes de Quirno, fuego amigo del JP Morgan y cumbre urgente en el PJ",
-      "url": "https://www.eldestapeweb.com/politica/sospechosos-derrapes-pablo-quirno-fuego-amigo-jp-morgan-toto-caputo-dolar-bonelli-cumbre-urgente-pj-definir-interna-20261128101928",
-      "detectado": "2026-11-28T14:37:36.335Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "sitio": "El Destape",
-      "titulo": "Javier Milei presidente",
-      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "detectado": "2026-11-28T14:37:36.335Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/economia-chocada-milei-apuesta-politica-planea-tres-tercios-2023-lograr-reeleccion-20261128054",
-      "sitio": "El Destape",
-      "titulo": "Con la economía chocada, Milei apuesta a la política y planea los tres tercios de 2023",
-      "url": "https://www.eldestapeweb.com/politica/economia-chocada-milei-apuesta-politica-planea-tres-tercios-2023-lograr-reeleccion-20261128054",
-      "detectado": "2026-11-28T14:37:36.335Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16059-nuevo-buscador-publico-de-profesionales-matriculados",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Nuevo Buscador Público de Profesionales Matriculados",
-      "url": "https://www.cpba.com.ar/noticias/item/16059-nuevo-buscador-publico-de-profesionales-matriculados",
-      "detectado": "2026-11-28T00:44:32.394Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/universidades-lla-pone-lupa-articulo-fogoneo-oposicion-diputados-20261127181314",
-      "sitio": "El Destape",
-      "titulo": "Universidades: LLA pone la lupa sobre el artículo que fogoneó la oposición en Diputados",
-      "url": "https://www.eldestapeweb.com/politica/universidades-lla-pone-lupa-articulo-fogoneo-oposicion-diputados-20261127181314",
-      "detectado": "2026-11-28T00:44:33.633Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "sitio": "El Destape",
-      "titulo": "Por Federico Pokorowski",
-      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "detectado": "2026-11-28T00:44:33.633Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/transporte-publico",
-      "sitio": "El Destape",
-      "titulo": "Transporte público",
-      "url": "https://www.eldestapeweb.com/tag/transporte-publico",
-      "detectado": "2026-11-28T00:44:33.633Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/tarjeta-usan-14-millones-argentinos-le-dio-gobierno-baldazo-agua-fria-derrumba-transporte-publico-20261127161638",
-      "sitio": "El Destape",
-      "titulo": "El uso de la tarjeta SUBE volvió a caer y van 15 meses en picada",
-      "url": "https://www.eldestapeweb.com/economia/tarjeta-usan-14-millones-argentinos-le-dio-gobierno-baldazo-agua-fria-derrumba-transporte-publico-20261127161638",
-      "detectado": "2026-11-28T00:44:33.633Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/banco-central-informo-octubre-compraron-3-070-millones-dolares-recalienta-city-antes-fin-ano-2026112718109",
-      "sitio": "El Destape",
-      "titulo": "El dólar presiona a Caputo",
-      "url": "https://www.eldestapeweb.com/economia/banco-central-informo-octubre-compraron-3-070-millones-dolares-recalienta-city-antes-fin-ano-2026112718109",
-      "detectado": "2026-11-28T00:44:33.633Z"
     }
   ]
 }
