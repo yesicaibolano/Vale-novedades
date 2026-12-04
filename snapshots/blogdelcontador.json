@@ -1,5 +1,9 @@
 [
   {
+    "titulo": "ARCA publicó la escala del impuesto a las ganancias para sociedades con ejercicios iniciados en 2027",
+    "url": "https://blogdelcontador.com.ar/escalas-ganancias-sociedades-articulo-73-ejercicios-2027/"
+  },
+  {
     "titulo": "Fondo de Asistencia Laboral: ARCA precisó quién queda afuera, cómo se declara y cuánto aporta cada empleador",
     "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-precisiones-empleadores/"
   },
@@ -16,8 +20,16 @@
     "url": "https://blogdelcontador.com.ar/jubilacion-minima-diciembre-2026-anses-resolucion-327/"
   },
   {
-    "titulo": "SIRCIP: arrancó el régimen unificado de percepciones de Ingresos Brutos en seis provincias",
-    "url": "https://blogdelcontador.com.ar/sircip-arranco-seis-provincias-percepciones-ingresos-brutos/"
+    "titulo": "Mendoza sancionó su ley impositiva 2027: baja el impuesto de Sellos y mantiene descuentos de hasta 35% para quienes están al día",
+    "url": "https://blogdelcontador.com.ar/impuestos-mendoza-2027-ley-impositiva-sellos-descuentos-cumplidores/"
+  },
+  {
+    "titulo": "Empresas denuncian que hackearon su Clave Fiscal en ARCA y desviaron aportes de cientos de trabajadores a una obra social ajena",
+    "url": "https://blogdelcontador.com.ar/clave-fiscal-hackeada-arca-empresas-denuncian-desvio-aportes-obra-social/"
+  },
+  {
+    "titulo": "La Corte Suprema falló a favor de un jubilado de 87 años y reafirmó el límite al cobro de Ganancias por vulnerabilidad",
+    "url": "https://blogdelcontador.com.ar/ganancias-jubilaciones-corte-suprema-aramouni-vulnerabilidad/"
   },
   {
     "titulo": "ARCA publicó el mínimo no imponible y la escala de Bienes Personales para el período 2026",
@@ -28,23 +40,11 @@
     "url": "https://blogdelcontador.com.ar/acreditaciones-mendoza-atm-resolucion-52-2026-regimenes-informacion-pagos/"
   },
   {
-    "titulo": "La Ciudad fija para 2027 un tope a la patente: ningún vehículo pagará más que este año",
-    "url": "https://blogdelcontador.com.ar/patentes-caba-2027-presupuesto-aprobado-legislatura-abl/"
+    "titulo": "Fondo de Asistencia Laboral: ya se puede declarar en ARCA si la empresa está alcanzada",
+    "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-declaracion-empleador-simplificacion-registral/"
   },
   {
-    "titulo": "Incentivos fiscales para inversiones desde USD 12 millones: el Gobierno los sumó a las extraordinarias",
-    "url": "https://blogdelcontador.com.ar/incentivos-fiscales-inversiones-riir-extraordinarias-decreto-1442/"
-  },
-  {
-    "titulo": "Retenciones a los granos: cambia cuándo se pagan los derechos de exportación y cómo se registran las ventas",
-    "url": "https://blogdelcontador.com.ar/djve-exportaciones-agricolas-resolucion-2101-2026/"
-  },
-  {
-    "titulo": "El salario mínimo vigente es de $406.400 por mes y $2.032 por hora",
-    "url": "https://blogdelcontador.com.ar/salario-minimo-vigente/"
-  },
-  {
-    "titulo": "F.U.T.U.R.O. paso a paso: cómo presentar el formulario laboral bonaerense, obligatorio desde enero de 2027",
-    "url": "https://blogdelcontador.com.ar/futuro-paso-a-paso-formulario-laboral-bonaerense-sitradib/"
+    "titulo": "La CGT convocó un paro de cuatro horas para el 21 de diciembre: qué servicios mínimos fija la ley para el transporte",
+    "url": "https://blogdelcontador.com.ar/paro-cgt-21-diciembre-servicios-minimos-transporte-ley-27802/"
   }
 ]
