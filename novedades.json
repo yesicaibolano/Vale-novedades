@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-04T19:57:49.745Z",
+  "actualizado": "2026-12-05T04:52:19.725Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/fal-entidades-sin-fines-de-lucro-y-problemas-para-obtener-el-certificado-mipyme-como-solucionarlos/",
+      "sitio": "Contadores en Red",
+      "titulo": "Fal. Entidades sin fines de lucro y problemas para la caracterización ¿Cómo solucionarlos?",
+      "url": "https://contadoresenred.com/fal-entidades-sin-fines-de-lucro-y-problemas-para-obtener-el-certificado-mipyme-como-solucionarlos/",
+      "detectado": "2026-12-05T04:52:12.060Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/ajuste-milei-profundiza-desigualdad-provincias-menos-fondos-mayor-presion-cuentas-locales-20261205000545",
+      "sitio": "El Destape",
+      "titulo": "El ajuste profundiza la desigualdad entre provincias: menos fondos y más presión",
+      "url": "https://www.eldestapeweb.com/economia/ajuste-milei-profundiza-desigualdad-provincias-menos-fondos-mayor-presion-cuentas-locales-20261205000545",
+      "detectado": "2026-12-05T04:52:18.361Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "sitio": "El Destape",
+      "titulo": "Por Eugenia Rodríguez",
+      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "detectado": "2026-12-05T04:52:18.362Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-necesita-pasar-verano-internas-video-matando-periodistas-caputo-pareja-20261205000545",
+      "sitio": "El Destape",
+      "titulo": "Milei necesita “pasar el verano” y las internas por el video \"matando\" periodistas",
+      "url": "https://www.eldestapeweb.com/politica/milei-necesita-pasar-verano-internas-video-matando-periodistas-caputo-pareja-20261205000545",
+      "detectado": "2026-12-05T04:52:18.362Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "sitio": "El Destape",
+      "titulo": "Por Jonathan Heguier",
+      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "detectado": "2026-12-05T04:52:18.362Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/marco-pont-operaciones-cobertura-oro-bcra-muestran-falta-profesionalidad-202612419364",
+      "sitio": "El Destape",
+      "titulo": "Marcó del Pont: hubo \"falta de profesionalidad\" en las coberturas sobre el oro del BCRA",
+      "url": "https://www.eldestapeweb.com/economia/marco-pont-operaciones-cobertura-oro-bcra-muestran-falta-profesionalidad-202612419364",
+      "detectado": "2026-12-05T04:52:18.362Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/fal-arca-habilito-la-declaracion-jurada-en-simplificacion-registral-paso-a-paso/",
       "sitio": "Contadores en Red",
@@ -378,48 +420,6 @@
       "titulo": "ANSeS: Montos Asignaciones familiares - DICIEMBRE 2026",
       "url": "https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2026-diciembre.html",
       "detectado": "2026-12-02T09:34:41.071Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/699-jubilaciones-bases-imponibles-actualizacion-diciembre-2026.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Jubilaciones y bases imponibles: actualización - Diciembre 2026",
-      "url": "https://jorgevega.com.ar/laboral/699-jubilaciones-bases-imponibles-actualizacion-diciembre-2026.html",
-      "detectado": "2026-12-02T09:34:41.071Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-arca-informo-como-declarar-desde-diciembre-de-2026-y-cuando-validar-el-id-fal/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: ARCA informó cómo declarar desde diciembre de 2026 y cuándo validar el ID FAL",
-      "url": "https://www.ignacioonline.com.ar/fal-arca-informo-como-declarar-desde-diciembre-de-2026-y-cuando-validar-el-id-fal/",
-      "detectado": "2026-12-02T09:34:41.947Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/saeoep-escala-salarial-de-noviembre-2026-para-el-cct-88-90/",
-      "sitio": "Ignacio Online",
-      "titulo": "SAEOEP: escala salarial de noviembre 2026 para el CCT 88/90",
-      "url": "https://www.ignacioonline.com.ar/saeoep-escala-salarial-de-noviembre-2026-para-el-cct-88-90/",
-      "detectado": "2026-12-02T09:34:41.947Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/feriados-diciembre-2026-que-pasa-el-7-8-24-25-y-31/",
-      "sitio": "Ignacio Online",
-      "titulo": "Feriados de diciembre 2026: qué días se trabaja y cómo se pagan",
-      "url": "https://www.ignacioonline.com.ar/feriados-diciembre-2026-que-pasa-el-7-8-24-25-y-31/",
-      "detectado": "2026-12-02T09:34:41.947Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/anses-bases-imponibles-minima-y-maxima-para-diciembre-de-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "ANSES: bases imponibles mínima y máxima para diciembre de 2026",
-      "url": "https://www.ignacioonline.com.ar/anses-bases-imponibles-minima-y-maxima-para-diciembre-de-2026/",
-      "detectado": "2026-12-02T09:34:41.947Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16061-formulario-futuro-reunion-con-el-ministerio-y-charla-sobre-su-implementacion",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Formulario FUTURO: Reunión con el Ministerio y charla sobre su implementación",
-      "url": "https://www.cpba.com.ar/noticias/item/16061-formulario-futuro-reunion-con-el-ministerio-y-charla-sobre-su-implementacion",
-      "detectado": "2026-12-02T09:34:45.320Z"
     }
   ]
 }
