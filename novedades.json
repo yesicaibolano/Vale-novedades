@@ -1,6 +1,55 @@
 {
-  "actualizado": "2026-12-05T14:47:16.839Z",
+  "actualizado": "2026-12-05T23:31:03.809Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/rurales-uatre-acordo-nuevos-salarios-de-noviembre-2026-a-marzo-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "Rurales: UATRE acordó nuevos salarios de noviembre 2026 a marzo 2027",
+      "url": "https://www.ignacioonline.com.ar/rurales-uatre-acordo-nuevos-salarios-de-noviembre-2026-a-marzo-2027/",
+      "detectado": "2026-12-05T23:30:57.562Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-como-resolver-problemas-de-caracterizacion-en-entidades-sin-fines-de-lucro-y-consorcios/",
+      "sitio": "Ignacio Online",
+      "titulo": "FAL: cómo resolver problemas de caracterización en entidades sin fines de lucro y consorcios",
+      "url": "https://www.ignacioonline.com.ar/fal-como-resolver-problemas-de-caracterizacion-en-entidades-sin-fines-de-lucro-y-consorcios/",
+      "detectado": "2026-12-05T23:30:57.562Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/acuerdo-tensa-ciudad-mientras-pro-reordena-poder-bonaerense-20261205180048",
+      "sitio": "El Destape",
+      "titulo": "El rol tutelar de Bullrich, el cierre bonaerense del PRO y tensión en la Ciudad",
+      "url": "https://www.eldestapeweb.com/politica/acuerdo-tensa-ciudad-mientras-pro-reordena-poder-bonaerense-20261205180048",
+      "detectado": "2026-12-05T23:31:02.382Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-plan-axel-kicillof-subir-salarios-si-llega-presidencia-ano-viene-20261205183915",
+      "sitio": "El Destape",
+      "titulo": "Kicillof quiere subir los salarios si llega a la presidencia",
+      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-plan-axel-kicillof-subir-salarios-si-llega-presidencia-ano-viene-20261205183915",
+      "detectado": "2026-12-05T23:31:02.382Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/roberto-navarro",
+      "sitio": "El Destape",
+      "titulo": "Por Roberto Navarro",
+      "url": "https://www.eldestapeweb.com/perfil/roberto-navarro",
+      "detectado": "2026-12-05T23:31:02.382Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/murio-roberto-salvarezza-luchador-incansable-20261205195436",
+      "sitio": "El Destape",
+      "titulo": "Enorme pérdida para el sistema científico",
+      "url": "https://www.eldestapeweb.com/sociedad/murio-roberto-salvarezza-luchador-incansable-20261205195436",
+      "detectado": "2026-12-05T23:31:02.382Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-5-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261205092825",
+      "sitio": "El Destape",
+      "titulo": "Karina dijo presente en el congreso de la juventud de LLA: \"Es increíble\"",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-5-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261205092825",
+      "detectado": "2026-12-05T23:31:02.382Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-mensaje-cristina-axel-derrota-digital-milei-economia-informe-conicet-advierte-aceleracion-corrida-cambiaria-20261205100046",
       "sitio": "El Destape",
@@ -371,55 +420,6 @@
       "titulo": "FAL: arrancó el fondo de despidos con 63 entidades habilitadas y el primer cierre de la CNV es el 10 de diciembre",
       "url": "https://blogdelcontador.com.ar/fal-arranco-cnv-63-entidades-primer-cierre-10-diciembre/",
       "detectado": "2026-12-03T13:57:14.647Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/djve-exportaciones-agricolas-resolucion-2101-2026/",
-      "sitio": "Blog del Contador",
-      "titulo": "Retenciones a los granos: cambia cuándo se pagan los derechos de exportación y cómo se registran las ventas",
-      "url": "https://blogdelcontador.com.ar/djve-exportaciones-agricolas-resolucion-2101-2026/",
-      "detectado": "2026-12-03T13:57:14.647Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/agente-de-calculo-incidencia-impuestos-precios-consumidor/",
-      "sitio": "Blog del Contador",
-      "titulo": "Impuestos en los precios: el Gobierno creará un consejo para medir cuánto paga el consumidor en cada compra",
-      "url": "https://blogdelcontador.com.ar/agente-de-calculo-incidencia-impuestos-precios-consumidor/",
-      "detectado": "2026-12-03T13:57:14.647Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/plan-pagos-arca-pymes-deudas-31-octubre-2026-adhesion-junio-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Plan de pagos de ARCA para pymes: incluye deudas vencidas hasta el 31 de octubre y se puede adherir hasta junio de 2027",
-      "url": "https://blogdelcontador.com.ar/plan-pagos-arca-pymes-deudas-31-octubre-2026-adhesion-junio-2027/",
-      "detectado": "2026-12-03T13:57:14.647Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-formales-arca-reduccion-50-hasta-18-diciembre-2026/",
-      "sitio": "Blog del Contador",
-      "titulo": "Multas formales de ARCA: la rebaja del 50% exige cumplir la obligación omitida hasta el 18 de diciembre",
-      "url": "https://blogdelcontador.com.ar/multas-formales-arca-reduccion-50-hasta-18-diciembre-2026/",
-      "detectado": "2026-12-03T13:57:14.647Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/pba-prorroga-la-simplificacion-contable-mipyme-hasta-2028-a-quienes-alcanza/",
-      "sitio": "Contadores en Red",
-      "titulo": "PBA prorroga la simplificación contable MiPyME hasta 2028. ¿A quiénes alcanza?",
-      "url": "https://contadoresenred.com/pba-prorroga-la-simplificacion-contable-mipyme-hasta-2028-a-quienes-alcanza/",
-      "detectado": "2026-12-02T09:34:40.471Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/base-imponible-sipa-diciembre-2026-minima-y-maxima/",
-      "sitio": "Contadores en Red",
-      "titulo": "Base Imponible SIPA Diciembre 2026 Mínima y máxima",
-      "url": "https://contadoresenred.com/base-imponible-sipa-diciembre-2026-minima-y-maxima/",
-      "detectado": "2026-12-02T09:34:40.471Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/603-anses-calendario-de-pagos-jubilados-pensionados-2026.html",
-      "sitio": "Jorge Vega",
-      "titulo": "ANSeS: Calendario de Pagos Jubilados y Pensionados 2026/2027",
-      "url": "https://jorgevega.com.ar/laboral/603-anses-calendario-de-pagos-jubilados-pensionados-2026.html",
-      "detectado": "2026-12-02T09:34:41.071Z"
     }
   ]
 }
