@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-05T04:52:19.725Z",
+  "actualizado": "2026-12-05T14:47:16.839Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-mensaje-cristina-axel-derrota-digital-milei-economia-informe-conicet-advierte-aceleracion-corrida-cambiaria-20261205100046",
+      "sitio": "El Destape",
+      "titulo": "El mensaje de Cristina a Axel, la derrota de Milei y el demoledor informe sobre la corrida",
+      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-mensaje-cristina-axel-derrota-digital-milei-economia-informe-conicet-advierte-aceleracion-corrida-cambiaria-20261205100046",
+      "detectado": "2026-12-05T14:47:15.814Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/fal-entidades-sin-fines-de-lucro-y-problemas-para-obtener-el-certificado-mipyme-como-solucionarlos/",
       "sitio": "Contadores en Red",
@@ -412,13 +419,6 @@
       "sitio": "Jorge Vega",
       "titulo": "ANSeS: Calendario de Pagos Jubilados y Pensionados 2026/2027",
       "url": "https://jorgevega.com.ar/laboral/603-anses-calendario-de-pagos-jubilados-pensionados-2026.html",
-      "detectado": "2026-12-02T09:34:41.071Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2026-diciembre.html",
-      "sitio": "Jorge Vega",
-      "titulo": "ANSeS: Montos Asignaciones familiares - DICIEMBRE 2026",
-      "url": "https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2026-diciembre.html",
       "detectado": "2026-12-02T09:34:41.071Z"
     }
   ]
