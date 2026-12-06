@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-06T14:45:58.522Z",
+  "actualizado": "2026-12-06T23:40:45.155Z",
   "items": [
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/2644-trabajo-agrario-se-acordaron-nuevos-salarios-para-el-periodo-diciembre-a-marzo-2027.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Trabajo Agrario: se acordaron nuevos salarios para el período DICIEMBRE a MARZO 2027",
+      "url": "https://jorgevega.com.ar/laboral/2644-trabajo-agrario-se-acordaron-nuevos-salarios-para-el-periodo-diciembre-a-marzo-2027.html",
+      "detectado": "2026-12-06T23:40:39.158Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/consumo-picada-ventas-minoristas-pyme-cayeron-1-2-interanual-noviembre-20261206114422",
+      "sitio": "El Destape",
+      "titulo": "Consumo en picada: las ventas minoristas pyme cayeron 1,2% interanual en noviembre",
+      "url": "https://www.eldestapeweb.com/economia/consumo-picada-ventas-minoristas-pyme-cayeron-1-2-interanual-noviembre-20261206114422",
+      "detectado": "2026-12-06T23:40:44.365Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/river-enfrenta-independiente-local-semifinal-infarto-20261206185721",
+      "sitio": "El Destape",
+      "titulo": "Vivo | River golea a Independiente con un Correa imparable",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/river-enfrenta-independiente-local-semifinal-infarto-20261206185721",
+      "detectado": "2026-12-06T23:40:44.365Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/ataque-a-la-prensa",
+      "sitio": "El Destape",
+      "titulo": "Ataque a la prensa",
+      "url": "https://www.eldestapeweb.com/tag/ataque-a-la-prensa",
+      "detectado": "2026-12-06T23:40:44.365Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-volvio-atacar-periodistas-apunto-precario-comentarios-tildo-sicarios-noticias-20261206164353",
+      "sitio": "El Destape",
+      "titulo": "Milei, nuevamente contra los periodistas: \"Sicarios de las noticias\"",
+      "url": "https://www.eldestapeweb.com/politica/milei-volvio-atacar-periodistas-apunto-precario-comentarios-tildo-sicarios-noticias-20261206164353",
+      "detectado": "2026-12-06T23:40:44.365Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/lider-opositor-eisenkot-anuncio-consiguio-formar-gobierno-israel-20261206162737",
+      "sitio": "El Destape",
+      "titulo": "El líder opositor Eisenkot anunció que consiguió formar Gobierno en Israel",
+      "url": "https://www.eldestapeweb.com/internacionales/lider-opositor-eisenkot-anuncio-consiguio-formar-gobierno-israel-20261206162737",
+      "detectado": "2026-12-06T23:40:44.365Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/centroatras/motor/franco-colapinto-sufrio-mala-largada-no-pudo-remontar-cerro-ano-11-abu-dhabi-20261206113400",
       "sitio": "El Destape",
@@ -378,48 +420,6 @@
       "titulo": "Convenio internacional sobre Seguridad Social: entra en vigor Argentina – Canadá",
       "url": "https://contadoresenred.com/convenio-internacional-sobre-seguridad-social-entra-en-vigor-argentina-canada/",
       "detectado": "2026-12-03T13:57:06.040Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/buenos-aires-nueva-tasa-para-apelar-ante-el-tribunal-fiscal-ley-15-713/",
-      "sitio": "Contadores en Red",
-      "titulo": "Buenos Aires: nueva tasa para apelar ante el Tribunal Fiscal. Ley 15.713",
-      "url": "https://contadoresenred.com/buenos-aires-nueva-tasa-para-apelar-ante-el-tribunal-fiscal-ley-15-713/",
-      "detectado": "2026-12-03T13:57:06.040Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/facturas-y-remitos-nuevos-requisitos-para-la-venta-de-semillas/",
-      "sitio": "Contadores en Red",
-      "titulo": "Facturas y remitos. Nuevos requisitos para la venta de semillas.",
-      "url": "https://contadoresenred.com/facturas-y-remitos-nuevos-requisitos-para-la-venta-de-semillas/",
-      "detectado": "2026-12-03T13:57:06.040Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/814-aguinaldo-sac-diciembre-2026.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Aguinaldo diciembre 2026: cómo calcularlo, plazos de pago y guía práctica de liquidación",
-      "url": "https://jorgevega.com.ar/laboral/814-aguinaldo-sac-diciembre-2026.html",
-      "detectado": "2026-12-03T13:57:06.800Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/utedyc-gimnasios-nuevas-escalas-salariales-de-noviembre-y-diciembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "UTEDYC Gimnasios: nuevas escalas salariales de noviembre y diciembre 2026",
-      "url": "https://www.ignacioonline.com.ar/utedyc-gimnasios-nuevas-escalas-salariales-de-noviembre-y-diciembre-2026/",
-      "detectado": "2026-12-03T13:57:07.942Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-turismo-aumento-del-57-y-suma-de-50-000-para-el-cct-547-08/",
-      "sitio": "Ignacio Online",
-      "titulo": "Empleados de Comercio Turismo: aumento del 5,7% y suma de $50.000 para el CCT 547/08",
-      "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-turismo-aumento-del-57-y-suma-de-50-000-para-el-cct-547-08/",
-      "detectado": "2026-12-03T13:57:07.942Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-rama-acopio-aumento-del-1087-y-suma-de-80-000/",
-      "sitio": "Ignacio Online",
-      "titulo": "Empleados de Comercio rama acopio: aumento del 10,87% y suma de $80.000",
-      "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-rama-acopio-aumento-del-1087-y-suma-de-80-000/",
-      "detectado": "2026-12-03T13:57:07.942Z"
     }
   ]
 }
