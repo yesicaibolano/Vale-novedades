@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-05T23:31:03.809Z",
+  "actualizado": "2026-12-06T04:28:57.336Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/formula-peronismo-no-colabore-campana-milei-20261206000532",
+      "sitio": "El Destape",
+      "titulo": "La fórmula de un peronismo que no colabore con la campaña de Milei",
+      "url": "https://www.eldestapeweb.com/politica/formula-peronismo-no-colabore-campana-milei-20261206000532",
+      "detectado": "2026-12-06T04:28:56.555Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/trampa-economica-milei-recesion-dolar-corrida-cambiaria-20261206000532",
+      "sitio": "El Destape",
+      "titulo": "Recesión y corrida cambiaria",
+      "url": "https://www.eldestapeweb.com/economia/trampa-economica-milei-recesion-dolar-corrida-cambiaria-20261206000532",
+      "detectado": "2026-12-06T04:28:56.555Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/opinion/monitos-navaja-20261206000532",
+      "sitio": "El Destape",
+      "titulo": "Monitos con navaja",
+      "url": "https://www.eldestapeweb.com/opinion/monitos-navaja-20261206000532",
+      "detectado": "2026-12-06T04:28:56.555Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "sitio": "El Destape",
+      "titulo": "Por Claudio Scaletta",
+      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "detectado": "2026-12-06T04:28:56.555Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/me-das-dolar-milei-batalla-cultural-nino-cubano-20261205214411",
+      "sitio": "El Destape",
+      "titulo": "\"¿Me das un dólar?\". Milei, la batalla cultural y el niño cubano",
+      "url": "https://www.eldestapeweb.com/politica/me-das-dolar-milei-batalla-cultural-nino-cubano-20261205214411",
+      "detectado": "2026-12-06T04:28:56.555Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/rurales-uatre-acordo-nuevos-salarios-de-noviembre-2026-a-marzo-2027/",
       "sitio": "Ignacio Online",
@@ -385,41 +420,6 @@
       "titulo": "Un reconocimiento a la trayectoria: Entrega de medallas en Trenque Lauquen",
       "url": "https://www.cpba.com.ar/noticias/item/16077-un-reconocimiento-a-la-trayectoria-entrega-de-medallas-en-trenque-lauquen",
       "detectado": "2026-12-03T13:57:11.677Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-amplio-temario-sesiones-extraordinarias-dos-proyectos-incluyo-202612384446",
-      "sitio": "El Destape",
-      "titulo": "Milei envió 2 nuevos proyectos a extraordinarias con bajas impositivas a grandes empresas",
-      "url": "https://www.eldestapeweb.com/politica/milei-amplio-temario-sesiones-extraordinarias-dos-proyectos-incluyo-202612384446",
-      "detectado": "2026-12-03T13:57:13.254Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/sturzenegger-reconocio-desregulacion-aerea-llevo-cierre-empresas-202612310499",
-      "sitio": "El Destape",
-      "titulo": "Sturzenegger reconoció que la desregulación aérea llevó al cierre de empresas",
-      "url": "https://www.eldestapeweb.com/politica/sturzenegger-reconocio-desregulacion-aerea-llevo-cierre-empresas-202612310499",
-      "detectado": "2026-12-03T13:57:13.254Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/empeora-situacion-economica-familias-crece-pesimismo-ano-electoral-20261230528",
-      "sitio": "El Destape",
-      "titulo": "Encuesta Atlas Intel",
-      "url": "https://www.eldestapeweb.com/politica/empeora-situacion-economica-familias-crece-pesimismo-ano-electoral-20261230528",
-      "detectado": "2026-12-03T13:57:13.254Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/opinion/tribulaciones-capitalismo-tarifado-tercera-alianza-20261230528",
-      "sitio": "El Destape",
-      "titulo": "Tribulaciones del capitalismo tarifado bajo la tercera Alianza",
-      "url": "https://www.eldestapeweb.com/opinion/tribulaciones-capitalismo-tarifado-tercera-alianza-20261230528",
-      "detectado": "2026-12-03T13:57:13.254Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fal-arranco-cnv-63-entidades-primer-cierre-10-diciembre/",
-      "sitio": "Blog del Contador",
-      "titulo": "FAL: arrancó el fondo de despidos con 63 entidades habilitadas y el primer cierre de la CNV es el 10 de diciembre",
-      "url": "https://blogdelcontador.com.ar/fal-arranco-cnv-63-entidades-primer-cierre-10-diciembre/",
-      "detectado": "2026-12-03T13:57:14.647Z"
     }
   ]
 }
