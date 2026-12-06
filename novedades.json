@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-06T04:28:57.336Z",
+  "actualizado": "2026-12-06T14:45:58.522Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/motor/franco-colapinto-sufrio-mala-largada-no-pudo-remontar-cerro-ano-11-abu-dhabi-20261206113400",
+      "sitio": "El Destape",
+      "titulo": "Colapinto sufrió la mala largada, no pudo remontar y cerró el año 11°",
+      "url": "https://www.eldestapeweb.com/centroatras/motor/franco-colapinto-sufrio-mala-largada-no-pudo-remontar-cerro-ano-11-abu-dhabi-20261206113400",
+      "detectado": "2026-12-06T14:45:57.630Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/cristina-kicillof-reunion-habla-mucho-no-parece-estar-cerca-20261206000532",
+      "sitio": "El Destape",
+      "titulo": "Cristina y Kicillof: una reunión de la que se habla mucho, pero no parece estar cerca",
+      "url": "https://www.eldestapeweb.com/politica/cristina-kicillof-reunion-habla-mucho-no-parece-estar-cerca-20261206000532",
+      "detectado": "2026-12-06T14:45:57.630Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Cibeira",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "detectado": "2026-12-06T14:45:57.630Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/formula-peronismo-no-colabore-campana-milei-20261206000532",
       "sitio": "El Destape",
@@ -399,27 +420,6 @@
       "titulo": "Empleados de Comercio rama acopio: aumento del 10,87% y suma de $80.000",
       "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-rama-acopio-aumento-del-1087-y-suma-de-80-000/",
       "detectado": "2026-12-03T13:57:07.942Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16078-futuro-nueva-charla-con-autoridades-del-ministerio-de-trabajo-en-la-dlg-avellaneda",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "FUTURO: Nueva charla con autoridades del Ministerio de Trabajo en la Dlg. Avellaneda",
-      "url": "https://www.cpba.com.ar/noticias/item/16078-futuro-nueva-charla-con-autoridades-del-ministerio-de-trabajo-en-la-dlg-avellaneda",
-      "detectado": "2026-12-03T13:57:11.677Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16076-cada-vez-somos-mas-nueva-jura-en-sede-provincial",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Cada vez somos más: Nueva jura en Sede Provincial",
-      "url": "https://www.cpba.com.ar/noticias/item/16076-cada-vez-somos-mas-nueva-jura-en-sede-provincial",
-      "detectado": "2026-12-03T13:57:11.677Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16077-un-reconocimiento-a-la-trayectoria-entrega-de-medallas-en-trenque-lauquen",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Un reconocimiento a la trayectoria: Entrega de medallas en Trenque Lauquen",
-      "url": "https://www.cpba.com.ar/noticias/item/16077-un-reconocimiento-a-la-trayectoria-entrega-de-medallas-en-trenque-lauquen",
-      "detectado": "2026-12-03T13:57:11.677Z"
     }
   ]
 }
