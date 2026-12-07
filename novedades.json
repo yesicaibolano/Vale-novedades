@@ -1,6 +1,69 @@
 {
-  "actualizado": "2026-12-07T04:49:41.773Z",
+  "actualizado": "2026-12-07T17:40:41.624Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/sanidad-homologaron-el-acuerdo-salarial-del-cct-122-75-hasta-enero-de-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "Sanidad: homologaron el acuerdo salarial del CCT 122/75 hasta enero de 2027",
+      "url": "https://www.ignacioonline.com.ar/sanidad-homologaron-el-acuerdo-salarial-del-cct-122-75-hasta-enero-de-2027/",
+      "detectado": "2026-12-07T17:40:35.673Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/provincias-sufren-recesion-milei-cayeron-4-2-nivel-interanual-complican-finanzas-20261207105209",
+      "sitio": "El Destape",
+      "titulo": "Las provincias sufren la recesión: la recaudación cayó 4,2% y complican sus finanzas",
+      "url": "https://www.eldestapeweb.com/economia/provincias-sufren-recesion-milei-cayeron-4-2-nivel-interanual-complican-finanzas-20261207105209",
+      "detectado": "2026-12-07T17:40:40.225Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/riesgo-pais-caen-bonos-acciones-crecen-dudas-deuda-milei-20261207140711",
+      "sitio": "El Destape",
+      "titulo": "Sube el riesgo país y caen bonos: la deuda vuelve a presionar a Milei",
+      "url": "https://www.eldestapeweb.com/economia/riesgo-pais-caen-bonos-acciones-crecen-dudas-deuda-milei-20261207140711",
+      "detectado": "2026-12-07T17:40:40.225Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/dolar-2-000-pronostico-mercado-elecciones-2027-20261207120107",
+      "sitio": "El Destape",
+      "titulo": "Dólar a más de $2.000, el pronóstico del mercado para las elecciones 2027",
+      "url": "https://www.eldestapeweb.com/economia/dolar-2-000-pronostico-mercado-elecciones-2027-20261207120107",
+      "detectado": "2026-12-07T17:40:40.225Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/encuestas-electorales-diciembre-argentina-dicen-consultoras-javier-milei-rumbo-elecciones-2027-20261207133951",
+      "sitio": "El Destape",
+      "titulo": "Cuatro encuestas en siete días: el dato que se repite y que preocupa en la Casa Rosada",
+      "url": "https://www.eldestapeweb.com/politica/encuestas-electorales-diciembre-argentina-dicen-consultoras-javier-milei-rumbo-elecciones-2027-20261207133951",
+      "detectado": "2026-12-07T17:40:40.225Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
+      "sitio": "El Destape",
+      "titulo": "Selección Argentina",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
+      "detectado": "2026-12-07T17:40:40.225Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/recaudacion-provincial-2026-caen-ingresos-brutos-sellos-octubre/",
+      "sitio": "Blog del Contador",
+      "titulo": "La recaudación propia de las provincias cayó 4,2% real hasta octubre, con Ingresos Brutos y Sellos a la baja",
+      "url": "https://blogdelcontador.com.ar/recaudacion-provincial-2026-caen-ingresos-brutos-sellos-octubre/",
+      "detectado": "2026-12-07T17:40:41.624Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/escalas-salariales-gimnasios-capitalizacion-ahorro-noviembre-diciembre-2026/",
+      "sitio": "Blog del Contador",
+      "titulo": "Convenios: nuevas escalas salariales para gimnasios y para capitalización y ahorro",
+      "url": "https://blogdelcontador.com.ar/escalas-salariales-gimnasios-capitalizacion-ahorro-noviembre-diciembre-2026/",
+      "detectado": "2026-12-07T17:40:41.624Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/paritaria-uatre-sueldos-peon-rural-hasta-marzo-2027/",
+      "sitio": "Blog del Contador",
+      "titulo": "UATRE cerró la paritaria rural hasta marzo de 2027: así evolucionan los sueldos del peón general",
+      "url": "https://blogdelcontador.com.ar/paritaria-uatre-sueldos-peon-rural-hasta-marzo-2027/",
+      "detectado": "2026-12-07T17:40:41.624Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/aumento-pobreza-2026-ataque-milei-uca-no-tapa-suba-marcan-indec-otras-mediciones-20261207000540",
       "sitio": "El Destape",
@@ -357,69 +420,6 @@
       "titulo": "Fondo de Asistencia Laboral: ya se puede declarar en ARCA si la empresa está alcanzada",
       "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-declaracion-empleador-simplificacion-registral/",
       "detectado": "2026-12-04T19:57:49.744Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/buenos-aires-nuevos-requisitos-para-los-aumentos-de-capital-con-prima-de-emision/",
-      "sitio": "Contadores en Red",
-      "titulo": "Buenos Aires: nuevos requisitos para los aumentos de capital con prima de emisión",
-      "url": "https://contadoresenred.com/buenos-aires-nuevos-requisitos-para-los-aumentos-de-capital-con-prima-de-emision/",
-      "detectado": "2026-12-04T09:19:32.523Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/camara-de-diputados",
-      "sitio": "El Destape",
-      "titulo": "Cámara de Diputados",
-      "url": "https://www.eldestapeweb.com/tag/camara-de-diputados",
-      "detectado": "2026-12-04T09:19:39.816Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/diputados-ignoran-ley-vital-ninos-ame-2026123231056",
-      "sitio": "El Destape",
-      "titulo": "Milei volteó una ley para tratar a niños con una enfermedad grave",
-      "url": "https://www.eldestapeweb.com/politica/diputados-ignoran-ley-vital-ninos-ame-2026123231056",
-      "detectado": "2026-12-04T09:19:39.816Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
-      "sitio": "El Destape",
-      "titulo": "A días del 2027, se aceleran los movimientos de campaña de Kicillof y Massa",
-      "url": "https://www.eldestapeweb.com/politica/dias-2027-aceleran-movimientos-campana-kicillof-massa-20261240542",
-      "detectado": "2026-12-04T09:19:39.816Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/estrategia-bullrich-busca-captar-desencantados-mientras-supera-imagen-milei-202612321541",
-      "sitio": "El Destape",
-      "titulo": "Bullrich \"va a fondo\": agenda intensa, foco en los desencantados y mejor imagen que Milei",
-      "url": "https://www.eldestapeweb.com/politica/estrategia-bullrich-busca-captar-desencantados-mientras-supera-imagen-milei-202612321541",
-      "detectado": "2026-12-04T09:19:39.816Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/banco-central-tomo-credito-usd-710-millones-intervenir-mep-ccl-mientras-tesoro-enfrenta-pagos-enero-2026123203718",
-      "sitio": "El Destape",
-      "titulo": "El BCRA pidió un crédito al BIS para esconder la intervención en el MEP y CCL",
-      "url": "https://www.eldestapeweb.com/economia/banco-central-tomo-credito-usd-710-millones-intervenir-mep-ccl-mientras-tesoro-enfrenta-pagos-enero-2026123203718",
-      "detectado": "2026-12-04T09:19:39.816Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-precisiones-empleadores/",
-      "sitio": "Blog del Contador",
-      "titulo": "Fondo de Asistencia Laboral: ARCA precisó quién queda afuera, cómo se declara y cuánto aporta cada empleador",
-      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-precisiones-empleadores/",
-      "detectado": "2026-12-04T09:19:41.044Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/bienes-personales-2026-minimo-no-imponible-y-escala/",
-      "sitio": "Blog del Contador",
-      "titulo": "ARCA publicó el mínimo no imponible y la escala de Bienes Personales para el período 2026",
-      "url": "https://blogdelcontador.com.ar/bienes-personales-2026-minimo-no-imponible-y-escala/",
-      "detectado": "2026-12-04T09:19:41.044Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/acreditaciones-mendoza-atm-resolucion-52-2026-regimenes-informacion-pagos/",
-      "sitio": "Blog del Contador",
-      "titulo": "Mendoza obliga a las billeteras virtuales a informar a Rentas las acreditaciones desde $150.000 mensuales",
-      "url": "https://blogdelcontador.com.ar/acreditaciones-mendoza-atm-resolucion-52-2026-regimenes-informacion-pagos/",
-      "detectado": "2026-12-04T09:19:41.044Z"
     }
   ]
 }
