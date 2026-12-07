@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-06T23:40:45.155Z",
+  "actualizado": "2026-12-07T04:49:41.773Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/aumento-pobreza-2026-ataque-milei-uca-no-tapa-suba-marcan-indec-otras-mediciones-20261207000540",
+      "sitio": "El Destape",
+      "titulo": "No es solo la UCA: todas las mediciones que muestran el aumento de la pobreza",
+      "url": "https://www.eldestapeweb.com/economia/aumento-pobreza-2026-ataque-milei-uca-no-tapa-suba-marcan-indec-otras-mediciones-20261207000540",
+      "detectado": "2026-12-07T04:49:40.848Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gobierno-negocia-contrarreloj-presupuesto-2027-suspension-paso-sesiones-extraordinarias-congreso-20261207000540",
+      "sitio": "El Destape",
+      "titulo": "La semana de la rosca: LLA quiere que Milei tenga presupuesto y reforma electoral",
+      "url": "https://www.eldestapeweb.com/politica/gobierno-negocia-contrarreloj-presupuesto-2027-suspension-paso-sesiones-extraordinarias-congreso-20261207000540",
+      "detectado": "2026-12-07T04:49:40.848Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "sitio": "El Destape",
+      "titulo": "Por Federico Pokorowski",
+      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "detectado": "2026-12-07T04:49:40.848Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/uno-uno-puntajes-river-plate-independiente-semifinales-torneo-clausura-20261206210644",
+      "sitio": "El Destape",
+      "titulo": "Con Correa figura, los puntajes de River en la histórica goleada ante Independiente",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/uno-uno-puntajes-river-plate-independiente-semifinales-torneo-clausura-20261206210644",
+      "detectado": "2026-12-07T04:49:40.848Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/rosario-central-aprovecho-momentos-le-gano-boca-fundido-finalista-clausura-20261207000200",
+      "sitio": "El Destape",
+      "titulo": "A Boca no le aguantó el físico y cayó con Rosario Central en la semis del Clausura",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/rosario-central-aprovecho-momentos-le-gano-boca-fundido-finalista-clausura-20261207000200",
+      "detectado": "2026-12-07T04:49:40.848Z"
+    },
     {
       "id": "jorgevega|https://jorgevega.com.ar/laboral/2644-trabajo-agrario-se-acordaron-nuevos-salarios-para-el-periodo-diciembre-a-marzo-2027.html",
       "sitio": "Jorge Vega",
@@ -385,41 +420,6 @@
       "titulo": "Mendoza obliga a las billeteras virtuales a informar a Rentas las acreditaciones desde $150.000 mensuales",
       "url": "https://blogdelcontador.com.ar/acreditaciones-mendoza-atm-resolucion-52-2026-regimenes-informacion-pagos/",
       "detectado": "2026-12-04T09:19:41.044Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/patentes-caba-2027-presupuesto-aprobado-legislatura-abl/",
-      "sitio": "Blog del Contador",
-      "titulo": "La Ciudad fija para 2027 un tope a la patente: ningún vehículo pagará más que este año",
-      "url": "https://blogdelcontador.com.ar/patentes-caba-2027-presupuesto-aprobado-legislatura-abl/",
-      "detectado": "2026-12-04T09:19:41.044Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/incentivos-fiscales-inversiones-riir-extraordinarias-decreto-1442/",
-      "sitio": "Blog del Contador",
-      "titulo": "Incentivos fiscales para inversiones desde USD 12 millones: el Gobierno los sumó a las extraordinarias",
-      "url": "https://blogdelcontador.com.ar/incentivos-fiscales-inversiones-riir-extraordinarias-decreto-1442/",
-      "detectado": "2026-12-04T09:19:41.044Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/buenos-aires-nuevos-controles-y-reportes-de-operaciones-inmobiliarias-ante-la-uif/",
-      "sitio": "Contadores en Red",
-      "titulo": "Buenos Aires: nuevos controles y reportes de operaciones inmobiliarias ante la UIF",
-      "url": "https://contadoresenred.com/buenos-aires-nuevos-controles-y-reportes-de-operaciones-inmobiliarias-ante-la-uif/",
-      "detectado": "2026-12-03T13:57:06.040Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/transparencia-fiscal-crean-el-agente-de-calculo-para-medir-el-impacto-de-los-impuestos-en-los-precios/",
-      "sitio": "Contadores en Red",
-      "titulo": "Transparencia Fiscal: crean el “Agente de Cálculo” para medir el impacto de los impuestos en los precios",
-      "url": "https://contadoresenred.com/transparencia-fiscal-crean-el-agente-de-calculo-para-medir-el-impacto-de-los-impuestos-en-los-precios/",
-      "detectado": "2026-12-03T13:57:06.040Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/convenio-internacional-sobre-seguridad-social-entra-en-vigor-argentina-canada/",
-      "sitio": "Contadores en Red",
-      "titulo": "Convenio internacional sobre Seguridad Social: entra en vigor Argentina – Canadá",
-      "url": "https://contadoresenred.com/convenio-internacional-sobre-seguridad-social-entra-en-vigor-argentina-canada/",
-      "detectado": "2026-12-03T13:57:06.040Z"
     }
   ]
 }
