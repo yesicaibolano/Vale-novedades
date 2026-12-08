@@ -1,6 +1,69 @@
 {
-  "actualizado": "2026-12-07T17:40:41.624Z",
+  "actualizado": "2026-12-08T05:49:55.609Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-cada-vez-peor-rankings-libertad-expresion-argentina-perdio-ocho-puntos-indice-libertades-civicas-20261207221620",
+      "sitio": "El Destape",
+      "titulo": "La libertad retrocede",
+      "url": "https://www.eldestapeweb.com/politica/milei-cada-vez-peor-rankings-libertad-expresion-argentina-perdio-ocho-puntos-indice-libertades-civicas-20261207221620",
+      "detectado": "2026-12-08T05:49:54.706Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/noelia-barral-grigera",
+      "sitio": "El Destape",
+      "titulo": "Por Noelia Barral Grigera",
+      "url": "https://www.eldestapeweb.com/perfil/noelia-barral-grigera",
+      "detectado": "2026-12-08T05:49:54.706Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/reserva-federal-define-este-miercoles-nueva-suba-tasas-presiona-dolar-complica-plan-economico-javier-milei-luis-caputo-20261207192047",
+      "sitio": "El Destape",
+      "titulo": "La Fed decide si sube la tasa y complica más el financiamiento de Milei",
+      "url": "https://www.eldestapeweb.com/economia/reserva-federal-define-este-miercoles-nueva-suba-tasas-presiona-dolar-complica-plan-economico-javier-milei-luis-caputo-20261207192047",
+      "detectado": "2026-12-08T05:49:54.706Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Alonso",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "detectado": "2026-12-08T05:49:54.706Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/exploto-interna-libertaria-caputo-menem-crece-tension-listas-2027-20261207170708",
+      "sitio": "El Destape",
+      "titulo": "Caputo advierte a los Menem que están conduciendo “al fracaso” y enciende la Rosada",
+      "url": "https://www.eldestapeweb.com/politica/exploto-interna-libertaria-caputo-menem-crece-tension-listas-2027-20261207170708",
+      "detectado": "2026-12-08T05:49:54.706Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-simplificada-intereses-anticipos-intimacion-efecto-liberatorio/",
+      "sitio": "Blog del Contador",
+      "titulo": "Ganancias simplificada: la intimación por intereses de anticipos no afecta el efecto liberatorio",
+      "url": "https://blogdelcontador.com.ar/ganancias-simplificada-intereses-anticipos-intimacion-efecto-liberatorio/",
+      "detectado": "2026-12-08T05:49:55.609Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/gratificacion-por-cese-gerente-ganancias-no-remunerativa/",
+      "sitio": "Blog del Contador",
+      "titulo": "Gratificación por cese de un gerente: cuándo paga Ganancias y cuándo es no remunerativa",
+      "url": "https://blogdelcontador.com.ar/gratificacion-por-cese-gerente-ganancias-no-remunerativa/",
+      "detectado": "2026-12-08T05:49:55.609Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/monotributo-facturas-cobradas-por-adelantado-recategorizacion-2027/",
+      "sitio": "Blog del Contador",
+      "titulo": "Monotributo: cómo se computan para la recategorización las facturas cobradas por adelantado",
+      "url": "https://blogdelcontador.com.ar/monotributo-facturas-cobradas-por-adelantado-recategorizacion-2027/",
+      "detectado": "2026-12-08T05:49:55.609Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/monotributo-baja-por-cese-actividad-termina-diciembre-2026/",
+      "sitio": "Blog del Contador",
+      "titulo": "Monotributo: cómo pedir la baja por cese si la actividad termina en diciembre",
+      "url": "https://blogdelcontador.com.ar/monotributo-baja-por-cese-actividad-termina-diciembre-2026/",
+      "detectado": "2026-12-08T05:49:55.609Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/sanidad-homologaron-el-acuerdo-salarial-del-cct-122-75-hasta-enero-de-2027/",
       "sitio": "Ignacio Online",
@@ -357,69 +420,6 @@
       "titulo": "$LIBRA: arman tribunal revisor a la medida de Milei para cerrar el caso definitivamente",
       "url": "https://www.eldestapeweb.com/politica/maniobra-judicial-busca-darle-cierre-definitivo-expediente-libra-deja-lupa-mile-2026124143927",
       "detectado": "2026-12-04T19:57:48.494Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "sitio": "El Destape",
-      "titulo": "Javier Milei presidente",
-      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "detectado": "2026-12-04T19:57:48.494Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-pidio-llevar-ajuste-mercosur-eliminar-arancel-comun-sur-2026124121348",
-      "sitio": "El Destape",
-      "titulo": "Milei pidió llevar el ajuste al Mercosur y eliminar el arancel común del Sur",
-      "url": "https://www.eldestapeweb.com/politica/milei-pidio-llevar-ajuste-mercosur-eliminar-arancel-comun-sur-2026124121348",
-      "detectado": "2026-12-04T19:57:48.494Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-llamo-delincuente-salvia-error-uca-no-altera-pobreza-2026124153251",
-      "sitio": "El Destape",
-      "titulo": "Milei llamó \"delincuente\" a Salvia por un “error” de la UCA que no altera la pobreza",
-      "url": "https://www.eldestapeweb.com/politica/milei-llamo-delincuente-salvia-error-uca-no-altera-pobreza-2026124153251",
-      "detectado": "2026-12-04T19:57:48.494Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/suba-tasas-estados-unidos-europa-impactara-dolar-argentino-202612415353",
-      "sitio": "El Destape",
-      "titulo": "La suba de tasas de las economías desarrolladas complica el frente cambiario de Milei",
-      "url": "https://www.eldestapeweb.com/economia/suba-tasas-estados-unidos-europa-impactara-dolar-argentino-202612415353",
-      "detectado": "2026-12-04T19:57:48.494Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/escalas-ganancias-sociedades-articulo-73-ejercicios-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "ARCA publicó la escala del impuesto a las ganancias para sociedades con ejercicios iniciados en 2027",
-      "url": "https://blogdelcontador.com.ar/escalas-ganancias-sociedades-articulo-73-ejercicios-2027/",
-      "detectado": "2026-12-04T19:57:49.744Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/impuestos-mendoza-2027-ley-impositiva-sellos-descuentos-cumplidores/",
-      "sitio": "Blog del Contador",
-      "titulo": "Mendoza sancionó su ley impositiva 2027: baja el impuesto de Sellos y mantiene descuentos de hasta 35% para quienes están al día",
-      "url": "https://blogdelcontador.com.ar/impuestos-mendoza-2027-ley-impositiva-sellos-descuentos-cumplidores/",
-      "detectado": "2026-12-04T19:57:49.744Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/clave-fiscal-hackeada-arca-empresas-denuncian-desvio-aportes-obra-social/",
-      "sitio": "Blog del Contador",
-      "titulo": "Empresas denuncian que hackearon su Clave Fiscal en ARCA y desviaron aportes de cientos de trabajadores a una obra social ajena",
-      "url": "https://blogdelcontador.com.ar/clave-fiscal-hackeada-arca-empresas-denuncian-desvio-aportes-obra-social/",
-      "detectado": "2026-12-04T19:57:49.744Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-jubilaciones-corte-suprema-aramouni-vulnerabilidad/",
-      "sitio": "Blog del Contador",
-      "titulo": "La Corte Suprema falló a favor de un jubilado de 87 años y reafirmó el límite al cobro de Ganancias por vulnerabilidad",
-      "url": "https://blogdelcontador.com.ar/ganancias-jubilaciones-corte-suprema-aramouni-vulnerabilidad/",
-      "detectado": "2026-12-04T19:57:49.744Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-declaracion-empleador-simplificacion-registral/",
-      "sitio": "Blog del Contador",
-      "titulo": "Fondo de Asistencia Laboral: ya se puede declarar en ARCA si la empresa está alcanzada",
-      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-declaracion-empleador-simplificacion-registral/",
-      "detectado": "2026-12-04T19:57:49.744Z"
     }
   ]
 }
