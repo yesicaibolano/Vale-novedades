@@ -1,6 +1,118 @@
 {
-  "actualizado": "2026-12-09T02:57:12.564Z",
+  "actualizado": "2026-12-09T19:30:47.760Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/saldo-tecnico-de-iva-simplifican-el-tramite-para-fabricantes-de-bienes-de-capital/",
+      "sitio": "Contadores en Red",
+      "titulo": "Saldo técnico de IVA: simplifican el trámite para fabricantes de bienes de capital",
+      "url": "https://contadoresenred.com/saldo-tecnico-de-iva-simplifican-el-tramite-para-fabricantes-de-bienes-de-capital/",
+      "detectado": "2026-12-09T19:30:41.302Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/recupero-de-iva-por-exportaciones-podra-utilizarse-para-cancelar-impuestos-por-importaciones/",
+      "sitio": "Contadores en Red",
+      "titulo": "Recupero de IVA por exportaciones: podrá utilizarse para cancelar impuestos por importaciones.",
+      "url": "https://contadoresenred.com/recupero-de-iva-por-exportaciones-podra-utilizarse-para-cancelar-impuestos-por-importaciones/",
+      "detectado": "2026-12-09T19:30:41.302Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/saldo-tecnico-de-iva-requisitos-del-nuevo-tramite-simplificado-para-fabricantes-de-bienes-de-capital/",
+      "sitio": "Ignacio Online",
+      "titulo": "Saldo técnico de IVA: requisitos del nuevo trámite simplificado para fabricantes de bienes de capital",
+      "url": "https://www.ignacioonline.com.ar/saldo-tecnico-de-iva-requisitos-del-nuevo-tramite-simplificado-para-fabricantes-de-bienes-de-capital/",
+      "detectado": "2026-12-09T19:30:42.186Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/iva-exportador-arca-habilita-su-uso-para-pagar-impuestos-de-importacion-desde-enero-de-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "IVA exportador: ARCA habilita su uso para pagar impuestos de importación desde enero de 2027",
+      "url": "https://www.ignacioonline.com.ar/iva-exportador-arca-habilita-su-uso-para-pagar-impuestos-de-importacion-desde-enero-de-2027/",
+      "detectado": "2026-12-09T19:30:42.186Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16085-ahora-en-repro-el-impacto-de-la-gestion-de-costos-en-la-rentabilidad-empresarial",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Ahora en RePro | El impacto de la gestión de costos en la rentabilidad empresarial",
+      "url": "https://www.cpba.com.ar/noticias/item/16085-ahora-en-repro-el-impacto-de-la-gestion-de-costos-en-la-rentabilidad-empresarial",
+      "detectado": "2026-12-09T19:30:45.446Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16083-el-caf-y-una-jornada-para-prevenir-el-ejercicio-ilegal-de-la-profesion",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "El CAF y una jornada para prevenir el ejercicio ilegal de la profesión",
+      "url": "https://www.cpba.com.ar/noticias/item/16083-el-caf-y-una-jornada-para-prevenir-el-ejercicio-ilegal-de-la-profesion",
+      "detectado": "2026-12-09T19:30:45.446Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/cruzan-plaza-mayo-karinistas-caputistas-esperan-ezeiza-libertario-20261209153658",
+      "sitio": "El Destape",
+      "titulo": "Se cruzan en Plaza de Mayo los karinistas y caputistas y esperan un \"Ezeiza libertario\"",
+      "url": "https://www.eldestapeweb.com/politica/cruzan-plaza-mayo-karinistas-caputistas-esperan-ezeiza-libertario-20261209153658",
+      "detectado": "2026-12-09T19:30:46.854Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/presupuesto-universitario-cin-rechazo-negociar-fuera-ley-exigio-11-billones-2027-20261209161652",
+      "sitio": "El Destape",
+      "titulo": "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para 2027",
+      "url": "https://www.eldestapeweb.com/politica/presupuesto-universitario-cin-rechazo-negociar-fuera-ley-exigio-11-billones-2027-20261209161652",
+      "detectado": "2026-12-09T19:30:46.854Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/dolar-2027-espera-wall-street-argentina-monedas-region-20261209120649",
+      "sitio": "El Destape",
+      "titulo": "Dólar 2027: Wall Street alerta por volatilidad cambiaria en la Argentina",
+      "url": "https://www.eldestapeweb.com/economia/dolar-2027-espera-wall-street-argentina-monedas-region-20261209120649",
+      "detectado": "2026-12-09T19:30:46.854Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/equipo-de-economia",
+      "sitio": "El Destape",
+      "titulo": "Por Equipo de Economía",
+      "url": "https://www.eldestapeweb.com/perfil/equipo-de-economia",
+      "detectado": "2026-12-09T19:30:46.854Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/milei-uca-todas-veces-uso-datos-defender-gestion-20261209141503",
+      "sitio": "El Destape",
+      "titulo": "Milei usó a la UCA para celebrar la baja de la pobreza y ahora invalida sus datos",
+      "url": "https://www.eldestapeweb.com/economia/milei-uca-todas-veces-uso-datos-defender-gestion-20261209141503",
+      "detectado": "2026-12-09T19:30:46.854Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/banco-central-reforma-carta-organica-ley-27833-valor-de-la-moneda/",
+      "sitio": "Blog del Contador",
+      "titulo": "Banco Central: se publicó la reforma de su Carta Orgánica, con la misión de preservar el valor de la moneda",
+      "url": "https://blogdelcontador.com.ar/banco-central-reforma-carta-organica-ley-27833-valor-de-la-moneda/",
+      "detectado": "2026-12-09T19:30:47.759Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/ley-competitividad-financiera-proyecto-plazos-fijos-negociables-cupones-tarjeta/",
+      "sitio": "Blog del Contador",
+      "titulo": "Competitividad Financiera: el Gobierno reenvió el proyecto con plazos fijos negociables y cupones de tarjeta para vender",
+      "url": "https://blogdelcontador.com.ar/ley-competitividad-financiera-proyecto-plazos-fijos-negociables-cupones-tarjeta/",
+      "detectado": "2026-12-09T19:30:47.759Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/clubes-asociaciones-civiles-cuando-facturar-cuotas-recibos-arca/",
+      "sitio": "Blog del Contador",
+      "titulo": "Clubes y asociaciones civiles: cuándo deben facturar las cuotas y cuándo alcanza con un recibo",
+      "url": "https://blogdelcontador.com.ar/clubes-asociaciones-civiles-cuando-facturar-cuotas-recibos-arca/",
+      "detectado": "2026-12-09T19:30:47.759Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/aguinaldo-diciembre-2026-ganancias-retencion-deducciones/",
+      "sitio": "Blog del Contador",
+      "titulo": "Aguinaldo de diciembre y Ganancias: cómo se calcula la retención y qué deducciones rigen en el segundo semestre",
+      "url": "https://blogdelcontador.com.ar/aguinaldo-diciembre-2026-ganancias-retencion-deducciones/",
+      "detectado": "2026-12-09T19:30:47.759Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/iva-saldo-tecnico-fabricantes-tramite-simplificado-resolucion-510-2026/",
+      "sitio": "Blog del Contador",
+      "titulo": "Bienes de capital: las fábricas que acumulan IVA a favor tendrán un trámite más simple para recuperarlo",
+      "url": "https://blogdelcontador.com.ar/iva-saldo-tecnico-fabricantes-tramite-simplificado-resolucion-510-2026/",
+      "detectado": "2026-12-09T19:30:47.759Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/pobreza-error-agustin-salvia-desnudar-manipulacion-indec-20261208171855",
       "sitio": "El Destape",
@@ -308,118 +420,6 @@
       "titulo": "Monitos con navaja",
       "url": "https://www.eldestapeweb.com/opinion/monitos-navaja-20261206000532",
       "detectado": "2026-12-06T04:28:56.555Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "sitio": "El Destape",
-      "titulo": "Por Claudio Scaletta",
-      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "detectado": "2026-12-06T04:28:56.555Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/me-das-dolar-milei-batalla-cultural-nino-cubano-20261205214411",
-      "sitio": "El Destape",
-      "titulo": "\"¿Me das un dólar?\". Milei, la batalla cultural y el niño cubano",
-      "url": "https://www.eldestapeweb.com/politica/me-das-dolar-milei-batalla-cultural-nino-cubano-20261205214411",
-      "detectado": "2026-12-06T04:28:56.555Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/rurales-uatre-acordo-nuevos-salarios-de-noviembre-2026-a-marzo-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "Rurales: UATRE acordó nuevos salarios de noviembre 2026 a marzo 2027",
-      "url": "https://www.ignacioonline.com.ar/rurales-uatre-acordo-nuevos-salarios-de-noviembre-2026-a-marzo-2027/",
-      "detectado": "2026-12-05T23:30:57.562Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-como-resolver-problemas-de-caracterizacion-en-entidades-sin-fines-de-lucro-y-consorcios/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: cómo resolver problemas de caracterización en entidades sin fines de lucro y consorcios",
-      "url": "https://www.ignacioonline.com.ar/fal-como-resolver-problemas-de-caracterizacion-en-entidades-sin-fines-de-lucro-y-consorcios/",
-      "detectado": "2026-12-05T23:30:57.562Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/acuerdo-tensa-ciudad-mientras-pro-reordena-poder-bonaerense-20261205180048",
-      "sitio": "El Destape",
-      "titulo": "El rol tutelar de Bullrich, el cierre bonaerense del PRO y tensión en la Ciudad",
-      "url": "https://www.eldestapeweb.com/politica/acuerdo-tensa-ciudad-mientras-pro-reordena-poder-bonaerense-20261205180048",
-      "detectado": "2026-12-05T23:31:02.382Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-plan-axel-kicillof-subir-salarios-si-llega-presidencia-ano-viene-20261205183915",
-      "sitio": "El Destape",
-      "titulo": "Kicillof quiere subir los salarios si llega a la presidencia",
-      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-plan-axel-kicillof-subir-salarios-si-llega-presidencia-ano-viene-20261205183915",
-      "detectado": "2026-12-05T23:31:02.382Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/roberto-navarro",
-      "sitio": "El Destape",
-      "titulo": "Por Roberto Navarro",
-      "url": "https://www.eldestapeweb.com/perfil/roberto-navarro",
-      "detectado": "2026-12-05T23:31:02.382Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/murio-roberto-salvarezza-luchador-incansable-20261205195436",
-      "sitio": "El Destape",
-      "titulo": "Enorme pérdida para el sistema científico",
-      "url": "https://www.eldestapeweb.com/sociedad/murio-roberto-salvarezza-luchador-incansable-20261205195436",
-      "detectado": "2026-12-05T23:31:02.382Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-5-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261205092825",
-      "sitio": "El Destape",
-      "titulo": "Karina dijo presente en el congreso de la juventud de LLA: \"Es increíble\"",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-5-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261205092825",
-      "detectado": "2026-12-05T23:31:02.382Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-mensaje-cristina-axel-derrota-digital-milei-economia-informe-conicet-advierte-aceleracion-corrida-cambiaria-20261205100046",
-      "sitio": "El Destape",
-      "titulo": "El mensaje de Cristina a Axel, la derrota de Milei y el demoledor informe sobre la corrida",
-      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-mensaje-cristina-axel-derrota-digital-milei-economia-informe-conicet-advierte-aceleracion-corrida-cambiaria-20261205100046",
-      "detectado": "2026-12-05T14:47:15.814Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/fal-entidades-sin-fines-de-lucro-y-problemas-para-obtener-el-certificado-mipyme-como-solucionarlos/",
-      "sitio": "Contadores en Red",
-      "titulo": "Fal. Entidades sin fines de lucro y problemas para la caracterización ¿Cómo solucionarlos?",
-      "url": "https://contadoresenred.com/fal-entidades-sin-fines-de-lucro-y-problemas-para-obtener-el-certificado-mipyme-como-solucionarlos/",
-      "detectado": "2026-12-05T04:52:12.060Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/ajuste-milei-profundiza-desigualdad-provincias-menos-fondos-mayor-presion-cuentas-locales-20261205000545",
-      "sitio": "El Destape",
-      "titulo": "El ajuste profundiza la desigualdad entre provincias: menos fondos y más presión",
-      "url": "https://www.eldestapeweb.com/economia/ajuste-milei-profundiza-desigualdad-provincias-menos-fondos-mayor-presion-cuentas-locales-20261205000545",
-      "detectado": "2026-12-05T04:52:18.361Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
-      "sitio": "El Destape",
-      "titulo": "Por Eugenia Rodríguez",
-      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
-      "detectado": "2026-12-05T04:52:18.362Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-necesita-pasar-verano-internas-video-matando-periodistas-caputo-pareja-20261205000545",
-      "sitio": "El Destape",
-      "titulo": "Milei necesita “pasar el verano” y las internas por el video \"matando\" periodistas",
-      "url": "https://www.eldestapeweb.com/politica/milei-necesita-pasar-verano-internas-video-matando-periodistas-caputo-pareja-20261205000545",
-      "detectado": "2026-12-05T04:52:18.362Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "sitio": "El Destape",
-      "titulo": "Por Jonathan Heguier",
-      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "detectado": "2026-12-05T04:52:18.362Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/marco-pont-operaciones-cobertura-oro-bcra-muestran-falta-profesionalidad-202612419364",
-      "sitio": "El Destape",
-      "titulo": "Marcó del Pont: hubo \"falta de profesionalidad\" en las coberturas sobre el oro del BCRA",
-      "url": "https://www.eldestapeweb.com/economia/marco-pont-operaciones-cobertura-oro-bcra-muestran-falta-profesionalidad-202612419364",
-      "detectado": "2026-12-05T04:52:18.362Z"
     }
   ]
 }
