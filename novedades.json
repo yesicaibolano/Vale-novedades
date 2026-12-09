@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-08T17:17:57.574Z",
+  "actualizado": "2026-12-09T02:57:12.564Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/pobreza-error-agustin-salvia-desnudar-manipulacion-indec-20261208171855",
+      "sitio": "El Destape",
+      "titulo": "El error de Salvia: desnudar la manipulación del Indec",
+      "url": "https://www.eldestapeweb.com/politica/pobreza-error-agustin-salvia-desnudar-manipulacion-indec-20261208171855",
+      "detectado": "2026-12-09T02:57:11.160Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/senadores-arrancaran-2027-otro-aumento-dieta-20261208195058",
+      "sitio": "El Destape",
+      "titulo": "Los senadores arrancarán el 2027 con otro aumento en su dieta",
+      "url": "https://www.eldestapeweb.com/politica/senadores-arrancaran-2027-otro-aumento-dieta-20261208195058",
+      "detectado": "2026-12-09T02:57:11.160Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "sitio": "El Destape",
+      "titulo": "Por Federico Pokorowski",
+      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "detectado": "2026-12-09T02:57:11.160Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/10-datos-economicos-preocupan-economia-milei-tres-anos-asumir-20261208173402",
+      "sitio": "El Destape",
+      "titulo": "Los 10 datos económicos de la economía de Milei, a tres años de asumir",
+      "url": "https://www.eldestapeweb.com/economia/10-datos-economicos-preocupan-economia-milei-tres-anos-asumir-20261208173402",
+      "detectado": "2026-12-09T02:57:11.160Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/sabe-muerte-romina-soledad-lescano-diaz-calafate-primer-parte-oficial-confirmo-hipotesis-20261208205742",
+      "sitio": "El Destape",
+      "titulo": "Muerte de Romina Soledad Lescano Díaz: la hipótesis del primer parte oficial",
+      "url": "https://www.eldestapeweb.com/sociedad/sabe-muerte-romina-soledad-lescano-diaz-calafate-primer-parte-oficial-confirmo-hipotesis-20261208205742",
+      "detectado": "2026-12-09T02:57:11.160Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/javier-milei-pidio-uca-tome-decision-numeros-pobreza-20261208124250",
       "sitio": "El Destape",
@@ -174,13 +209,6 @@
       "sitio": "El Destape",
       "titulo": "La semana de la rosca: LLA quiere que Milei tenga presupuesto y reforma electoral",
       "url": "https://www.eldestapeweb.com/politica/gobierno-negocia-contrarreloj-presupuesto-2027-suspension-paso-sesiones-extraordinarias-congreso-20261207000540",
-      "detectado": "2026-12-07T04:49:40.848Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "sitio": "El Destape",
-      "titulo": "Por Federico Pokorowski",
-      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
       "detectado": "2026-12-07T04:49:40.848Z"
     },
     {
@@ -392,34 +420,6 @@
       "titulo": "Marcó del Pont: hubo \"falta de profesionalidad\" en las coberturas sobre el oro del BCRA",
       "url": "https://www.eldestapeweb.com/economia/marco-pont-operaciones-cobertura-oro-bcra-muestran-falta-profesionalidad-202612419364",
       "detectado": "2026-12-05T04:52:18.362Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/fal-arca-habilito-la-declaracion-jurada-en-simplificacion-registral-paso-a-paso/",
-      "sitio": "Contadores en Red",
-      "titulo": "FAL: ARCA habilitó la declaración jurada en Simplificación Registral. Paso a paso",
-      "url": "https://contadoresenred.com/fal-arca-habilito-la-declaracion-jurada-en-simplificacion-registral-paso-a-paso/",
-      "detectado": "2026-12-04T19:57:40.972Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/impuesto-a-las-ganancias-personas-juridicas-escala-2027/",
-      "sitio": "Contadores en Red",
-      "titulo": "Impuesto a las Ganancias Personas Jurídicas Escala 2027",
-      "url": "https://contadoresenred.com/impuesto-a-las-ganancias-personas-juridicas-escala-2027/",
-      "detectado": "2026-12-04T19:57:40.972Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/bienes-personales-2026-minimo-no-imponible-casa-habitacion-y-escala-de-alicuotas/",
-      "sitio": "Contadores en Red",
-      "titulo": "Bienes Personales 2026: mínimo no imponible, casa-habitación y escala de alícuotas",
-      "url": "https://contadoresenred.com/bienes-personales-2026-minimo-no-imponible-casa-habitacion-y-escala-de-alicuotas/",
-      "detectado": "2026-12-04T19:57:40.972Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-arca-habilito-la-declaracion-de-empleador-alcanzado-o-excluido-en-simplificacion-registral/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: ARCA habilitó la declaración de empleador alcanzado o excluido en Simplificación Registral",
-      "url": "https://www.ignacioonline.com.ar/fal-arca-habilito-la-declaracion-de-empleador-alcanzado-o-excluido-en-simplificacion-registral/",
-      "detectado": "2026-12-04T19:57:43.046Z"
     }
   ]
 }
