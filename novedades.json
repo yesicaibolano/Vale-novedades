@@ -1,6 +1,69 @@
 {
-  "actualizado": "2026-12-09T19:30:47.760Z",
+  "actualizado": "2026-12-10T11:44:22.754Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-una-declaracion-jurada-de-arca-que-puede-inducir-a-error/",
+      "sitio": "Ignacio Online",
+      "titulo": "FAL: una declaración jurada de ARCA que puede inducir a error",
+      "url": "https://www.ignacioonline.com.ar/fal-una-declaracion-jurada-de-arca-que-puede-inducir-a-error/",
+      "detectado": "2026-12-10T11:44:16.285Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-insiste-mayoria-rechaza-politica-pobreza-le-cree-uca-20261210000546",
+      "sitio": "El Destape",
+      "titulo": "Milei insiste, pero la mayoría rechaza su política contra la pobreza y le cree a la UCA",
+      "url": "https://www.eldestapeweb.com/politica/milei-insiste-mayoria-rechaza-politica-pobreza-le-cree-uca-20261210000546",
+      "detectado": "2026-12-10T11:44:21.606Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Cibeira",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "detectado": "2026-12-10T11:44:21.606Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/estrategia-inutil-esconder-pobres-20261210000546",
+      "sitio": "El Destape",
+      "titulo": "La estrategia inútil de esconder pobres",
+      "url": "https://www.eldestapeweb.com/economia/estrategia-inutil-esconder-pobres-20261210000546",
+      "detectado": "2026-12-10T11:44:21.606Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "sitio": "El Destape",
+      "titulo": "Por Claudio Scaletta",
+      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "detectado": "2026-12-10T11:44:21.606Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/derrota-peronismo-interna-bullrich-encuestas-preocupan-milei-cara-2027-20261210000546",
+      "sitio": "El Destape",
+      "titulo": "El duro panorama para Javier Milei según distintas encuestas",
+      "url": "https://www.eldestapeweb.com/politica/derrota-peronismo-interna-bullrich-encuestas-preocupan-milei-cara-2027-20261210000546",
+      "detectado": "2026-12-10T11:44:21.606Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/leyes-impositivas-2027-buenos-aires-santa-fe-cordoba-presupuesto-proyectos/",
+      "sitio": "Blog del Contador",
+      "titulo": "Leyes impositivas 2027: Buenos Aires, Santa Fe y Córdoba avanzan con sus presupuestos y los cambios en los impuestos provinciales",
+      "url": "https://blogdelcontador.com.ar/leyes-impositivas-2027-buenos-aires-santa-fe-cordoba-presupuesto-proyectos/",
+      "detectado": "2026-12-10T11:44:22.754Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/salario-minimo-por-decreto-bianco-500000-milei/",
+      "sitio": "Blog del Contador",
+      "titulo": "Salario mínimo por decreto: el ministro bonaerense Carlos Bianco propone llevarlo a $500.000 y Milei lo rechaza",
+      "url": "https://blogdelcontador.com.ar/salario-minimo-por-decreto-bianco-500000-milei/",
+      "detectado": "2026-12-10T11:44:22.754Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/paritaria-uom-diciembre-2026-aumento-4-gratificacion-40000-aguinaldo/",
+      "sitio": "Blog del Contador",
+      "titulo": "Metalúrgicos: en diciembre rige un aumento del 4% y una gratificación de $40.000 que se computa para el aguinaldo",
+      "url": "https://blogdelcontador.com.ar/paritaria-uom-diciembre-2026-aumento-4-gratificacion-40000-aguinaldo/",
+      "detectado": "2026-12-10T11:44:22.754Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/saldo-tecnico-de-iva-simplifican-el-tramite-para-fabricantes-de-bienes-de-capital/",
       "sitio": "Contadores en Red",
@@ -357,69 +420,6 @@
       "titulo": "Vivo | River golea a Independiente con un Correa imparable",
       "url": "https://www.eldestapeweb.com/centroatras/futbol/river-enfrenta-independiente-local-semifinal-infarto-20261206185721",
       "detectado": "2026-12-06T23:40:44.365Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/ataque-a-la-prensa",
-      "sitio": "El Destape",
-      "titulo": "Ataque a la prensa",
-      "url": "https://www.eldestapeweb.com/tag/ataque-a-la-prensa",
-      "detectado": "2026-12-06T23:40:44.365Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-volvio-atacar-periodistas-apunto-precario-comentarios-tildo-sicarios-noticias-20261206164353",
-      "sitio": "El Destape",
-      "titulo": "Milei, nuevamente contra los periodistas: \"Sicarios de las noticias\"",
-      "url": "https://www.eldestapeweb.com/politica/milei-volvio-atacar-periodistas-apunto-precario-comentarios-tildo-sicarios-noticias-20261206164353",
-      "detectado": "2026-12-06T23:40:44.365Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/lider-opositor-eisenkot-anuncio-consiguio-formar-gobierno-israel-20261206162737",
-      "sitio": "El Destape",
-      "titulo": "El líder opositor Eisenkot anunció que consiguió formar Gobierno en Israel",
-      "url": "https://www.eldestapeweb.com/internacionales/lider-opositor-eisenkot-anuncio-consiguio-formar-gobierno-israel-20261206162737",
-      "detectado": "2026-12-06T23:40:44.365Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/centroatras/motor/franco-colapinto-sufrio-mala-largada-no-pudo-remontar-cerro-ano-11-abu-dhabi-20261206113400",
-      "sitio": "El Destape",
-      "titulo": "Colapinto sufrió la mala largada, no pudo remontar y cerró el año 11°",
-      "url": "https://www.eldestapeweb.com/centroatras/motor/franco-colapinto-sufrio-mala-largada-no-pudo-remontar-cerro-ano-11-abu-dhabi-20261206113400",
-      "detectado": "2026-12-06T14:45:57.630Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/cristina-kicillof-reunion-habla-mucho-no-parece-estar-cerca-20261206000532",
-      "sitio": "El Destape",
-      "titulo": "Cristina y Kicillof: una reunión de la que se habla mucho, pero no parece estar cerca",
-      "url": "https://www.eldestapeweb.com/politica/cristina-kicillof-reunion-habla-mucho-no-parece-estar-cerca-20261206000532",
-      "detectado": "2026-12-06T14:45:57.630Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Cibeira",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "detectado": "2026-12-06T14:45:57.630Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/formula-peronismo-no-colabore-campana-milei-20261206000532",
-      "sitio": "El Destape",
-      "titulo": "La fórmula de un peronismo que no colabore con la campaña de Milei",
-      "url": "https://www.eldestapeweb.com/politica/formula-peronismo-no-colabore-campana-milei-20261206000532",
-      "detectado": "2026-12-06T04:28:56.555Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/trampa-economica-milei-recesion-dolar-corrida-cambiaria-20261206000532",
-      "sitio": "El Destape",
-      "titulo": "Recesión y corrida cambiaria",
-      "url": "https://www.eldestapeweb.com/economia/trampa-economica-milei-recesion-dolar-corrida-cambiaria-20261206000532",
-      "detectado": "2026-12-06T04:28:56.555Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/opinion/monitos-navaja-20261206000532",
-      "sitio": "El Destape",
-      "titulo": "Monitos con navaja",
-      "url": "https://www.eldestapeweb.com/opinion/monitos-navaja-20261206000532",
-      "detectado": "2026-12-06T04:28:56.555Z"
     }
   ]
 }
