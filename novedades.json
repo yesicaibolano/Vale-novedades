@@ -1,6 +1,125 @@
 {
-  "actualizado": "2026-12-11T04:51:51.862Z",
+  "actualizado": "2026-12-11T22:31:04.985Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/fal-la-cnv-amplia-el-plazo-para-resolver-la-duplicidad-de-cuit/",
+      "sitio": "Contadores en Red",
+      "titulo": "FAL: la CNV amplía el plazo para resolver la duplicidad de CUIT",
+      "url": "https://contadoresenred.com/fal-la-cnv-amplia-el-plazo-para-resolver-la-duplicidad-de-cuit/",
+      "detectado": "2026-12-11T22:30:58.549Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/igj-y-arca-unifican-los-tramites-de-inscripcion-obtencion-de-cuit-y-modificacion-de-datos/",
+      "sitio": "Contadores en Red",
+      "titulo": "IGJ y ARCA: unifican los trámites de inscripción, obtención de CUIT y modificación de datos",
+      "url": "https://contadoresenred.com/igj-y-arca-unifican-los-tramites-de-inscripcion-obtencion-de-cuit-y-modificacion-de-datos/",
+      "detectado": "2026-12-11T22:30:58.550Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/arca-adelanta-al-23-de-diciembre-determinados-vencimientos/",
+      "sitio": "Contadores en Red",
+      "titulo": "ARCA adelanta al 23 de diciembre determinados vencimientos",
+      "url": "https://contadoresenred.com/arca-adelanta-al-23-de-diciembre-determinados-vencimientos/",
+      "detectado": "2026-12-11T22:30:58.550Z"
+    },
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/impuestos/2645-arca-se-anticipa-el-vencimiento-de-iva-y-de-otros-impuestos.html",
+      "sitio": "Jorge Vega",
+      "titulo": "ARCA - Se anticipa el vencimiento de IVA y de otros impuestos",
+      "url": "https://jorgevega.com.ar/impuestos/2645-arca-se-anticipa-el-vencimiento-de-iva-y-de-otros-impuestos.html",
+      "detectado": "2026-12-11T22:30:58.986Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/igj-arca-cuit-soda-rg-5935-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "IGJ y ARCA unifican la inscripción y la obtención de CUIT mediante S.O.D.A.",
+      "url": "https://www.ignacioonline.com.ar/igj-arca-cuit-soda-rg-5935-2026/",
+      "detectado": "2026-12-11T22:30:59.716Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/arca-adelanta-vencimientos-23-diciembre-2026-iva/",
+      "sitio": "Ignacio Online",
+      "titulo": "ARCA adelanta al 23 de diciembre vencimientos de IVA y otros impuestos",
+      "url": "https://www.ignacioonline.com.ar/arca-adelanta-vencimientos-23-diciembre-2026-iva/",
+      "detectado": "2026-12-11T22:30:59.716Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16089-nuestro-consejo-presente-en-la-junta-de-gobierno-de-la-facpce-en-el-calafate",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Nuestro Consejo, presente en la Junta de Gobierno de la FACPCE en El Calafate",
+      "url": "https://www.cpba.com.ar/noticias/item/16089-nuestro-consejo-presente-en-la-junta-de-gobierno-de-la-facpce-en-el-calafate",
+      "detectado": "2026-12-11T22:31:02.686Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16090-ahora-en-repro-formulario-futuro-y-sus-costos-invisibles-cuando-una-obligacion-administrativa-deja-de-ser-razonable",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Ahora en RePro | Formulario FUTURO y sus costos invisibles: ¿Cuándo una obligación administrativa deja…",
+      "url": "https://www.cpba.com.ar/noticias/item/16090-ahora-en-repro-formulario-futuro-y-sus-costos-invisibles-cuando-una-obligacion-administrativa-deja-de-ser-razonable",
+      "detectado": "2026-12-11T22:31:02.686Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/oro-caputo-envio-londres-quedo-tiro-embargo-20261211185752",
+      "sitio": "El Destape",
+      "titulo": "El oro que Caputo envió a Londres ¿quedó a tiro de embargo?",
+      "url": "https://www.eldestapeweb.com/economia/oro-caputo-envio-londres-quedo-tiro-embargo-20261211185752",
+      "detectado": "2026-12-11T22:31:04.158Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "sitio": "El Destape",
+      "titulo": "Por Sebastián Premici",
+      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "detectado": "2026-12-11T22:31:04.159Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/libra-borde-cierre-definitivo-nuevo-fallo-favor-milei-20261211160847",
+      "sitio": "El Destape",
+      "titulo": "$LIBRA: una decisión de Casación dejó el caso al borde del cierre final",
+      "url": "https://www.eldestapeweb.com/politica/libra-borde-cierre-definitivo-nuevo-fallo-favor-milei-20261211160847",
+      "detectado": "2026-12-11T22:31:04.159Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "sitio": "El Destape",
+      "titulo": "Por Franco Mizrahi",
+      "url": "https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "detectado": "2026-12-11T22:31:04.159Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-lla-no-tendran-candidato-gobernador-neuquen-20261211181508",
+      "sitio": "El Destape",
+      "titulo": "Lo confirmó Karina: Milei y LLA no tendrán candidato a gobernador en Neuquén",
+      "url": "https://www.eldestapeweb.com/politica/milei-lla-no-tendran-candidato-gobernador-neuquen-20261211181508",
+      "detectado": "2026-12-11T22:31:04.159Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-sueldo-diciembre-cobrado-enero-2027-retencion-provisoria/",
+      "sitio": "Blog del Contador",
+      "titulo": "Ganancias: los sueldos de diciembre que se cobren en enero tendrán una retención provisoria y la diferencia se devolverá en febrero",
+      "url": "https://blogdelcontador.com.ar/ganancias-sueldo-diciembre-cobrado-enero-2027-retencion-provisoria/",
+      "detectado": "2026-12-11T22:31:04.985Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/rio-negro-ley-impositiva-2027-tope-30-inmobiliario-automotor/",
+      "sitio": "Blog del Contador",
+      "titulo": "Río Negro: la ley impositiva 2027 limita en 30% el aumento de Inmobiliario y Automotor y da hasta 20% de descuento por pago anual",
+      "url": "https://blogdelcontador.com.ar/rio-negro-ley-impositiva-2027-tope-30-inmobiliario-automotor/",
+      "detectado": "2026-12-11T22:31:04.985Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/vencimientos-diciembre-2026-arca-adelanta-23-iva-cuit-8-9-rg-5934/",
+      "sitio": "Blog del Contador",
+      "titulo": "Vencimientos de diciembre: ARCA adelantó al 23 el IVA y otras obligaciones que vencían el 24 y el 29",
+      "url": "https://blogdelcontador.com.ar/vencimientos-diciembre-2026-arca-adelanta-23-iva-cuit-8-9-rg-5934/",
+      "detectado": "2026-12-11T22:31:04.985Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-cnv-cuit-duplicadas-plazo-21-diciembre/",
+      "sitio": "Blog del Contador",
+      "titulo": "Fondo de Asistencia Laboral: la CNV amplió hasta el 21 de diciembre el plazo para completar los datos de contratos por CUIT duplicadas",
+      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-cnv-cuit-duplicadas-plazo-21-diciembre/",
+      "detectado": "2026-12-11T22:31:04.985Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/yerba-mate-pasa-del-remito-al-documento-de-transito-sanitario-vegetal-electronico-dtv-e/",
       "sitio": "Contadores en Red",
@@ -301,125 +420,6 @@
       "titulo": "Los senadores arrancarán el 2027 con otro aumento en su dieta",
       "url": "https://www.eldestapeweb.com/politica/senadores-arrancaran-2027-otro-aumento-dieta-20261208195058",
       "detectado": "2026-12-09T02:57:11.160Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "sitio": "El Destape",
-      "titulo": "Por Federico Pokorowski",
-      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "detectado": "2026-12-09T02:57:11.160Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/10-datos-economicos-preocupan-economia-milei-tres-anos-asumir-20261208173402",
-      "sitio": "El Destape",
-      "titulo": "Los 10 datos económicos de la economía de Milei, a tres años de asumir",
-      "url": "https://www.eldestapeweb.com/economia/10-datos-economicos-preocupan-economia-milei-tres-anos-asumir-20261208173402",
-      "detectado": "2026-12-09T02:57:11.160Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/sabe-muerte-romina-soledad-lescano-diaz-calafate-primer-parte-oficial-confirmo-hipotesis-20261208205742",
-      "sitio": "El Destape",
-      "titulo": "Muerte de Romina Soledad Lescano Díaz: la hipótesis del primer parte oficial",
-      "url": "https://www.eldestapeweb.com/sociedad/sabe-muerte-romina-soledad-lescano-diaz-calafate-primer-parte-oficial-confirmo-hipotesis-20261208205742",
-      "detectado": "2026-12-09T02:57:11.160Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/javier-milei-pidio-uca-tome-decision-numeros-pobreza-20261208124250",
-      "sitio": "El Destape",
-      "titulo": "Milei volvió a atacar a Salvia y apretó a la UCA para que tome medidas",
-      "url": "https://www.eldestapeweb.com/politica/javier-milei-pidio-uca-tome-decision-numeros-pobreza-20261208124250",
-      "detectado": "2026-12-08T17:17:56.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/universidades-esperan-contrapropuesta-gobierno-presupuesto-20261208120123",
-      "sitio": "El Destape",
-      "titulo": "Las universidades esperan una contrapropuesta del Gobierno por el presupuesto",
-      "url": "https://www.eldestapeweb.com/politica/universidades-esperan-contrapropuesta-gobierno-presupuesto-20261208120123",
-      "detectado": "2026-12-08T17:17:56.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "sitio": "El Destape",
-      "titulo": "Javier Milei presidente",
-      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "detectado": "2026-12-08T17:17:56.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-viaja-mar-plata-sera-recibido-protesta-gastronomicos-20261208083639",
-      "sitio": "El Destape",
-      "titulo": "Milei viaja a Mar del Plata y será recibido por una protesta de gastronómicos",
-      "url": "https://www.eldestapeweb.com/politica/milei-viaja-mar-plata-sera-recibido-protesta-gastronomicos-20261208083639",
-      "detectado": "2026-12-08T17:17:56.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/recuperar-salario-minimo-recuperar-economia-20261208112247",
-      "sitio": "El Destape",
-      "titulo": "Recuperar el salario mínimo para recuperar la economía",
-      "url": "https://www.eldestapeweb.com/economia/recuperar-salario-minimo-recuperar-economia-20261208112247",
-      "detectado": "2026-12-08T17:17:56.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-cada-vez-peor-rankings-libertad-expresion-argentina-perdio-ocho-puntos-indice-libertades-civicas-20261207221620",
-      "sitio": "El Destape",
-      "titulo": "La libertad retrocede",
-      "url": "https://www.eldestapeweb.com/politica/milei-cada-vez-peor-rankings-libertad-expresion-argentina-perdio-ocho-puntos-indice-libertades-civicas-20261207221620",
-      "detectado": "2026-12-08T05:49:54.706Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/noelia-barral-grigera",
-      "sitio": "El Destape",
-      "titulo": "Por Noelia Barral Grigera",
-      "url": "https://www.eldestapeweb.com/perfil/noelia-barral-grigera",
-      "detectado": "2026-12-08T05:49:54.706Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/reserva-federal-define-este-miercoles-nueva-suba-tasas-presiona-dolar-complica-plan-economico-javier-milei-luis-caputo-20261207192047",
-      "sitio": "El Destape",
-      "titulo": "La Fed decide si sube la tasa y complica más el financiamiento de Milei",
-      "url": "https://www.eldestapeweb.com/economia/reserva-federal-define-este-miercoles-nueva-suba-tasas-presiona-dolar-complica-plan-economico-javier-milei-luis-caputo-20261207192047",
-      "detectado": "2026-12-08T05:49:54.706Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Alonso",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
-      "detectado": "2026-12-08T05:49:54.706Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/exploto-interna-libertaria-caputo-menem-crece-tension-listas-2027-20261207170708",
-      "sitio": "El Destape",
-      "titulo": "Caputo advierte a los Menem que están conduciendo “al fracaso” y enciende la Rosada",
-      "url": "https://www.eldestapeweb.com/politica/exploto-interna-libertaria-caputo-menem-crece-tension-listas-2027-20261207170708",
-      "detectado": "2026-12-08T05:49:54.706Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-simplificada-intereses-anticipos-intimacion-efecto-liberatorio/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ganancias simplificada: la intimación por intereses de anticipos no afecta el efecto liberatorio",
-      "url": "https://blogdelcontador.com.ar/ganancias-simplificada-intereses-anticipos-intimacion-efecto-liberatorio/",
-      "detectado": "2026-12-08T05:49:55.609Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/gratificacion-por-cese-gerente-ganancias-no-remunerativa/",
-      "sitio": "Blog del Contador",
-      "titulo": "Gratificación por cese de un gerente: cuándo paga Ganancias y cuándo es no remunerativa",
-      "url": "https://blogdelcontador.com.ar/gratificacion-por-cese-gerente-ganancias-no-remunerativa/",
-      "detectado": "2026-12-08T05:49:55.609Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/monotributo-facturas-cobradas-por-adelantado-recategorizacion-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Monotributo: cómo se computan para la recategorización las facturas cobradas por adelantado",
-      "url": "https://blogdelcontador.com.ar/monotributo-facturas-cobradas-por-adelantado-recategorizacion-2027/",
-      "detectado": "2026-12-08T05:49:55.609Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/monotributo-baja-por-cese-actividad-termina-diciembre-2026/",
-      "sitio": "Blog del Contador",
-      "titulo": "Monotributo: cómo pedir la baja por cese si la actividad termina en diciembre",
-      "url": "https://blogdelcontador.com.ar/monotributo-baja-por-cese-actividad-termina-diciembre-2026/",
-      "detectado": "2026-12-08T05:49:55.609Z"
     }
   ]
 }
