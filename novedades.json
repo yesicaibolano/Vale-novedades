@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-11T22:31:04.985Z",
+  "actualizado": "2026-12-12T12:38:07.531Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/menos-empresas-despidos-firmas-chicas-explican-70-desaparecieron-20261212000521",
+      "sitio": "El Destape",
+      "titulo": "Menos empresas y más despidos: las firmas chicas explican el 70% de las que desaparecieron",
+      "url": "https://www.eldestapeweb.com/economia/menos-empresas-despidos-firmas-chicas-explican-70-desaparecieron-20261212000521",
+      "detectado": "2026-12-12T12:38:06.626Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "sitio": "El Destape",
+      "titulo": "Por Eugenia Rodríguez",
+      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "detectado": "2026-12-12T12:38:06.627Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/alerta-milei-arranca-toma-daca-eeuu-pone-juego-gobierno-recompra-deuda-20261212000521",
+      "sitio": "El Destape",
+      "titulo": "Milei arranca un toma y daca con EEUU y pone en juego su Gobierno con la recompra de deuda",
+      "url": "https://www.eldestapeweb.com/politica/alerta-milei-arranca-toma-daca-eeuu-pone-juego-gobierno-recompra-deuda-20261212000521",
+      "detectado": "2026-12-12T12:38:06.627Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "sitio": "El Destape",
+      "titulo": "Por Jonathan Heguier",
+      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "detectado": "2026-12-12T12:38:06.627Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/uienes-dos-jueces-blindaron-milei-dejaron-caso-libra-borde-cierre-definitivo-20261212000521",
+      "sitio": "El Destape",
+      "titulo": "Quiénes son los dos jueces que blindaron al presidente Javier Milei en el caso $LIBRA",
+      "url": "https://www.eldestapeweb.com/politica/uienes-dos-jueces-blindaron-milei-dejaron-caso-libra-borde-cierre-definitivo-20261212000521",
+      "detectado": "2026-12-12T12:38:06.627Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-construccion-arca-respuesta-declaracion-empleador/",
+      "sitio": "Blog del Contador",
+      "titulo": "ARCA aclaró cómo funciona la exclusión de los trabajadores de la construcción del Fondo de Asistencia Laboral",
+      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-construccion-arca-respuesta-declaracion-empleador/",
+      "detectado": "2026-12-12T12:38:07.531Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/fal-la-cnv-amplia-el-plazo-para-resolver-la-duplicidad-de-cuit/",
       "sitio": "Contadores en Red",
@@ -378,48 +420,6 @@
       "titulo": "Banco Central: se publicó la reforma de su Carta Orgánica, con la misión de preservar el valor de la moneda",
       "url": "https://blogdelcontador.com.ar/banco-central-reforma-carta-organica-ley-27833-valor-de-la-moneda/",
       "detectado": "2026-12-09T19:30:47.759Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ley-competitividad-financiera-proyecto-plazos-fijos-negociables-cupones-tarjeta/",
-      "sitio": "Blog del Contador",
-      "titulo": "Competitividad Financiera: el Gobierno reenvió el proyecto con plazos fijos negociables y cupones de tarjeta para vender",
-      "url": "https://blogdelcontador.com.ar/ley-competitividad-financiera-proyecto-plazos-fijos-negociables-cupones-tarjeta/",
-      "detectado": "2026-12-09T19:30:47.759Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/clubes-asociaciones-civiles-cuando-facturar-cuotas-recibos-arca/",
-      "sitio": "Blog del Contador",
-      "titulo": "Clubes y asociaciones civiles: cuándo deben facturar las cuotas y cuándo alcanza con un recibo",
-      "url": "https://blogdelcontador.com.ar/clubes-asociaciones-civiles-cuando-facturar-cuotas-recibos-arca/",
-      "detectado": "2026-12-09T19:30:47.759Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/aguinaldo-diciembre-2026-ganancias-retencion-deducciones/",
-      "sitio": "Blog del Contador",
-      "titulo": "Aguinaldo de diciembre y Ganancias: cómo se calcula la retención y qué deducciones rigen en el segundo semestre",
-      "url": "https://blogdelcontador.com.ar/aguinaldo-diciembre-2026-ganancias-retencion-deducciones/",
-      "detectado": "2026-12-09T19:30:47.759Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/iva-saldo-tecnico-fabricantes-tramite-simplificado-resolucion-510-2026/",
-      "sitio": "Blog del Contador",
-      "titulo": "Bienes de capital: las fábricas que acumulan IVA a favor tendrán un trámite más simple para recuperarlo",
-      "url": "https://blogdelcontador.com.ar/iva-saldo-tecnico-fabricantes-tramite-simplificado-resolucion-510-2026/",
-      "detectado": "2026-12-09T19:30:47.759Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/pobreza-error-agustin-salvia-desnudar-manipulacion-indec-20261208171855",
-      "sitio": "El Destape",
-      "titulo": "El error de Salvia: desnudar la manipulación del Indec",
-      "url": "https://www.eldestapeweb.com/politica/pobreza-error-agustin-salvia-desnudar-manipulacion-indec-20261208171855",
-      "detectado": "2026-12-09T02:57:11.160Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/senadores-arrancaran-2027-otro-aumento-dieta-20261208195058",
-      "sitio": "El Destape",
-      "titulo": "Los senadores arrancarán el 2027 con otro aumento en su dieta",
-      "url": "https://www.eldestapeweb.com/politica/senadores-arrancaran-2027-otro-aumento-dieta-20261208195058",
-      "detectado": "2026-12-09T02:57:11.160Z"
     }
   ]
 }
