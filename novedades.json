@@ -1,6 +1,55 @@
 {
-  "actualizado": "2026-12-12T12:38:07.531Z",
+  "actualizado": "2026-12-13T07:07:37.692Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-validar-id-simplificacion-registral-arca/",
+      "sitio": "Ignacio Online",
+      "titulo": "FAL: ya se puede validar el ID-FAL en Simplificación Registral de ARCA",
+      "url": "https://www.ignacioonline.com.ar/fal-validar-id-simplificacion-registral-arca/",
+      "detectado": "2026-12-13T07:07:32.332Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-aguinaldo-diciembre-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "Empleados de Comercio: aguinaldo de diciembre 2026 con ejemplos",
+      "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-aguinaldo-diciembre-2026/",
+      "detectado": "2026-12-13T07:07:32.333Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/boomerang-milei-camino-final-incierto-20261213000534",
+      "sitio": "El Destape",
+      "titulo": "Un boomerang para Milei camino a un final incierto",
+      "url": "https://www.eldestapeweb.com/politica/boomerang-milei-camino-final-incierto-20261213000534",
+      "detectado": "2026-12-13T07:07:36.777Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/milei-caputo-alcanzaran-dolares-pagar-deuda-evitar-corrida-volvera-cepo-20261213000534",
+      "sitio": "El Destape",
+      "titulo": "La deuda y el riesgo de una corrida",
+      "url": "https://www.eldestapeweb.com/economia/milei-caputo-alcanzaran-dolares-pagar-deuda-evitar-corrida-volvera-cepo-20261213000534",
+      "detectado": "2026-12-13T07:07:36.777Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/milei-milei-milei-tres-anos-ajuste-recesion-transformaciones-estructurales-20261213000534",
+      "sitio": "El Destape",
+      "titulo": "Milei, Milei, Milei",
+      "url": "https://www.eldestapeweb.com/economia/milei-milei-milei-tres-anos-ajuste-recesion-transformaciones-estructurales-20261213000534",
+      "detectado": "2026-12-13T07:07:36.777Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "sitio": "El Destape",
+      "titulo": "Por Claudio Scaletta",
+      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "detectado": "2026-12-13T07:07:36.777Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/river-levanto-ano-complicado-quedo-torneo-clausura-penales-20261212215500",
+      "sitio": "El Destape",
+      "titulo": "River levantó un año complicado y se quedó con el Torneo Clausura por penales",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/river-levanto-ano-complicado-quedo-torneo-clausura-penales-20261212215500",
+      "detectado": "2026-12-13T07:07:36.777Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/menos-empresas-despidos-firmas-chicas-explican-70-desaparecieron-20261212000521",
       "sitio": "El Destape",
@@ -303,13 +352,6 @@
       "detectado": "2026-12-10T11:44:21.606Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "sitio": "El Destape",
-      "titulo": "Por Claudio Scaletta",
-      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "detectado": "2026-12-10T11:44:21.606Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/politica/derrota-peronismo-interna-bullrich-encuestas-preocupan-milei-cara-2027-20261210000546",
       "sitio": "El Destape",
       "titulo": "El duro panorama para Javier Milei según distintas encuestas",
@@ -378,48 +420,6 @@
       "titulo": "El CAF y una jornada para prevenir el ejercicio ilegal de la profesión",
       "url": "https://www.cpba.com.ar/noticias/item/16083-el-caf-y-una-jornada-para-prevenir-el-ejercicio-ilegal-de-la-profesion",
       "detectado": "2026-12-09T19:30:45.446Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/cruzan-plaza-mayo-karinistas-caputistas-esperan-ezeiza-libertario-20261209153658",
-      "sitio": "El Destape",
-      "titulo": "Se cruzan en Plaza de Mayo los karinistas y caputistas y esperan un \"Ezeiza libertario\"",
-      "url": "https://www.eldestapeweb.com/politica/cruzan-plaza-mayo-karinistas-caputistas-esperan-ezeiza-libertario-20261209153658",
-      "detectado": "2026-12-09T19:30:46.854Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/presupuesto-universitario-cin-rechazo-negociar-fuera-ley-exigio-11-billones-2027-20261209161652",
-      "sitio": "El Destape",
-      "titulo": "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para 2027",
-      "url": "https://www.eldestapeweb.com/politica/presupuesto-universitario-cin-rechazo-negociar-fuera-ley-exigio-11-billones-2027-20261209161652",
-      "detectado": "2026-12-09T19:30:46.854Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/dolar-2027-espera-wall-street-argentina-monedas-region-20261209120649",
-      "sitio": "El Destape",
-      "titulo": "Dólar 2027: Wall Street alerta por volatilidad cambiaria en la Argentina",
-      "url": "https://www.eldestapeweb.com/economia/dolar-2027-espera-wall-street-argentina-monedas-region-20261209120649",
-      "detectado": "2026-12-09T19:30:46.854Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/equipo-de-economia",
-      "sitio": "El Destape",
-      "titulo": "Por Equipo de Economía",
-      "url": "https://www.eldestapeweb.com/perfil/equipo-de-economia",
-      "detectado": "2026-12-09T19:30:46.854Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/milei-uca-todas-veces-uso-datos-defender-gestion-20261209141503",
-      "sitio": "El Destape",
-      "titulo": "Milei usó a la UCA para celebrar la baja de la pobreza y ahora invalida sus datos",
-      "url": "https://www.eldestapeweb.com/economia/milei-uca-todas-veces-uso-datos-defender-gestion-20261209141503",
-      "detectado": "2026-12-09T19:30:46.854Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/banco-central-reforma-carta-organica-ley-27833-valor-de-la-moneda/",
-      "sitio": "Blog del Contador",
-      "titulo": "Banco Central: se publicó la reforma de su Carta Orgánica, con la misión de preservar el valor de la moneda",
-      "url": "https://blogdelcontador.com.ar/banco-central-reforma-carta-organica-ley-27833-valor-de-la-moneda/",
-      "detectado": "2026-12-09T19:30:47.759Z"
     }
   ]
 }
