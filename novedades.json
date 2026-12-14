@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-13T07:07:37.692Z",
+  "actualizado": "2026-12-14T02:44:19.481Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/crisis-consumo-gasto-tarjetas-credito-cayo-12-1-real-ano-20261213202448",
+      "sitio": "El Destape",
+      "titulo": "Crisis del consumo: el gasto con tarjetas de crédito cayó un 12% en el último año",
+      "url": "https://www.eldestapeweb.com/economia/crisis-consumo-gasto-tarjetas-credito-cayo-12-1-real-ano-20261213202448",
+      "detectado": "2026-12-14T02:44:18.596Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/equipo-de-economia",
+      "sitio": "El Destape",
+      "titulo": "Por Equipo de Economía",
+      "url": "https://www.eldestapeweb.com/perfil/equipo-de-economia",
+      "detectado": "2026-12-14T02:44:18.596Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-axel-kicillof-supera-javier-milei-escenario-balotaje-ultima-encuesta-20261213200945",
+      "sitio": "El Destape",
+      "titulo": "Encuesta elecciones 2027: Axel Kicillof supera a Javier Milei en un escenario de balotaje",
+      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-axel-kicillof-supera-javier-milei-escenario-balotaje-ultima-encuesta-20261213200945",
+      "detectado": "2026-12-14T02:44:18.596Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/equipo-de-politica",
+      "sitio": "El Destape",
+      "titulo": "Por Equipo de Política",
+      "url": "https://www.eldestapeweb.com/perfil/equipo-de-politica",
+      "detectado": "2026-12-14T02:44:18.596Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/luciano-nakis-gano-elecciones-nuevo-presidente-independiente-resultados-20261213212121",
+      "sitio": "El Destape",
+      "titulo": "Luciano Nakis ganó las elecciones y es el nuevo presidente de Independiente",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/luciano-nakis-gano-elecciones-nuevo-presidente-independiente-resultados-20261213212121",
+      "detectado": "2026-12-14T02:44:18.596Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-validar-id-simplificacion-registral-arca/",
       "sitio": "Ignacio Online",
@@ -275,13 +310,6 @@
       "detectado": "2026-12-11T04:51:50.914Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/equipo-de-politica",
-      "sitio": "El Destape",
-      "titulo": "Por Equipo de Política",
-      "url": "https://www.eldestapeweb.com/perfil/equipo-de-politica",
-      "detectado": "2026-12-11T04:51:50.914Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/tag/democracia-argentina",
       "sitio": "El Destape",
       "titulo": "Democracia Argentina",
@@ -392,34 +420,6 @@
       "titulo": "Recupero de IVA por exportaciones: podrá utilizarse para cancelar impuestos por importaciones.",
       "url": "https://contadoresenred.com/recupero-de-iva-por-exportaciones-podra-utilizarse-para-cancelar-impuestos-por-importaciones/",
       "detectado": "2026-12-09T19:30:41.302Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/saldo-tecnico-de-iva-requisitos-del-nuevo-tramite-simplificado-para-fabricantes-de-bienes-de-capital/",
-      "sitio": "Ignacio Online",
-      "titulo": "Saldo técnico de IVA: requisitos del nuevo trámite simplificado para fabricantes de bienes de capital",
-      "url": "https://www.ignacioonline.com.ar/saldo-tecnico-de-iva-requisitos-del-nuevo-tramite-simplificado-para-fabricantes-de-bienes-de-capital/",
-      "detectado": "2026-12-09T19:30:42.186Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/iva-exportador-arca-habilita-su-uso-para-pagar-impuestos-de-importacion-desde-enero-de-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "IVA exportador: ARCA habilita su uso para pagar impuestos de importación desde enero de 2027",
-      "url": "https://www.ignacioonline.com.ar/iva-exportador-arca-habilita-su-uso-para-pagar-impuestos-de-importacion-desde-enero-de-2027/",
-      "detectado": "2026-12-09T19:30:42.186Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16085-ahora-en-repro-el-impacto-de-la-gestion-de-costos-en-la-rentabilidad-empresarial",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Ahora en RePro | El impacto de la gestión de costos en la rentabilidad empresarial",
-      "url": "https://www.cpba.com.ar/noticias/item/16085-ahora-en-repro-el-impacto-de-la-gestion-de-costos-en-la-rentabilidad-empresarial",
-      "detectado": "2026-12-09T19:30:45.446Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16083-el-caf-y-una-jornada-para-prevenir-el-ejercicio-ilegal-de-la-profesion",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "El CAF y una jornada para prevenir el ejercicio ilegal de la profesión",
-      "url": "https://www.cpba.com.ar/noticias/item/16083-el-caf-y-una-jornada-para-prevenir-el-ejercicio-ilegal-de-la-profesion",
-      "detectado": "2026-12-09T19:30:45.446Z"
     }
   ]
 }
