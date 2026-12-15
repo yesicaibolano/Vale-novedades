@@ -1,31 +1,7 @@
 [
   {
-    "titulo": "Banco Central: se publicó la reforma de su Carta Orgánica, con la misión de preservar el valor de la moneda",
-    "url": "https://blogdelcontador.com.ar/banco-central-reforma-carta-organica-ley-27833-valor-de-la-moneda/"
-  },
-  {
-    "titulo": "Competitividad Financiera: el Gobierno reenvió el proyecto con plazos fijos negociables y cupones de tarjeta para vender",
-    "url": "https://blogdelcontador.com.ar/ley-competitividad-financiera-proyecto-plazos-fijos-negociables-cupones-tarjeta/"
-  },
-  {
-    "titulo": "ARCA publicó la escala del impuesto a las ganancias para sociedades con ejercicios iniciados en 2027",
-    "url": "https://blogdelcontador.com.ar/escalas-ganancias-sociedades-articulo-73-ejercicios-2027/"
-  },
-  {
-    "titulo": "Fondo de Asistencia Laboral: ARCA precisó quién queda afuera, cómo se declara y cuánto aporta cada empleador",
-    "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-precisiones-empleadores/"
-  },
-  {
-    "titulo": "FAL: arrancó el fondo de despidos con 63 entidades habilitadas y el primer cierre de la CNV es el 10 de diciembre",
-    "url": "https://blogdelcontador.com.ar/fal-arranco-cnv-63-entidades-primer-cierre-10-diciembre/"
-  },
-  {
-    "titulo": "Sucesión indivisa: cómo se pagan los anticipos de Ganancias tras el fallecimiento del contribuyente y cómo se imputa el quebranto",
-    "url": "https://blogdelcontador.com.ar/sucesion-indivisa-ganancias-anticipos-quebranto-causante/"
-  },
-  {
-    "titulo": "Convenio Multilateral: desde el 1 de enero de 2027 rigen los cambios en la integración de las comisiones y en la cooperación entre fiscos",
-    "url": "https://blogdelcontador.com.ar/convenio-multilateral-cambios-2027-comisiones-cooperacion-fiscos-rg-21-2026/"
+    "titulo": "Casas particulares: ARCA suma el certificado digital de ingresos laborales para que las trabajadoras acrediten su sueldo",
+    "url": "https://blogdelcontador.com.ar/casas-particulares-certificado-digital-ingresos-laborales-arca-rg-5936/"
   },
   {
     "titulo": "Provincia de Buenos Aires: el Presupuesto y la Ley Impositiva 2027 tienen dictamen en Diputados y se tratarían esta semana",
@@ -36,15 +12,39 @@
     "url": "https://blogdelcontador.com.ar/pasar-de-responsable-inscripto-a-monotributo-enero-2027-tramites/"
   },
   {
+    "titulo": "Ley de Inviolabilidad de la Propiedad Privada: qué cambia en expropiaciones, desalojos y registro de inmuebles",
+    "url": "https://blogdelcontador.com.ar/ley-propiedad-privada-27831-expropiaciones-desalojos-registro-inmuebles/"
+  },
+  {
     "titulo": "Ingresos Brutos por Convenio Multilateral: las fechas de vencimiento de 2027 según la terminación de CUIT",
     "url": "https://blogdelcontador.com.ar/vencimientos-ingresos-brutos-2027-convenio-multilateral-calendario-cm05/"
   },
   {
-    "titulo": "Córdoba: desde el 1 de febrero de 2027 es obligatorio el Libro de Inspección Digital para el control laboral",
-    "url": "https://blogdelcontador.com.ar/cordoba-libro-inspeccion-digital-obligatorio-febrero-2027-sidrel/"
+    "titulo": "Multas de ARCA: hasta el 18 de diciembre para cumplir la obligación omitida y pagar la mitad de la sanción",
+    "url": "https://blogdelcontador.com.ar/multas-arca-plazo-18-diciembre-reduccion-50-requisitos/"
   },
   {
-    "titulo": "Fondo de Asistencia Laboral: ya se puede validar el ID FAL en ARCA y cómo se acepta el fondo elegido",
-    "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-validar-id-fal-simplificacion-registral-arca/"
+    "titulo": "Inocencia Fiscal: cómo deben tratar bancos, escribanos y contadores a quienes adhieren a Ganancias simplificada ante las normas antilavado",
+    "url": "https://blogdelcontador.com.ar/inocencia-fiscal-ganancias-simplificada-uif-144-controles-antilavado-sujetos-obligados/"
+  },
+  {
+    "titulo": "Ingresos Brutos: la carga sobre el comercio creció casi 50% desde 2010 y cuáles son las provincias que más cobran",
+    "url": "https://blogdelcontador.com.ar/ingresos-brutos-comercio-carga-crecio-desde-2010-provincias-que-mas-cobran/"
+  },
+  {
+    "titulo": "Neuquén: qué cambia en Ingresos Brutos, Monotributo, alquileres y Sellos con la ley impositiva 2027",
+    "url": "https://blogdelcontador.com.ar/neuquen-ley-impositiva-2027-ingresos-brutos-monotributo-alquileres-sellos/"
+  },
+  {
+    "titulo": "Sucesión indivisa: cómo se pagan los anticipos de Ganancias tras el fallecimiento del contribuyente y cómo se imputa el quebranto",
+    "url": "https://blogdelcontador.com.ar/sucesion-indivisa-ganancias-anticipos-quebranto-causante/"
+  },
+  {
+    "titulo": "Encargados de edificios: cuánto cobran en diciembre con el aguinaldo y cómo impacta en las expensas",
+    "url": "https://blogdelcontador.com.ar/encargados-de-edificios-sueldo-diciembre-2026-aguinaldo-expensas/"
+  },
+  {
+    "titulo": "Panaderos: cómo se aplica el aumento del 2% y la suma no remunerativa hasta enero de 2027",
+    "url": "https://blogdelcontador.com.ar/panaderos-aumento-2-suma-no-remunerativa-enero-2027-cct-478-06/"
   }
 ]
