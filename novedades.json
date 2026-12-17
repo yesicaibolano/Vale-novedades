@@ -1,6 +1,55 @@
 {
-  "actualizado": "2026-12-16T20:29:06.788Z",
+  "actualizado": "2026-12-17T03:39:52.499Z",
   "items": [
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16093-ultima-jura-del-ano-en-sede-provincial",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Última jura del año en Sede Provincial",
+      "url": "https://www.cpba.com.ar/noticias/item/16093-ultima-jura-del-ano-en-sede-provincial",
+      "detectado": "2026-12-17T03:39:50.369Z"
+    },
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16091-san-isidro-reconocio-la-trayectoria-de-sus-matriculados",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "San Isidro reconoció la trayectoria de sus matriculados",
+      "url": "https://www.cpba.com.ar/noticias/item/16091-san-isidro-reconocio-la-trayectoria-de-sus-matriculados",
+      "detectado": "2026-12-17T03:39:50.369Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "sitio": "El Destape",
+      "titulo": "Seguimiento Minuto A Minuto",
+      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "detectado": "2026-12-17T03:39:51.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-16-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261216064741",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno logró la media sanción de la \"Ley Malvinas\"",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-16-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261216064741",
+      "detectado": "2026-12-17T03:39:51.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/bessent-respaldo-mercado-quiere-ver-balas-cargador-20261216210157",
+      "sitio": "El Destape",
+      "titulo": "Bessent respaldó, pero el mercado quiere ver las balas en el cargador",
+      "url": "https://www.eldestapeweb.com/economia/bessent-respaldo-mercado-quiere-ver-balas-cargador-20261216210157",
+      "detectado": "2026-12-17T03:39:51.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Alonso",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "detectado": "2026-12-17T03:39:51.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/indec-confirmo-pib-cayo-1-6-tercer-trimestre-profundizo-recesion-inversion-baja-20261216184052",
+      "sitio": "El Destape",
+      "titulo": "La recesión más cantada del mundo: el PIB cayó 1,6% en el tercer trimestre",
+      "url": "https://www.eldestapeweb.com/economia/indec-confirmo-pib-cayo-1-6-tercer-trimestre-profundizo-recesion-inversion-baja-20261216184052",
+      "detectado": "2026-12-17T03:39:51.590Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/osdepym-nuevos-proyectos-desafios-futuro/",
       "sitio": "Contadores en Red",
@@ -296,13 +345,6 @@
       "detectado": "2026-12-15T17:13:30.426Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "sitio": "El Destape",
-      "titulo": "Seguimiento Minuto A Minuto",
-      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "detectado": "2026-12-15T17:13:33.280Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-15-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261215062037",
       "sitio": "El Destape",
       "titulo": "Lamelas adelantó un posible acuerdo de Argentina con el Tesoro de EE.UU.",
@@ -378,48 +420,6 @@
       "titulo": "Calendario de vencimientos 2027 para SIRCAR, SIRCREB, SIRCUPA, SIRTAC y SIRCIP",
       "url": "https://contadoresenred.com/calendario-de-vencimientos-2027-para-sircar-sircreb-sircupa-sirtac-y-sircip/",
       "detectado": "2026-12-14T23:39:49.756Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/convenio-multilateral-calendario-de-vencimientos-2027-y-presentacion-del-cm05-2026/",
-      "sitio": "Contadores en Red",
-      "titulo": "Convenio Multilateral: vencimientos 2027 y presentación del CM05 2026",
-      "url": "https://contadoresenred.com/convenio-multilateral-calendario-de-vencimientos-2027-y-presentacion-del-cm05-2026/",
-      "detectado": "2026-12-14T23:39:49.756Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/vencimientos-comarb-2027-convenio-multilateral/",
-      "sitio": "Ignacio Online",
-      "titulo": "Convenio Multilateral: calendario de vencimientos 2027 COMARB",
-      "url": "https://www.ignacioonline.com.ar/vencimientos-comarb-2027-convenio-multilateral/",
-      "detectado": "2026-12-14T23:39:50.899Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/panaderias-crisis-fiestas-no-tenemos-pan-dulce-encargado-20261214185848",
-      "sitio": "El Destape",
-      "titulo": "Panaderías en crisis por las Fiestas: “No tenemos ni un pan dulce encargado”",
-      "url": "https://www.eldestapeweb.com/economia/panaderias-crisis-fiestas-no-tenemos-pan-dulce-encargado-20261214185848",
-      "detectado": "2026-12-14T23:39:56.268Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/crece-escandalo-rosada-libertario-muerto-lla-no-van-echar-diputado-denuncio-caputo-20261214173332",
-      "sitio": "El Destape",
-      "titulo": "Crece el escándalo por el libertario muerto y en LLA no van a echar al diputado",
-      "url": "https://www.eldestapeweb.com/politica/crece-escandalo-rosada-libertario-muerto-lla-no-van-echar-diputado-denuncio-caputo-20261214173332",
-      "detectado": "2026-12-14T23:39:56.268Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "sitio": "El Destape",
-      "titulo": "Por Jonathan Heguier",
-      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "detectado": "2026-12-14T23:39:56.268Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/lula-no-invito-ningun-representante-gobierno-milei-asuncion-20261214181039",
-      "sitio": "El Destape",
-      "titulo": "Lula invitó a Cristina a su asunción y excluyó a Milei",
-      "url": "https://www.eldestapeweb.com/internacionales/lula-no-invito-ningun-representante-gobierno-milei-asuncion-20261214181039",
-      "detectado": "2026-12-14T23:39:56.268Z"
     }
   ]
 }
