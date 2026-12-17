@@ -1,6 +1,83 @@
 {
-  "actualizado": "2026-12-17T11:59:37.500Z",
+  "actualizado": "2026-12-17T17:36:09.194Z",
   "items": [
+    {
+      "id": "cpba|https://www.cpba.com.ar/noticias/item/16094-modelos-de-informe-especial-sobre-la-aplicacion-de-la-metodologia-para-la-estimacion-de-valor-teorico-de-prima-de-emision",
+      "sitio": "CPBA (Buenos Aires)",
+      "titulo": "Modelos de Informe Especial sobre la Aplicación de la Metodología para la Estimación de Valor…",
+      "url": "https://www.cpba.com.ar/noticias/item/16094-modelos-de-informe-especial-sobre-la-aplicacion-de-la-metodologia-para-la-estimacion-de-valor-teorico-de-prima-de-emision",
+      "detectado": "2026-12-17T17:36:06.912Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/acuerdo-con-el-fmi",
+      "sitio": "El Destape",
+      "titulo": "Acuerdo con el FMI",
+      "url": "https://www.eldestapeweb.com/tag/acuerdo-con-el-fmi",
+      "detectado": "2026-12-17T17:36:08.446Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/gobierno-no-cumplio-aumentos-pautados-auh-tarjeta-alimentar-advirtio-fmi-20261217133123",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno no cumplió con los aumentos pautados en la AUH y la Tarjeta Alimentar",
+      "url": "https://www.eldestapeweb.com/economia/gobierno-no-cumplio-aumentos-pautados-auh-tarjeta-alimentar-advirtio-fmi-20261217133123",
+      "detectado": "2026-12-17T17:36:08.446Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/reforma-electoral-ley-malvinas-milei-polemicos-cambios-riesgos-democracia-20261217103502",
+      "sitio": "El Destape",
+      "titulo": "Cambios que tensionan la democracia",
+      "url": "https://www.eldestapeweb.com/politica/reforma-electoral-ley-malvinas-milei-polemicos-cambios-riesgos-democracia-20261217103502",
+      "detectado": "2026-12-17T17:36:08.446Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "sitio": "El Destape",
+      "titulo": "Seguimiento Minuto A Minuto",
+      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "detectado": "2026-12-17T17:36:08.446Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
+      "sitio": "El Destape",
+      "titulo": "Hay quórum: Senado vota el Presupuesto 2027 con cambios en el financiamiento universitario",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
+      "detectado": "2026-12-17T17:36:08.446Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-formales-arca-18-diciembre-plazo-cumplir-obligacion-omitida-mitad-sancion/",
+      "sitio": "Blog del Contador",
+      "titulo": "Multas formales de ARCA: el 18 de diciembre vence el plazo para cumplir la obligación omitida y pagar la mitad de la sanción",
+      "url": "https://blogdelcontador.com.ar/multas-formales-arca-18-diciembre-plazo-cumplir-obligacion-omitida-mitad-sancion/",
+      "detectado": "2026-12-17T17:36:09.194Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/viajantes-de-comercio-derogacion-estatuto-convenios-colectivos-fuva/",
+      "sitio": "Blog del Contador",
+      "titulo": "Viajantes de comercio: FUVA sostiene que los convenios colectivos siguen vigentes pese a la derogación del Estatuto desde enero",
+      "url": "https://blogdelcontador.com.ar/viajantes-de-comercio-derogacion-estatuto-convenios-colectivos-fuva/",
+      "detectado": "2026-12-17T17:36:09.194Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/inocencia-fiscal-sumarios-defraudacion-eximicion-multas/",
+      "sitio": "Blog del Contador",
+      "titulo": "Inocencia Fiscal: ¿quedan sin efecto los sumarios por defraudación iniciados antes de la ley y cuándo se pueden evitar las multas?",
+      "url": "https://blogdelcontador.com.ar/inocencia-fiscal-sumarios-defraudacion-eximicion-multas/",
+      "detectado": "2026-12-17T17:36:09.194Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/contribucion-inacap-empleados-de-comercio-decreto-407-2026/",
+      "sitio": "Blog del Contador",
+      "titulo": "Empleados de comercio: INACAP sostiene que los empleadores deben seguir pagando la contribución pese al nuevo decreto",
+      "url": "https://blogdelcontador.com.ar/contribucion-inacap-empleados-de-comercio-decreto-407-2026/",
+      "detectado": "2026-12-17T17:36:09.194Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-eleccion-fondo-asignacion-de-oficio/",
+      "sitio": "Blog del Contador",
+      "titulo": "Fondo de Asistencia Laboral: ¿hasta cuándo pueden elegir el fondo los empleadores y cuándo se asigna uno de oficio?",
+      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-eleccion-fondo-asignacion-de-oficio/",
+      "detectado": "2026-12-17T17:36:09.194Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/cese-laboral-la-cnv-modifica-el-regimen-de-los-productos-de-inversion-colectiva-pics/",
       "sitio": "Contadores en Red",
@@ -35,13 +112,6 @@
       "titulo": "San Isidro reconoció la trayectoria de sus matriculados",
       "url": "https://www.cpba.com.ar/noticias/item/16091-san-isidro-reconocio-la-trayectoria-de-sus-matriculados",
       "detectado": "2026-12-17T03:39:50.369Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "sitio": "El Destape",
-      "titulo": "Seguimiento Minuto A Minuto",
-      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "detectado": "2026-12-17T03:39:51.590Z"
     },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-16-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261216064741",
@@ -350,76 +420,6 @@
       "titulo": "FAL: ARCA aclara cómo declarar a los trabajadores de la construcción excluidos del régimen",
       "url": "https://www.ignacioonline.com.ar/fal-arca-aclara-como-declarar-a-los-trabajadores-de-la-construccion-excluidos-del-regimen/",
       "detectado": "2026-12-15T17:13:26.709Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16092-ahora-en-repro-compliance-en-startups-como-gestionar-los-riesgos-en-cada-etapa-de-crecimiento",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Ahora en RePro | Compliance en startups: Cómo gestionar los riesgos en cada etapa de…",
-      "url": "https://www.cpba.com.ar/noticias/item/16092-ahora-en-repro-compliance-en-startups-como-gestionar-los-riesgos-en-cada-etapa-de-crecimiento",
-      "detectado": "2026-12-15T17:13:30.426Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16078-futuro-nueva-charla-con-autoridades-del-ministerio-de-trabajo-en-la-delegacion-avellaneda",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "FUTURO: Nueva charla con autoridades del Ministerio de Trabajo en la Delegación Avellaneda",
-      "url": "https://www.cpba.com.ar/noticias/item/16078-futuro-nueva-charla-con-autoridades-del-ministerio-de-trabajo-en-la-delegacion-avellaneda",
-      "detectado": "2026-12-15T17:13:30.426Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-15-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261215062037",
-      "sitio": "El Destape",
-      "titulo": "Lamelas adelantó un posible acuerdo de Argentina con el Tesoro de EE.UU.",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-15-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261215062037",
-      "detectado": "2026-12-15T17:13:33.280Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/pami-ravier-rechazo-acusacion-jairo-guzman-santiago-caputo-no-descarto-sancionarlo-20261215123724",
-      "sitio": "El Destape",
-      "titulo": "\"El Presidente no avala la corrupción\"",
-      "url": "https://www.eldestapeweb.com/politica/pami-ravier-rechazo-acusacion-jairo-guzman-santiago-caputo-no-descarto-sancionarlo-20261215123724",
-      "detectado": "2026-12-15T17:13:33.280Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/luis-caputo-aplica-resoluciones-2174-2175-2176-sale-vender-trenes-argentinos-20261215084000",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno subasta trenes del Estado para financiar obras de los futuros concesionarios",
-      "url": "https://www.eldestapeweb.com/economia/luis-caputo-aplica-resoluciones-2174-2175-2176-sale-vender-trenes-argentinos-20261215084000",
-      "detectado": "2026-12-15T17:13:33.280Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/74-prefiere-estar-solo-tercio-consulta-ia-asi-cambia-voto-elecciones-2027-20261215000509",
-      "sitio": "El Destape",
-      "titulo": "Entre la apatía y la confianza, las claves del votante argentino hoy",
-      "url": "https://www.eldestapeweb.com/politica/74-prefiere-estar-solo-tercio-consulta-ia-asi-cambia-voto-elecciones-2027-20261215000509",
-      "detectado": "2026-12-15T17:13:33.280Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/casas-particulares-certificado-digital-ingresos-laborales-arca-rg-5936/",
-      "sitio": "Blog del Contador",
-      "titulo": "Casas particulares: ARCA suma el certificado digital de ingresos laborales para que las trabajadoras acrediten su sueldo",
-      "url": "https://blogdelcontador.com.ar/casas-particulares-certificado-digital-ingresos-laborales-arca-rg-5936/",
-      "detectado": "2026-12-15T17:13:34.445Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ley-propiedad-privada-27831-expropiaciones-desalojos-registro-inmuebles/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ley de Inviolabilidad de la Propiedad Privada: qué cambia en expropiaciones, desalojos y registro de inmuebles",
-      "url": "https://blogdelcontador.com.ar/ley-propiedad-privada-27831-expropiaciones-desalojos-registro-inmuebles/",
-      "detectado": "2026-12-15T17:13:34.445Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-arca-plazo-18-diciembre-reduccion-50-requisitos/",
-      "sitio": "Blog del Contador",
-      "titulo": "Multas de ARCA: hasta el 18 de diciembre para cumplir la obligación omitida y pagar la mitad de la sanción",
-      "url": "https://blogdelcontador.com.ar/multas-arca-plazo-18-diciembre-reduccion-50-requisitos/",
-      "detectado": "2026-12-15T17:13:34.445Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/inocencia-fiscal-ganancias-simplificada-uif-144-controles-antilavado-sujetos-obligados/",
-      "sitio": "Blog del Contador",
-      "titulo": "Inocencia Fiscal: cómo deben tratar bancos, escribanos y contadores a quienes adhieren a Ganancias simplificada ante las normas antilavado",
-      "url": "https://blogdelcontador.com.ar/inocencia-fiscal-ganancias-simplificada-uif-144-controles-antilavado-sujetos-obligados/",
-      "detectado": "2026-12-15T17:13:34.445Z"
     }
   ]
 }
