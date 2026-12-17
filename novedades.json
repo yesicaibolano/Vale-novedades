@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-17T03:39:52.499Z",
+  "actualizado": "2026-12-17T11:59:37.500Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/cese-laboral-la-cnv-modifica-el-regimen-de-los-productos-de-inversion-colectiva-pics/",
+      "sitio": "Contadores en Red",
+      "titulo": "Cese Laboral: la CNV modifica el régimen de los Productos de Inversión Colectiva (PICs).",
+      "url": "https://contadoresenred.com/cese-laboral-la-cnv-modifica-el-regimen-de-los-productos-de-inversion-colectiva-pics/",
+      "detectado": "2026-12-17T11:58:30.663Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/diputados-aprobo-ley-malvinas-cuales-cambios-facultades-le-da-gobierno-20261217063401",
+      "sitio": "El Destape",
+      "titulo": "Diputados aprobó la Ley Malvinas: cuáles son los cambios y las facultades del Gobierno",
+      "url": "https://www.eldestapeweb.com/politica/diputados-aprobo-ley-malvinas-cuales-cambios-facultades-le-da-gobierno-20261217063401",
+      "detectado": "2026-12-17T11:59:36.087Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "sitio": "El Destape",
+      "titulo": "Por Claudio Scaletta",
+      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "detectado": "2026-12-17T11:59:36.087Z"
+    },
     {
       "id": "cpba|https://www.cpba.com.ar/noticias/item/16093-ultima-jura-del-ano-en-sede-provincial",
       "sitio": "CPBA (Buenos Aires)",
@@ -399,27 +420,6 @@
       "titulo": "Inocencia Fiscal: cómo deben tratar bancos, escribanos y contadores a quienes adhieren a Ganancias simplificada ante las normas antilavado",
       "url": "https://blogdelcontador.com.ar/inocencia-fiscal-ganancias-simplificada-uif-144-controles-antilavado-sujetos-obligados/",
       "detectado": "2026-12-15T17:13:34.445Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ingresos-brutos-comercio-carga-crecio-desde-2010-provincias-que-mas-cobran/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ingresos Brutos: la carga sobre el comercio creció casi 50% desde 2010 y cuáles son las provincias que más cobran",
-      "url": "https://blogdelcontador.com.ar/ingresos-brutos-comercio-carga-crecio-desde-2010-provincias-que-mas-cobran/",
-      "detectado": "2026-12-15T17:13:34.445Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/ley-de-inviolabilidad-de-la-propiedad-privada-principales-modificaciones-de-la-ley-27-831/",
-      "sitio": "Contadores en Red",
-      "titulo": "Ley de Inviolabilidad de la Propiedad Privada: principales modificaciones de la Ley 27.831",
-      "url": "https://contadoresenred.com/ley-de-inviolabilidad-de-la-propiedad-privada-principales-modificaciones-de-la-ley-27-831/",
-      "detectado": "2026-12-14T23:39:49.756Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/calendario-de-vencimientos-2027-para-sircar-sircreb-sircupa-sirtac-y-sircip/",
-      "sitio": "Contadores en Red",
-      "titulo": "Calendario de vencimientos 2027 para SIRCAR, SIRCREB, SIRCUPA, SIRTAC y SIRCIP",
-      "url": "https://contadoresenred.com/calendario-de-vencimientos-2027-para-sircar-sircreb-sircupa-sirtac-y-sircip/",
-      "detectado": "2026-12-14T23:39:49.756Z"
     }
   ]
 }
