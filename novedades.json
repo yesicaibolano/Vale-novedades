@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-17T17:36:09.194Z",
+  "actualizado": "2026-12-17T21:33:53.525Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
+      "sitio": "El Destape",
+      "titulo": "Javier Milei presidente",
+      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
+      "detectado": "2026-12-17T21:33:52.628Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gobierno-dice-cierra-fin-ano-exitoso-casa-rosada-no-dudan-milei-reelige-20261217165800",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno dice que cierra un “fin de año exitoso” y en Rosada no dudan: “Milei reelige”",
+      "url": "https://www.eldestapeweb.com/politica/gobierno-dice-cierra-fin-ano-exitoso-casa-rosada-no-dudan-milei-reelige-20261217165800",
+      "detectado": "2026-12-17T21:33:52.628Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "sitio": "El Destape",
+      "titulo": "Por Jonathan Heguier",
+      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "detectado": "2026-12-17T21:33:52.628Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/la-condena-de-cristina",
+      "sitio": "El Destape",
+      "titulo": "La condena de Cristina",
+      "url": "https://www.eldestapeweb.com/tag/la-condena-de-cristina",
+      "detectado": "2026-12-17T21:33:52.628Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/camara-casacion-acepto-sacarle-tobillera-electronica-cfk-20261217161744",
+      "sitio": "El Destape",
+      "titulo": "La Cámara de Casación ordenó sacarle la tobillera electrónica a CFK",
+      "url": "https://www.eldestapeweb.com/politica/camara-casacion-acepto-sacarle-tobillera-electronica-cfk-20261217161744",
+      "detectado": "2026-12-17T21:33:52.628Z"
+    },
     {
       "id": "cpba|https://www.cpba.com.ar/noticias/item/16094-modelos-de-informe-especial-sobre-la-aplicacion-de-la-metodologia-para-la-estimacion-de-valor-teorico-de-prima-de-emision",
       "sitio": "CPBA (Buenos Aires)",
@@ -226,13 +261,6 @@
       "detectado": "2026-12-16T20:29:05.616Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "sitio": "El Destape",
-      "titulo": "Javier Milei presidente",
-      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "detectado": "2026-12-16T20:29:05.616Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/politica/manuel-adorni-busca-volver-politica-impulsado-milei-karina-choca-resistencias-casa-rosada-20261216165304",
       "sitio": "El Destape",
       "titulo": "Los Milei quieren que vuelva a Adorni y se abre una fuerte interna en el Gobierno",
@@ -392,34 +420,6 @@
       "titulo": "Servicio Doméstico: ARCA implementa el Certificado Digital de Ingresos Laborales (CDIL)",
       "url": "https://jorgevega.com.ar/laboral/2646-servicio-domestico-arca-implementa-el-certificado-digital-de-ingresos-laborales-cdil.html",
       "detectado": "2026-12-15T17:13:25.779Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/encargados-de-edificios-escala-salarial-suterh-diciembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "Encargados de edificios: escala salarial diciembre de 2026",
-      "url": "https://www.ignacioonline.com.ar/encargados-de-edificios-escala-salarial-suterh-diciembre-2026/",
-      "detectado": "2026-12-15T17:13:26.709Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/libro-de-inspeccion-digital-cordoba/",
-      "sitio": "Ignacio Online",
-      "titulo": "Córdoba: Libro de Inspección Digital obligatorio desde febrero de 2027",
-      "url": "https://www.ignacioonline.com.ar/libro-de-inspeccion-digital-cordoba/",
-      "detectado": "2026-12-15T17:13:26.709Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/casas-particulares-certificado-digital-ingresos-arca/",
-      "sitio": "Ignacio Online",
-      "titulo": "Servicio Doméstico: ARCA implementa el Certificado Digital de Ingresos Laborales",
-      "url": "https://www.ignacioonline.com.ar/casas-particulares-certificado-digital-ingresos-arca/",
-      "detectado": "2026-12-15T17:13:26.709Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-arca-aclara-como-declarar-a-los-trabajadores-de-la-construccion-excluidos-del-regimen/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: ARCA aclara cómo declarar a los trabajadores de la construcción excluidos del régimen",
-      "url": "https://www.ignacioonline.com.ar/fal-arca-aclara-como-declarar-a-los-trabajadores-de-la-construccion-excluidos-del-regimen/",
-      "detectado": "2026-12-15T17:13:26.709Z"
     }
   ]
 }
