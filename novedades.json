@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-18T02:53:41.329Z",
+  "actualizado": "2026-12-18T11:40:54.646Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/fiscafacil-el-nuevo-sistema-digital-para-las-inspecciones-comerciales/",
+      "sitio": "Contadores en Red",
+      "titulo": "FiscaFácil, el nuevo sistema digital para las inspecciones comerciales.",
+      "url": "https://contadoresenred.com/fiscafacil-el-nuevo-sistema-digital-para-las-inspecciones-comerciales/",
+      "detectado": "2026-12-18T11:40:46.673Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/paso-nacionales-peronismo-busca-acuerdos-2027-mientras-crece-tension-torno-axel-kicillof-20261218000059",
+      "sitio": "El Destape",
+      "titulo": "Kicillof, sin PASO: interna imposible o la trampa de la unidad",
+      "url": "https://www.eldestapeweb.com/politica/paso-nacionales-peronismo-busca-acuerdos-2027-mientras-crece-tension-torno-axel-kicillof-20261218000059",
+      "detectado": "2026-12-18T11:40:53.754Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/dictadura-civico-militar",
+      "sitio": "El Destape",
+      "titulo": "Dictadura cívico militar",
+      "url": "https://www.eldestapeweb.com/tag/dictadura-civico-militar",
+      "detectado": "2026-12-18T11:40:53.754Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gualeguaychu-intendente-multo-madres-plaza-mayo-repintar-panuelos-blancos-20261217184458",
+      "sitio": "El Destape",
+      "titulo": "Gualeguaychú: el intendente multó a Madres de Plaza de Mayo por repintar pañuelos blancos",
+      "url": "https://www.eldestapeweb.com/politica/gualeguaychu-intendente-multo-madres-plaza-mayo-repintar-panuelos-blancos-20261217184458",
+      "detectado": "2026-12-18T11:40:53.754Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/uecara-aumento-diciembre-2026-escala-salarial-enero-febrero-2027/",
       "sitio": "Ignacio Online",
@@ -392,34 +420,6 @@
       "titulo": "Retenciones de Ganancias: la Federación Argentina de Graduados en Ciencias Económicas pide a ARCA que actualice los montos mínimos de la resolución general 830",
       "url": "https://blogdelcontador.com.ar/retenciones-ganancias-contadores-piden-actualizar-montos-minimos-rg-830/",
       "detectado": "2026-12-16T08:11:36.541Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/salta-agentes-retencion-percepcion-ingresos-brutos-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Salta: desde enero Rentas designará de oficio a los agentes de retención y percepción de Ingresos Brutos",
-      "url": "https://blogdelcontador.com.ar/salta-agentes-retencion-percepcion-ingresos-brutos-2027/",
-      "detectado": "2026-12-16T08:11:36.541Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-empleadores-solo-directores-sin-aportes-declaracion/",
-      "sitio": "Blog del Contador",
-      "titulo": "Fondo de Asistencia Laboral: qué deben declarar los empleadores que solo tienen directores sin aportes",
-      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-empleadores-solo-directores-sin-aportes-declaracion/",
-      "detectado": "2026-12-16T08:11:36.541Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/certificado-mipyme-quienes-presentaron-ganancias-personas-juridicas-web-y-pueden-quedarse-sin-certificado-mipyme/",
-      "sitio": "Contadores en Red",
-      "titulo": "Certificado MiPyME: quienes presentaron Ganancias Personas Jurídicas Web y pueden quedarse sin Certificado MIPYME",
-      "url": "https://contadoresenred.com/certificado-mipyme-quienes-presentaron-ganancias-personas-juridicas-web-y-pueden-quedarse-sin-certificado-mipyme/",
-      "detectado": "2026-12-15T17:13:25.249Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/autonomos-diciembre-2026-cuanto-se-paga-por-categoria-a-partir-del-15-12-2026/",
-      "sitio": "Contadores en Red",
-      "titulo": "Autónomos Diciembre 2026. ¿Cuánto se paga por categoría a partir del 15-12-2026?",
-      "url": "https://contadoresenred.com/autonomos-diciembre-2026-cuanto-se-paga-por-categoria-a-partir-del-15-12-2026/",
-      "detectado": "2026-12-15T17:13:25.249Z"
     }
   ]
 }
