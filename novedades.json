@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-17T21:33:53.525Z",
+  "actualizado": "2026-12-18T02:53:41.329Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/uecara-aumento-diciembre-2026-escala-salarial-enero-febrero-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "UECARA: aumento del 2% en diciembre 2026 y nuevas escalas hasta febrero 2027",
+      "url": "https://www.ignacioonline.com.ar/uecara-aumento-diciembre-2026-escala-salarial-enero-febrero-2027/",
+      "detectado": "2026-12-18T02:53:35.105Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/senado-blindo-acuerdo-lla-aliados-rectores-universidades-presupuesto-2027-20261217212532",
+      "sitio": "El Destape",
+      "titulo": "Presupuesto: el Senado blindó el acuerdo de LLA, aliados y rectores por universidades",
+      "url": "https://www.eldestapeweb.com/politica/senado-blindo-acuerdo-lla-aliados-rectores-universidades-presupuesto-2027-20261217212532",
+      "detectado": "2026-12-18T02:53:40.215Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "sitio": "El Destape",
+      "titulo": "Por Federico Pokorowski",
+      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "detectado": "2026-12-18T02:53:40.215Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/nueva-jugada-caputo-recomprar-bonos-detalle-cambio-humor-mercado-20261217200612",
+      "sitio": "El Destape",
+      "titulo": "Caputo sedujo con la recompra de bonos y el mercado apuesta a venderle caro",
+      "url": "https://www.eldestapeweb.com/economia/nueva-jugada-caputo-recomprar-bonos-detalle-cambio-humor-mercado-20261217200612",
+      "detectado": "2026-12-18T02:53:40.215Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Alonso",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "detectado": "2026-12-18T02:53:40.215Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
       "sitio": "El Destape",
@@ -160,13 +195,6 @@
       "sitio": "El Destape",
       "titulo": "Bessent respaldó, pero el mercado quiere ver las balas en el cargador",
       "url": "https://www.eldestapeweb.com/economia/bessent-respaldo-mercado-quiere-ver-balas-cargador-20261216210157",
-      "detectado": "2026-12-17T03:39:51.590Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Alonso",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
       "detectado": "2026-12-17T03:39:51.590Z"
     },
     {
@@ -345,13 +373,6 @@
       "detectado": "2026-12-16T08:11:35.149Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "sitio": "El Destape",
-      "titulo": "Por Federico Pokorowski",
-      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "detectado": "2026-12-16T08:11:35.149Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/tag/swap-estados-unidos",
       "sitio": "El Destape",
       "titulo": "Swap Estados Unidos",
@@ -399,27 +420,6 @@
       "titulo": "Autónomos Diciembre 2026. ¿Cuánto se paga por categoría a partir del 15-12-2026?",
       "url": "https://contadoresenred.com/autonomos-diciembre-2026-cuanto-se-paga-por-categoria-a-partir-del-15-12-2026/",
       "detectado": "2026-12-15T17:13:25.249Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/trabajadores-de-casas-particulares-podran-acceder-a-su-certificado-digital-de-ingresos-laborales-cdil/",
-      "sitio": "Contadores en Red",
-      "titulo": "Trabajadores de Casas particulares podrán acceder a su Certificado Digital de Ingresos Laborales (CDIL)",
-      "url": "https://contadoresenred.com/trabajadores-de-casas-particulares-podran-acceder-a-su-certificado-digital-de-ingresos-laborales-cdil/",
-      "detectado": "2026-12-15T17:13:25.249Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/419-autonomos-aportes-categorias-2026-diciembre.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Autónomos y dependientes: Categorías, aportes y topes - DICIEMBRE 2026",
-      "url": "https://jorgevega.com.ar/laboral/419-autonomos-aportes-categorias-2026-diciembre.html",
-      "detectado": "2026-12-15T17:13:25.779Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2646-servicio-domestico-arca-implementa-el-certificado-digital-de-ingresos-laborales-cdil.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Servicio Doméstico: ARCA implementa el Certificado Digital de Ingresos Laborales (CDIL)",
-      "url": "https://jorgevega.com.ar/laboral/2646-servicio-domestico-arca-implementa-el-certificado-digital-de-ingresos-laborales-cdil.html",
-      "detectado": "2026-12-15T17:13:25.779Z"
     }
   ]
 }
