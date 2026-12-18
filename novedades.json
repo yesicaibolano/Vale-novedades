@@ -1,6 +1,55 @@
 {
-  "actualizado": "2026-12-18T16:58:48.388Z",
+  "actualizado": "2026-12-18T21:21:36.766Z",
   "items": [
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/1282-recibo-uecara-660-acuerdo-diciembre-2026.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Recibo de sueldo UECARA - CCT 660 - ACUERDO DICIEMBRE 2026",
+      "url": "https://jorgevega.com.ar/laboral/1282-recibo-uecara-660-acuerdo-diciembre-2026.html",
+      "detectado": "2026-12-18T21:21:29.803Z"
+    },
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/669-acuerdo-escalas-uecara-diciembre-2026.html",
+      "sitio": "Jorge Vega",
+      "titulo": "UECARA: nuevos básicos para el trimestre Diciembre 2026 - Febrero 2027 (ACUERDO + ESCALAS)",
+      "url": "https://jorgevega.com.ar/laboral/669-acuerdo-escalas-uecara-diciembre-2026.html",
+      "detectado": "2026-12-18T21:21:29.803Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/libra-tres-jueces-vinculados-mahiques-volvieron-blindar-presidente-20261218180834",
+      "sitio": "El Destape",
+      "titulo": "$LIBRA: tres jueces vinculados a Mahiques volvieron a blindar a Milei",
+      "url": "https://www.eldestapeweb.com/politica/libra-tres-jueces-vinculados-mahiques-volvieron-blindar-presidente-20261218180834",
+      "detectado": "2026-12-18T21:21:35.535Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "sitio": "El Destape",
+      "titulo": "Por Franco Mizrahi",
+      "url": "https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "detectado": "2026-12-18T21:21:35.535Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/desempleo-subio-8-3-afecta-casi-2-millones-personas-hace-cuanto-desocupacion-no-era-tan-alta-20261218162207",
+      "sitio": "El Destape",
+      "titulo": "El desempleo subió a 8,3% y el nivel más alto de la era Milei",
+      "url": "https://www.eldestapeweb.com/economia/desempleo-subio-8-3-afecta-casi-2-millones-personas-hace-cuanto-desocupacion-no-era-tan-alta-20261218162207",
+      "detectado": "2026-12-18T21:21:35.535Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-confirmo-dia-horario-nota-rosemblat-antes-hara-cadena-nacional-20261218174320",
+      "sitio": "El Destape",
+      "titulo": "Milei confirmó día y horario de la nota con Rosemblat, pero antes hará una cadena nacional",
+      "url": "https://www.eldestapeweb.com/politica/milei-confirmo-dia-horario-nota-rosemblat-antes-hara-cadena-nacional-20261218174320",
+      "detectado": "2026-12-18T21:21:35.535Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/noticias-caracas-familia-argentino-detenido-venezuela-denuncia-detencion-arbitraria-20261218175442",
+      "sitio": "El Destape",
+      "titulo": "El argentino detenido en Venezuela quedò fuera de la lista de indultados",
+      "url": "https://www.eldestapeweb.com/internacionales/noticias-caracas-familia-argentino-detenido-venezuela-denuncia-detencion-arbitraria-20261218175442",
+      "detectado": "2026-12-18T21:21:35.535Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/caba-ley-impositiva-y-codigo-fiscal-cambios-para-el-2027/",
       "sitio": "Contadores en Red",
@@ -371,55 +420,6 @@
       "titulo": "Discapacidad e inclusión laboral: la Ley 27.829 mantiene beneficios para empleadores y facilita la contratación formal.",
       "url": "https://contadoresenred.com/discapacidad-e-inclusion-laboral-la-ley-27-829-mantiene-beneficios-para-empleadores-y-facilita-la-contratacion-formal/",
       "detectado": "2026-12-16T20:27:59.010Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/uocra-nuevo-acuerdo-salarial-de-diciembre-2026-a-febrero-2027/",
-      "sitio": "Contadores en Red",
-      "titulo": "UOCRA: nuevo acuerdo salarial de diciembre 2026 a febrero 2027",
-      "url": "https://contadoresenred.com/uocra-nuevo-acuerdo-salarial-de-diciembre-2026-a-febrero-2027/",
-      "detectado": "2026-12-16T20:27:59.010Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/ajuste-por-inflacion-indices-noviembre-2026/",
-      "sitio": "Contadores en Red",
-      "titulo": "Ajuste por Inflación – Índices Noviembre 2026",
-      "url": "https://contadoresenred.com/ajuste-por-inflacion-indices-noviembre-2026/",
-      "detectado": "2026-12-16T20:27:59.010Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/el-verdadero-costo-de-lo-gratuito-como-frenar-el-rastreo-publicitario-en-tu-bandeja/",
-      "sitio": "Contadores en Red",
-      "titulo": "El verdadero costo de lo gratuito. Cómo frenar el rastreo publicitario en tu bandeja",
-      "url": "https://contadoresenred.com/el-verdadero-costo-de-lo-gratuito-como-frenar-el-rastreo-publicitario-en-tu-bandeja/",
-      "detectado": "2026-12-16T20:27:59.010Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/quimicos-petroquimicos-cct-77-89-escala-salarial-diciembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "Químicos y petroquímicos CCT 77/89: escala de diciembre 2026 con aumento del 7,5%",
-      "url": "https://www.ignacioonline.com.ar/quimicos-petroquimicos-cct-77-89-escala-salarial-diciembre-2026/",
-      "detectado": "2026-12-16T20:28:00.710Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/utedyc-mutuales-cct-807-23-escala-salarial-diciembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "UTEDYC Mutuales CCT 807/23: escala salarial diciembre 2026 con aumento del 1,5%",
-      "url": "https://www.ignacioonline.com.ar/utedyc-mutuales-cct-807-23-escala-salarial-diciembre-2026/",
-      "detectado": "2026-12-16T20:28:00.710Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/utedyc-cct-804-23-escala-salarial-diciembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "UTEDYC CCT 804/23: escala salarial diciembre 2026 con aumento del 1,5%",
-      "url": "https://www.ignacioonline.com.ar/utedyc-cct-804-23-escala-salarial-diciembre-2026/",
-      "detectado": "2026-12-16T20:28:00.710Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/osdepym-nuevos-proyectos-y-la-mirada-puesta-en-el-futuro/",
-      "sitio": "Ignacio Online",
-      "titulo": "OSDEPYM: nuevos proyectos y la mirada puesta en el futuro",
-      "url": "https://www.ignacioonline.com.ar/osdepym-nuevos-proyectos-y-la-mirada-puesta-en-el-futuro/",
-      "detectado": "2026-12-16T20:28:00.710Z"
     }
   ]
 }
