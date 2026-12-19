@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-19T11:07:12.176Z",
+  "actualizado": "2026-12-19T16:07:13.909Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-subsidios-tesla-musk-milei-resucitado-encuestas-sigue-interna-peronista-cristina-empoderada-justicia-m-20261219112118",
+      "sitio": "El Destape",
+      "titulo": "Subsidios para Musk, Milei resucitado y Cristina empoderada por la \"Justicia M\"",
+      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-subsidios-tesla-musk-milei-resucitado-encuestas-sigue-interna-peronista-cristina-empoderada-justicia-m-20261219112118",
+      "detectado": "2026-12-19T16:07:12.441Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/encuestas-milei-vs-kicillof-massa-quien-gana-balotaje-2027-20261219110028",
+      "sitio": "El Destape",
+      "titulo": "Midieron el balotaje entre Kicillof, Massa y Milei: diferencia de 5 puntos",
+      "url": "https://www.eldestapeweb.com/politica/encuestas-milei-vs-kicillof-massa-quien-gana-balotaje-2027-20261219110028",
+      "detectado": "2026-12-19T16:07:12.441Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/adorni-zafo-investigacon-corrupcion-sigue-caso-20261219123015",
+      "sitio": "El Destape",
+      "titulo": "Adorni ahora solo será investigado por evasión: Lijo descartó el enriquecimiento ilícito",
+      "url": "https://www.eldestapeweb.com/politica/adorni-zafo-investigacon-corrupcion-sigue-caso-20261219123015",
+      "detectado": "2026-12-19T16:07:12.441Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-19-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261219094113",
+      "sitio": "El Destape",
+      "titulo": "Milei volvió a cargar contra los medios: \"Gobernar no es para cobardes\"",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-19-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261219094113",
+      "detectado": "2026-12-19T16:07:12.441Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
+      "sitio": "El Destape",
+      "titulo": "Selección Argentina",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
+      "detectado": "2026-12-19T16:07:12.441Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/deuda-tiene-genero-mujeres-cargan-mayor-peso-endeudamiento-20261219000517",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "El Gobierno no cumplió con los aumentos pautados en la AUH y la Tarjeta Alimentar",
       "url": "https://www.eldestapeweb.com/economia/gobierno-no-cumplio-aumentos-pautados-auh-tarjeta-alimentar-advirtio-fmi-20261217133123",
       "detectado": "2026-12-17T17:36:08.446Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/reforma-electoral-ley-malvinas-milei-polemicos-cambios-riesgos-democracia-20261217103502",
-      "sitio": "El Destape",
-      "titulo": "Cambios que tensionan la democracia",
-      "url": "https://www.eldestapeweb.com/politica/reforma-electoral-ley-malvinas-milei-polemicos-cambios-riesgos-democracia-20261217103502",
-      "detectado": "2026-12-17T17:36:08.446Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "sitio": "El Destape",
-      "titulo": "Seguimiento Minuto A Minuto",
-      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "detectado": "2026-12-17T17:36:08.446Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
-      "sitio": "El Destape",
-      "titulo": "Hay quórum: Senado vota el Presupuesto 2027 con cambios en el financiamiento universitario",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-jueves-17-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261217072349",
-      "detectado": "2026-12-17T17:36:08.446Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-formales-arca-18-diciembre-plazo-cumplir-obligacion-omitida-mitad-sancion/",
-      "sitio": "Blog del Contador",
-      "titulo": "Multas formales de ARCA: el 18 de diciembre vence el plazo para cumplir la obligación omitida y pagar la mitad de la sanción",
-      "url": "https://blogdelcontador.com.ar/multas-formales-arca-18-diciembre-plazo-cumplir-obligacion-omitida-mitad-sancion/",
-      "detectado": "2026-12-17T17:36:09.194Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/viajantes-de-comercio-derogacion-estatuto-convenios-colectivos-fuva/",
-      "sitio": "Blog del Contador",
-      "titulo": "Viajantes de comercio: FUVA sostiene que los convenios colectivos siguen vigentes pese a la derogación del Estatuto desde enero",
-      "url": "https://blogdelcontador.com.ar/viajantes-de-comercio-derogacion-estatuto-convenios-colectivos-fuva/",
-      "detectado": "2026-12-17T17:36:09.194Z"
     }
   ]
 }
