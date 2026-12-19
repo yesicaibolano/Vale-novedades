@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-18T21:21:36.766Z",
+  "actualizado": "2026-12-19T02:50:10.219Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/desempleo-estallo-zona-poblada-pais-llego-doble-digito-despues-pandemia-quien-afecta-crisis-20261218201549",
+      "sitio": "El Destape",
+      "titulo": "El desempleo estalló en el conurbano bonaerense y llegó a doble dígito",
+      "url": "https://www.eldestapeweb.com/economia/desempleo-estallo-zona-poblada-pais-llego-doble-digito-despues-pandemia-quien-afecta-crisis-20261218201549",
+      "detectado": "2026-12-19T02:50:09.195Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-apunto-periodismo-definio-episodio-ypf-intento-asesinato-20261218205351",
+      "sitio": "El Destape",
+      "titulo": "Milei habló de \"intento de asesinato\" por el explosivo en YPF",
+      "url": "https://www.eldestapeweb.com/politica/milei-apunto-periodismo-definio-episodio-ypf-intento-asesinato-20261218205351",
+      "detectado": "2026-12-19T02:50:09.196Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/crimen-ramiro-sosa-san-fernando-detuvieron-ultimo-profugo-cuatro-detenidos-20261218211127",
+      "sitio": "El Destape",
+      "titulo": "Crimen de Ramiro: detuvieron al último prófugo en San Fernando",
+      "url": "https://www.eldestapeweb.com/sociedad/crimen-ramiro-sosa-san-fernando-detuvieron-ultimo-profugo-cuatro-detenidos-20261218211127",
+      "detectado": "2026-12-19T02:50:09.196Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/leve-baja-morosidad-redujo-credito-consumo-20261218190550",
+      "sitio": "El Destape",
+      "titulo": "Datos oficiales del BCRA",
+      "url": "https://www.eldestapeweb.com/economia/leve-baja-morosidad-redujo-credito-consumo-20261218190550",
+      "detectado": "2026-12-19T02:50:09.196Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/revelaron-decia-mensaje-estaba-junto-explosivos-ypf-correo-argentino-20261218200623",
+      "sitio": "El Destape",
+      "titulo": "Revelaron qué decía el mensaje que estaba con los explosivos en YPF y Correo Argentino",
+      "url": "https://www.eldestapeweb.com/politica/revelaron-decia-mensaje-estaba-junto-explosivos-ypf-correo-argentino-20261218200623",
+      "detectado": "2026-12-19T02:50:09.196Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/vacaciones-2027-dias-antiguedad-calculo-pago-reforma-laboral/",
+      "sitio": "Blog del Contador",
+      "titulo": "Vacaciones 2027: cuántos días corresponden según la antigüedad, cómo se calcula el pago y qué cambió con la reforma laboral",
+      "url": "https://blogdelcontador.com.ar/vacaciones-2027-dias-antiguedad-calculo-pago-reforma-laboral/",
+      "detectado": "2026-12-19T02:50:10.219Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/recategorizacion-monotributo-febrero-2027-plazo-parametros-tramite/",
+      "sitio": "Blog del Contador",
+      "titulo": "Recategorización del Monotributo: hasta cuándo se puede hacer en febrero de 2027 y qué revisar antes",
+      "url": "https://blogdelcontador.com.ar/recategorizacion-monotributo-febrero-2027-plazo-parametros-tramite/",
+      "detectado": "2026-12-19T02:50:10.219Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/feriados-2027-argentina-calendario-fines-de-semana-largos/",
+      "sitio": "Blog del Contador",
+      "titulo": "Feriados 2027: el calendario de feriados nacionales y cuándo caen los fines de semana largos",
+      "url": "https://blogdelcontador.com.ar/feriados-2027-argentina-calendario-fines-de-semana-largos/",
+      "detectado": "2026-12-19T02:50:10.219Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/feria-fiscal-enero-2027-plazos-pymes-pequenos-contribuyentes-iva-ganancias/",
+      "sitio": "Blog del Contador",
+      "titulo": "Feria fiscal: las pymes y los pequeños contribuyentes podrán diferir el IVA de diciembre y Ganancias con un pago a cuenta en enero",
+      "url": "https://blogdelcontador.com.ar/feria-fiscal-enero-2027-plazos-pymes-pequenos-contribuyentes-iva-ganancias/",
+      "detectado": "2026-12-19T02:50:10.219Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/jubilaciones-asignaciones-enero-2027-aumento-bono/",
+      "sitio": "Blog del Contador",
+      "titulo": "Jubilados de ANSES: cuánto cobra la mínima en enero de 2027 con el aumento y el bono, y el cronograma de pagos",
+      "url": "https://blogdelcontador.com.ar/jubilaciones-asignaciones-enero-2027-aumento-bono/",
+      "detectado": "2026-12-19T02:50:10.219Z"
+    },
     {
       "id": "jorgevega|https://jorgevega.com.ar/laboral/1282-recibo-uecara-660-acuerdo-diciembre-2026.html",
       "sitio": "Jorge Vega",
@@ -350,76 +420,6 @@
       "titulo": "Fondo de Asistencia Laboral: ¿hasta cuándo pueden elegir el fondo los empleadores y cuándo se asigna uno de oficio?",
       "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-eleccion-fondo-asignacion-de-oficio/",
       "detectado": "2026-12-17T17:36:09.194Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/cese-laboral-la-cnv-modifica-el-regimen-de-los-productos-de-inversion-colectiva-pics/",
-      "sitio": "Contadores en Red",
-      "titulo": "Cese Laboral: la CNV modifica el régimen de los Productos de Inversión Colectiva (PICs).",
-      "url": "https://contadoresenred.com/cese-laboral-la-cnv-modifica-el-regimen-de-los-productos-de-inversion-colectiva-pics/",
-      "detectado": "2026-12-17T11:58:30.663Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/diputados-aprobo-ley-malvinas-cuales-cambios-facultades-le-da-gobierno-20261217063401",
-      "sitio": "El Destape",
-      "titulo": "Diputados aprobó la Ley Malvinas: cuáles son los cambios y las facultades del Gobierno",
-      "url": "https://www.eldestapeweb.com/politica/diputados-aprobo-ley-malvinas-cuales-cambios-facultades-le-da-gobierno-20261217063401",
-      "detectado": "2026-12-17T11:59:36.087Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "sitio": "El Destape",
-      "titulo": "Por Claudio Scaletta",
-      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
-      "detectado": "2026-12-17T11:59:36.087Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16093-ultima-jura-del-ano-en-sede-provincial",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Última jura del año en Sede Provincial",
-      "url": "https://www.cpba.com.ar/noticias/item/16093-ultima-jura-del-ano-en-sede-provincial",
-      "detectado": "2026-12-17T03:39:50.369Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16091-san-isidro-reconocio-la-trayectoria-de-sus-matriculados",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "San Isidro reconoció la trayectoria de sus matriculados",
-      "url": "https://www.cpba.com.ar/noticias/item/16091-san-isidro-reconocio-la-trayectoria-de-sus-matriculados",
-      "detectado": "2026-12-17T03:39:50.369Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-16-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261216064741",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno logró la media sanción de la \"Ley Malvinas\"",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-16-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261216064741",
-      "detectado": "2026-12-17T03:39:51.590Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/bessent-respaldo-mercado-quiere-ver-balas-cargador-20261216210157",
-      "sitio": "El Destape",
-      "titulo": "Bessent respaldó, pero el mercado quiere ver las balas en el cargador",
-      "url": "https://www.eldestapeweb.com/economia/bessent-respaldo-mercado-quiere-ver-balas-cargador-20261216210157",
-      "detectado": "2026-12-17T03:39:51.590Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/indec-confirmo-pib-cayo-1-6-tercer-trimestre-profundizo-recesion-inversion-baja-20261216184052",
-      "sitio": "El Destape",
-      "titulo": "La recesión más cantada del mundo: el PIB cayó 1,6% en el tercer trimestre",
-      "url": "https://www.eldestapeweb.com/economia/indec-confirmo-pib-cayo-1-6-tercer-trimestre-profundizo-recesion-inversion-baja-20261216184052",
-      "detectado": "2026-12-17T03:39:51.590Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/osdepym-nuevos-proyectos-desafios-futuro/",
-      "sitio": "Contadores en Red",
-      "titulo": "Un año de desafíos, nuevos proyectos y la mirada puesta en el futuro",
-      "url": "https://contadoresenred.com/osdepym-nuevos-proyectos-desafios-futuro/",
-      "detectado": "2026-12-16T20:27:59.010Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/discapacidad-e-inclusion-laboral-la-ley-27-829-mantiene-beneficios-para-empleadores-y-facilita-la-contratacion-formal/",
-      "sitio": "Contadores en Red",
-      "titulo": "Discapacidad e inclusión laboral: la Ley 27.829 mantiene beneficios para empleadores y facilita la contratación formal.",
-      "url": "https://contadoresenred.com/discapacidad-e-inclusion-laboral-la-ley-27-829-mantiene-beneficios-para-empleadores-y-facilita-la-contratacion-formal/",
-      "detectado": "2026-12-16T20:27:59.010Z"
     }
   ]
 }
