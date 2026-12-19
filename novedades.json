@@ -1,6 +1,69 @@
 {
-  "actualizado": "2026-12-19T16:07:13.909Z",
+  "actualizado": "2026-12-19T20:38:33.354Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-id-incorrecto-como-corregirlo/",
+      "sitio": "Ignacio Online",
+      "titulo": "FAL: ARCA aclara qué hacer si el ID FAL informado es incorrecto",
+      "url": "https://www.ignacioonline.com.ar/fal-id-incorrecto-como-corregirlo/",
+      "detectado": "2026-12-19T20:38:27.825Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/artilugios-sujecion-economica-politica-total-estados-unidos-20261219170247",
+      "sitio": "El Destape",
+      "titulo": "La soberanía jaqueada",
+      "url": "https://www.eldestapeweb.com/economia/artilugios-sujecion-economica-politica-total-estados-unidos-20261219170247",
+      "detectado": "2026-12-19T20:38:32.150Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "sitio": "El Destape",
+      "titulo": "Por Sebastián Premici",
+      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "detectado": "2026-12-19T20:38:32.150Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/atucha-3-abren-licitacion-privada-nueva-central-nuclear-zarate-20261219170131",
+      "sitio": "El Destape",
+      "titulo": "Abren licitación privada para una nueva central nucelar junto a Atucha 1 y 2",
+      "url": "https://www.eldestapeweb.com/politica/atucha-3-abren-licitacion-privada-nueva-central-nuclear-zarate-20261219170131",
+      "detectado": "2026-12-19T20:38:32.150Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/prision-preventiva-dos-detenidosa-intento-robo-auto-oficial-rosatti-20261219154024",
+      "sitio": "El Destape",
+      "titulo": "Elevación a juicio",
+      "url": "https://www.eldestapeweb.com/sociedad/prision-preventiva-dos-detenidosa-intento-robo-auto-oficial-rosatti-20261219154024",
+      "detectado": "2026-12-19T20:38:32.150Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/espectaculos/tristeza-espectaculo-murio-luis-landriscina-91-anos-20261219145019",
+      "sitio": "El Destape",
+      "titulo": "Tristeza en el espéctaculo: Murió Luis Landriscina a los 91 años",
+      "url": "https://www.eldestapeweb.com/espectaculos/tristeza-espectaculo-murio-luis-landriscina-91-anos-20261219145019",
+      "detectado": "2026-12-19T20:38:32.150Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/trabajo-en-negro-indemnizacion-16-sueldos-monotributista-camara-laboral/",
+      "sitio": "Blog del Contador",
+      "titulo": "Modernización laboral: sin multas por trabajo en negro, la Justicia igual condenó a pagar 16 sueldos extra y aplicó la tasa pasiva",
+      "url": "https://blogdelcontador.com.ar/trabajo-en-negro-indemnizacion-16-sueldos-monotributista-camara-laboral/",
+      "detectado": "2026-12-19T20:38:33.353Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/reajuste-jubilaciones-retroactivo-18-millones-sin-ganancias/",
+      "sitio": "Blog del Contador",
+      "titulo": "Reajuste de jubilaciones: la Justicia aprobó un retroactivo de $18,2 millones y lo liberó de Ganancias",
+      "url": "https://blogdelcontador.com.ar/reajuste-jubilaciones-retroactivo-18-millones-sin-ganancias/",
+      "detectado": "2026-12-19T20:38:33.353Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/vencimientos-enero-2027-iva-monotributo-autonomos-empleadores-cuit/",
+      "sitio": "Blog del Contador",
+      "titulo": "Vencimientos de enero 2027: las fechas de IVA, Monotributo, autónomos y empleadores según la terminación de CUIT",
+      "url": "https://blogdelcontador.com.ar/vencimientos-enero-2027-iva-monotributo-autonomos-empleadores-cuit/",
+      "detectado": "2026-12-19T20:38:33.353Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-subsidios-tesla-musk-milei-resucitado-encuestas-sigue-interna-peronista-cristina-empoderada-justicia-m-20261219112118",
       "sitio": "El Destape",
@@ -357,69 +420,6 @@
       "titulo": "Por Federico Pokorowski",
       "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
       "detectado": "2026-12-18T02:53:40.215Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/nueva-jugada-caputo-recomprar-bonos-detalle-cambio-humor-mercado-20261217200612",
-      "sitio": "El Destape",
-      "titulo": "Caputo sedujo con la recompra de bonos y el mercado apuesta a venderle caro",
-      "url": "https://www.eldestapeweb.com/economia/nueva-jugada-caputo-recomprar-bonos-detalle-cambio-humor-mercado-20261217200612",
-      "detectado": "2026-12-18T02:53:40.215Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Alonso",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
-      "detectado": "2026-12-18T02:53:40.215Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "sitio": "El Destape",
-      "titulo": "Javier Milei presidente",
-      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "detectado": "2026-12-17T21:33:52.628Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gobierno-dice-cierra-fin-ano-exitoso-casa-rosada-no-dudan-milei-reelige-20261217165800",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno dice que cierra un “fin de año exitoso” y en Rosada no dudan: “Milei reelige”",
-      "url": "https://www.eldestapeweb.com/politica/gobierno-dice-cierra-fin-ano-exitoso-casa-rosada-no-dudan-milei-reelige-20261217165800",
-      "detectado": "2026-12-17T21:33:52.628Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/la-condena-de-cristina",
-      "sitio": "El Destape",
-      "titulo": "La condena de Cristina",
-      "url": "https://www.eldestapeweb.com/tag/la-condena-de-cristina",
-      "detectado": "2026-12-17T21:33:52.628Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/camara-casacion-acepto-sacarle-tobillera-electronica-cfk-20261217161744",
-      "sitio": "El Destape",
-      "titulo": "La Cámara de Casación ordenó sacarle la tobillera electrónica a CFK",
-      "url": "https://www.eldestapeweb.com/politica/camara-casacion-acepto-sacarle-tobillera-electronica-cfk-20261217161744",
-      "detectado": "2026-12-17T21:33:52.628Z"
-    },
-    {
-      "id": "cpba|https://www.cpba.com.ar/noticias/item/16094-modelos-de-informe-especial-sobre-la-aplicacion-de-la-metodologia-para-la-estimacion-de-valor-teorico-de-prima-de-emision",
-      "sitio": "CPBA (Buenos Aires)",
-      "titulo": "Modelos de Informe Especial sobre la Aplicación de la Metodología para la Estimación de Valor…",
-      "url": "https://www.cpba.com.ar/noticias/item/16094-modelos-de-informe-especial-sobre-la-aplicacion-de-la-metodologia-para-la-estimacion-de-valor-teorico-de-prima-de-emision",
-      "detectado": "2026-12-17T17:36:06.912Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/acuerdo-con-el-fmi",
-      "sitio": "El Destape",
-      "titulo": "Acuerdo con el FMI",
-      "url": "https://www.eldestapeweb.com/tag/acuerdo-con-el-fmi",
-      "detectado": "2026-12-17T17:36:08.446Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/gobierno-no-cumplio-aumentos-pautados-auh-tarjeta-alimentar-advirtio-fmi-20261217133123",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno no cumplió con los aumentos pautados en la AUH y la Tarjeta Alimentar",
-      "url": "https://www.eldestapeweb.com/economia/gobierno-no-cumplio-aumentos-pautados-auh-tarjeta-alimentar-advirtio-fmi-20261217133123",
-      "detectado": "2026-12-17T17:36:08.446Z"
     }
   ]
 }
