@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-19T02:50:10.219Z",
+  "actualizado": "2026-12-19T11:07:12.176Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/deuda-tiene-genero-mujeres-cargan-mayor-peso-endeudamiento-20261219000517",
+      "sitio": "El Destape",
+      "titulo": "Mujeres y endeudamiento: menos acceso al crédito y más dificultades para pagar",
+      "url": "https://www.eldestapeweb.com/economia/deuda-tiene-genero-mujeres-cargan-mayor-peso-endeudamiento-20261219000517",
+      "detectado": "2026-12-19T11:07:11.272Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "sitio": "El Destape",
+      "titulo": "Por Eugenia Rodríguez",
+      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "detectado": "2026-12-19T11:07:11.272Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gesto-espera-gobierno-entrevista-milei-rosemblat-20261219000517",
+      "sitio": "El Destape",
+      "titulo": "Cómo se gestó y qué espera el Gobierno de la entrevista Milei-Rosemblat",
+      "url": "https://www.eldestapeweb.com/politica/gesto-espera-gobierno-entrevista-milei-rosemblat-20261219000517",
+      "detectado": "2026-12-19T11:07:11.272Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "sitio": "El Destape",
+      "titulo": "Por Jonathan Heguier",
+      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "detectado": "2026-12-19T11:07:11.272Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/desempleo-estallo-zona-poblada-pais-llego-doble-digito-despues-pandemia-quien-afecta-crisis-20261218201549",
       "sitio": "El Destape",
@@ -324,13 +352,6 @@
       "detectado": "2026-12-17T21:33:52.628Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "sitio": "El Destape",
-      "titulo": "Por Jonathan Heguier",
-      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "detectado": "2026-12-17T21:33:52.628Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/tag/la-condena-de-cristina",
       "sitio": "El Destape",
       "titulo": "La condena de Cristina",
@@ -398,27 +419,6 @@
       "sitio": "Blog del Contador",
       "titulo": "Viajantes de comercio: FUVA sostiene que los convenios colectivos siguen vigentes pese a la derogación del Estatuto desde enero",
       "url": "https://blogdelcontador.com.ar/viajantes-de-comercio-derogacion-estatuto-convenios-colectivos-fuva/",
-      "detectado": "2026-12-17T17:36:09.194Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/inocencia-fiscal-sumarios-defraudacion-eximicion-multas/",
-      "sitio": "Blog del Contador",
-      "titulo": "Inocencia Fiscal: ¿quedan sin efecto los sumarios por defraudación iniciados antes de la ley y cuándo se pueden evitar las multas?",
-      "url": "https://blogdelcontador.com.ar/inocencia-fiscal-sumarios-defraudacion-eximicion-multas/",
-      "detectado": "2026-12-17T17:36:09.194Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/contribucion-inacap-empleados-de-comercio-decreto-407-2026/",
-      "sitio": "Blog del Contador",
-      "titulo": "Empleados de comercio: INACAP sostiene que los empleadores deben seguir pagando la contribución pese al nuevo decreto",
-      "url": "https://blogdelcontador.com.ar/contribucion-inacap-empleados-de-comercio-decreto-407-2026/",
-      "detectado": "2026-12-17T17:36:09.194Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-eleccion-fondo-asignacion-de-oficio/",
-      "sitio": "Blog del Contador",
-      "titulo": "Fondo de Asistencia Laboral: ¿hasta cuándo pueden elegir el fondo los empleadores y cuándo se asigna uno de oficio?",
-      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-eleccion-fondo-asignacion-de-oficio/",
       "detectado": "2026-12-17T17:36:09.194Z"
     }
   ]
