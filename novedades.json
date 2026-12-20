@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-20T02:32:26.420Z",
+  "actualizado": "2026-12-20T11:16:23.851Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/ley-arti-peronismo-gremios-activan-medidas-entrega-masiva-beneficios-ee-uu-20261220000530",
+      "sitio": "El Destape",
+      "titulo": "Tratados y soberanía",
+      "url": "https://www.eldestapeweb.com/politica/ley-arti-peronismo-gremios-activan-medidas-entrega-masiva-beneficios-ee-uu-20261220000530",
+      "detectado": "2026-12-20T11:16:22.790Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/arbolito-tape-bosque-milei-cierra-buenas-noticias-ano-gran-fracaso-20261220000530",
+      "sitio": "El Destape",
+      "titulo": "Que el arbolito tape el bosque: Milei cierra con buenas noticias el año de su gran fracaso",
+      "url": "https://www.eldestapeweb.com/politica/arbolito-tape-bosque-milei-cierra-buenas-noticias-ano-gran-fracaso-20261220000530",
+      "detectado": "2026-12-20T11:16:22.790Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/otro-rescate-politico-fmi-milei-17-advertencias-plan-economico-20261220000530",
+      "sitio": "El Destape",
+      "titulo": "Recesión y atraso cambiario. No exige devaluar",
+      "url": "https://www.eldestapeweb.com/economia/otro-rescate-politico-fmi-milei-17-advertencias-plan-economico-20261220000530",
+      "detectado": "2026-12-20T11:16:22.790Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/antes-vayan-todos-20261219214529",
       "sitio": "El Destape",
@@ -399,27 +420,6 @@
       "titulo": "Salida del Monotributo: ¿cuándo puede volver al régimen quien renuncia y usa la reducción del IVA?",
       "url": "https://blogdelcontador.com.ar/salida-monotributo-cuando-puede-volver-quien-renuncia-usa-reduccion-iva/",
       "detectado": "2026-12-18T16:58:48.387Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/fiscafacil-el-nuevo-sistema-digital-para-las-inspecciones-comerciales/",
-      "sitio": "Contadores en Red",
-      "titulo": "FiscaFácil, el nuevo sistema digital para las inspecciones comerciales.",
-      "url": "https://contadoresenred.com/fiscafacil-el-nuevo-sistema-digital-para-las-inspecciones-comerciales/",
-      "detectado": "2026-12-18T11:40:46.673Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/paso-nacionales-peronismo-busca-acuerdos-2027-mientras-crece-tension-torno-axel-kicillof-20261218000059",
-      "sitio": "El Destape",
-      "titulo": "Kicillof, sin PASO: interna imposible o la trampa de la unidad",
-      "url": "https://www.eldestapeweb.com/politica/paso-nacionales-peronismo-busca-acuerdos-2027-mientras-crece-tension-torno-axel-kicillof-20261218000059",
-      "detectado": "2026-12-18T11:40:53.754Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/dictadura-civico-militar",
-      "sitio": "El Destape",
-      "titulo": "Dictadura cívico militar",
-      "url": "https://www.eldestapeweb.com/tag/dictadura-civico-militar",
-      "detectado": "2026-12-18T11:40:53.754Z"
     }
   ]
 }
