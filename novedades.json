@@ -1,6 +1,20 @@
 {
-  "actualizado": "2026-12-20T16:24:12.517Z",
+  "actualizado": "2026-12-20T20:49:56.823Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/paro-cgt-caba-intimo-gremios-transporte-exigio-servicios-minimos-20261220141206",
+      "sitio": "El Destape",
+      "titulo": "Paro de la CGT: CABA intimó a gremios de transporte y exigió servicios mínimos",
+      "url": "https://www.eldestapeweb.com/politica/paro-cgt-caba-intimo-gremios-transporte-exigio-servicios-minimos-20261220141206",
+      "detectado": "2026-12-20T20:49:55.595Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/asignaciones-familiares-enero-2027-auh-aumento-montos/",
+      "sitio": "Blog del Contador",
+      "titulo": "Asignaciones familiares: cuánto se cobra de AUH en enero de 2027 con el aumento del 1,52%",
+      "url": "https://blogdelcontador.com.ar/asignaciones-familiares-enero-2027-auh-aumento-montos/",
+      "detectado": "2026-12-20T20:49:56.823Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/feria-fiscal-arca-2027-como-solicitarla-quienes-pueden-acceder-y-cuales-son-los-nuevos-vencimientos/",
       "sitio": "Contadores en Red",
@@ -405,20 +419,6 @@
       "sitio": "El Destape",
       "titulo": "Industria metalúrgica: casi 60% de capacidad ociosa, el peor noviembre desde 2016",
       "url": "https://www.eldestapeweb.com/economia/crisis-metalurgica-argentina-casi-60-capacidad-ociosa-peor-noviembre-2016-20261218110958",
-      "detectado": "2026-12-18T16:58:47.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/detectan-paquete-explosivos-ypf-20261218083408",
-      "sitio": "El Destape",
-      "titulo": "Detectaron un paquete con explosivos en la sede central de YPF",
-      "url": "https://www.eldestapeweb.com/politica/detectan-paquete-explosivos-ypf-20261218083408",
-      "detectado": "2026-12-18T16:58:47.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-milei-pierde-cordoba-arraso-2023-numeros-hoy-preocupan-gobierno-20261218123834",
-      "sitio": "El Destape",
-      "titulo": "Encuestas: arrasó en 2023, pero los números en Córdoba hoy preocupan a Milei",
-      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-milei-pierde-cordoba-arraso-2023-numeros-hoy-preocupan-gobierno-20261218123834",
       "detectado": "2026-12-18T16:58:47.272Z"
     }
   ]
