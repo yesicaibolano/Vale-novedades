@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-20T11:16:23.851Z",
+  "actualizado": "2026-12-20T16:24:12.517Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/feria-fiscal-arca-2027-como-solicitarla-quienes-pueden-acceder-y-cuales-son-los-nuevos-vencimientos/",
+      "sitio": "Contadores en Red",
+      "titulo": "Feria Fiscal ARCA 2027: cómo solicitarla, quiénes pueden acceder y cuáles son los nuevos vencimientos",
+      "url": "https://contadoresenred.com/feria-fiscal-arca-2027-como-solicitarla-quienes-pueden-acceder-y-cuales-son-los-nuevos-vencimientos/",
+      "detectado": "2026-12-20T16:24:07.339Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/encuestas-electorales-diciembre-2026-dicen-proyeccion-explanans-haime-giacobbe-zuban-cordoba-atlasintel-cb-global-data-milei-rumbo-2027-20261220114111",
+      "sitio": "El Destape",
+      "titulo": "Milei vs. Kicillof: las nueve encuestas de diciembre que ratifican una tendencia",
+      "url": "https://www.eldestapeweb.com/politica/encuestas-electorales-diciembre-2026-dicen-proyeccion-explanans-haime-giacobbe-zuban-cordoba-atlasintel-cb-global-data-milei-rumbo-2027-20261220114111",
+      "detectado": "2026-12-20T16:24:11.597Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/pelea-suceder-kicillof-suma-cada-vez-nombres-peronismo-20261219231847",
+      "sitio": "El Destape",
+      "titulo": "Provincia de Buenos Aires",
+      "url": "https://www.eldestapeweb.com/politica/pelea-suceder-kicillof-suma-cada-vez-nombres-peronismo-20261219231847",
+      "detectado": "2026-12-20T16:24:11.597Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Cibeira",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "detectado": "2026-12-20T16:24:11.597Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/opinion/trampas-mileismo-20261219213240",
+      "sitio": "El Destape",
+      "titulo": "Las trampas del mileísmo",
+      "url": "https://www.eldestapeweb.com/opinion/trampas-mileismo-20261219213240",
+      "detectado": "2026-12-20T16:24:11.597Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "sitio": "El Destape",
+      "titulo": "Por Claudio Scaletta",
+      "url": "https://www.eldestapeweb.com/perfil/claudio-scaletta",
+      "detectado": "2026-12-20T16:24:11.597Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/ley-arti-peronismo-gremios-activan-medidas-entrega-masiva-beneficios-ee-uu-20261220000530",
       "sitio": "El Destape",
@@ -378,48 +420,6 @@
       "titulo": "Encuestas: arrasó en 2023, pero los números en Córdoba hoy preocupan a Milei",
       "url": "https://www.eldestapeweb.com/politica/elecciones-2027-milei-pierde-cordoba-arraso-2023-numeros-hoy-preocupan-gobierno-20261218123834",
       "detectado": "2026-12-18T16:58:47.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/leonel-manganielo",
-      "sitio": "El Destape",
-      "titulo": "Por Leonel Manganielo",
-      "url": "https://www.eldestapeweb.com/perfil/leonel-manganielo",
-      "detectado": "2026-12-18T16:58:47.272Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ley-impositiva-2027-provincia-buenos-aires-dictamen-diputados-presupuesto/",
-      "sitio": "Blog del Contador",
-      "titulo": "Provincia de Buenos Aires: la Legislatura sancionó el Presupuesto y la Ley Impositiva 2027",
-      "url": "https://blogdelcontador.com.ar/ley-impositiva-2027-provincia-buenos-aires-dictamen-diputados-presupuesto/",
-      "detectado": "2026-12-18T16:58:48.387Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/super-rigi-senado-aprobo-cambios-grandes-inversiones-diputados/",
-      "sitio": "Blog del Contador",
-      "titulo": "Grandes inversiones: el Senado aprobó con cambios el Súper RIGI y el proyecto vuelve a Diputados",
-      "url": "https://blogdelcontador.com.ar/super-rigi-senado-aprobo-cambios-grandes-inversiones-diputados/",
-      "detectado": "2026-12-18T16:58:48.387Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/aceiteros-bono-fin-de-ano-2443340-dos-cuotas-enero-febrero/",
-      "sitio": "Blog del Contador",
-      "titulo": "Aceiteros: los trabajadores de la industria aceitera cobrarán un bono de fin de año de $2.443.340 en dos cuotas",
-      "url": "https://blogdelcontador.com.ar/aceiteros-bono-fin-de-ano-2443340-dos-cuotas-enero-febrero/",
-      "detectado": "2026-12-18T16:58:48.387Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-simplificada-monotributista-comprar-inmueble-dolares-billete/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ganancias simplificada: ¿el monotributista que quiere comprar un inmueble con dólares billete debe renunciar al régimen?",
-      "url": "https://blogdelcontador.com.ar/ganancias-simplificada-monotributista-comprar-inmueble-dolares-billete/",
-      "detectado": "2026-12-18T16:58:48.387Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/salida-monotributo-cuando-puede-volver-quien-renuncia-usa-reduccion-iva/",
-      "sitio": "Blog del Contador",
-      "titulo": "Salida del Monotributo: ¿cuándo puede volver al régimen quien renuncia y usa la reducción del IVA?",
-      "url": "https://blogdelcontador.com.ar/salida-monotributo-cuando-puede-volver-quien-renuncia-usa-reduccion-iva/",
-      "detectado": "2026-12-18T16:58:48.387Z"
     }
   ]
 }
