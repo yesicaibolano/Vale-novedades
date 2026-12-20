@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-19T20:38:33.354Z",
+  "actualizado": "2026-12-20T02:32:26.420Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/antes-vayan-todos-20261219214529",
+      "sitio": "El Destape",
+      "titulo": "Recesión y desempleo",
+      "url": "https://www.eldestapeweb.com/politica/antes-vayan-todos-20261219214529",
+      "detectado": "2026-12-20T02:32:25.448Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/nicolas-lantos",
+      "sitio": "El Destape",
+      "titulo": "Por Nicolás Lantos",
+      "url": "https://www.eldestapeweb.com/perfil/nicolas-lantos",
+      "detectado": "2026-12-20T02:32:25.448Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/pacto-tres-paises-puede-dejar-ko-mercosur-20261219174319",
+      "sitio": "El Destape",
+      "titulo": "Pacto Brasil-México-Canadá: ¿knock out para el Mercosur y el Nafta?",
+      "url": "https://www.eldestapeweb.com/internacionales/pacto-tres-paises-puede-dejar-ko-mercosur-20261219174319",
+      "detectado": "2026-12-20T02:32:25.448Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/lapidaria-advertencia-duhalde-rumbo-milei-crisis-financiera-argentina-20261219185333",
+      "sitio": "El Destape",
+      "titulo": "Al recordar el 2001, Duhalde cruzó a Milei y advirtió por una \"crisis de usura\"",
+      "url": "https://www.eldestapeweb.com/politica/lapidaria-advertencia-duhalde-rumbo-milei-crisis-financiera-argentina-20261219185333",
+      "detectado": "2026-12-20T02:32:25.448Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-id-incorrecto-como-corregirlo/",
       "sitio": "Ignacio Online",
@@ -392,34 +420,6 @@
       "titulo": "Dictadura cívico militar",
       "url": "https://www.eldestapeweb.com/tag/dictadura-civico-militar",
       "detectado": "2026-12-18T11:40:53.754Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gualeguaychu-intendente-multo-madres-plaza-mayo-repintar-panuelos-blancos-20261217184458",
-      "sitio": "El Destape",
-      "titulo": "Gualeguaychú: el intendente multó a Madres de Plaza de Mayo por repintar pañuelos blancos",
-      "url": "https://www.eldestapeweb.com/politica/gualeguaychu-intendente-multo-madres-plaza-mayo-repintar-panuelos-blancos-20261217184458",
-      "detectado": "2026-12-18T11:40:53.754Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/uecara-aumento-diciembre-2026-escala-salarial-enero-febrero-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "UECARA: aumento del 2% en diciembre 2026 y nuevas escalas hasta febrero 2027",
-      "url": "https://www.ignacioonline.com.ar/uecara-aumento-diciembre-2026-escala-salarial-enero-febrero-2027/",
-      "detectado": "2026-12-18T02:53:35.105Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/senado-blindo-acuerdo-lla-aliados-rectores-universidades-presupuesto-2027-20261217212532",
-      "sitio": "El Destape",
-      "titulo": "Presupuesto: el Senado blindó el acuerdo de LLA, aliados y rectores por universidades",
-      "url": "https://www.eldestapeweb.com/politica/senado-blindo-acuerdo-lla-aliados-rectores-universidades-presupuesto-2027-20261217212532",
-      "detectado": "2026-12-18T02:53:40.215Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "sitio": "El Destape",
-      "titulo": "Por Federico Pokorowski",
-      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "detectado": "2026-12-18T02:53:40.215Z"
     }
   ]
 }

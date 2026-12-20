@@ -1,11 +1,23 @@
 [
   {
+    "titulo": "Recesión y desempleo",
+    "url": "https://www.eldestapeweb.com/politica/antes-vayan-todos-20261219214529"
+  },
+  {
+    "titulo": "Por Nicolás Lantos",
+    "url": "https://www.eldestapeweb.com/perfil/nicolas-lantos"
+  },
+  {
     "titulo": "La soberanía jaqueada",
     "url": "https://www.eldestapeweb.com/economia/artilugios-sujecion-economica-politica-total-estados-unidos-20261219170247"
   },
   {
     "titulo": "Por Sebastián Premici",
     "url": "https://www.eldestapeweb.com/perfil/sebastian-premici"
+  },
+  {
+    "titulo": "River goleó a Belgrano en Córdoba y consiguió un nuevo titulo",
+    "url": "https://www.eldestapeweb.com/centroatras/futbol/river-enfrenta-belgrano-cierre-ano-futbol-argentino-trofeo-campeones-20261219141432"
   },
   {
     "titulo": "Abren licitación privada para una nueva central nucelar junto a Atucha 1 y 2",
@@ -20,8 +32,12 @@
     "url": "https://www.eldestapeweb.com/sociedad/prision-preventiva-dos-detenidosa-intento-robo-auto-oficial-rosatti-20261219154024"
   },
   {
-    "titulo": "Midieron el balotaje entre Kicillof, Massa y Milei: diferencia de 5 puntos",
-    "url": "https://www.eldestapeweb.com/politica/encuestas-milei-vs-kicillof-massa-quien-gana-balotaje-2027-20261219110028"
+    "titulo": "Pacto Brasil-México-Canadá: ¿knock out para el Mercosur y el Nafta?",
+    "url": "https://www.eldestapeweb.com/internacionales/pacto-tres-paises-puede-dejar-ko-mercosur-20261219174319"
+  },
+  {
+    "titulo": "Al recordar el 2001, Duhalde cruzó a Milei y advirtió por una \"crisis de usura\"",
+    "url": "https://www.eldestapeweb.com/politica/lapidaria-advertencia-duhalde-rumbo-milei-crisis-financiera-argentina-20261219185333"
   },
   {
     "titulo": "Tristeza en el espéctaculo: Murió Luis Landriscina a los 91 años",
@@ -30,21 +46,5 @@
   {
     "titulo": "Lo despidieron y quiso tirarse a un horno en la fábrica del presidente de la UIA",
     "url": "https://www.eldestapeweb.com/economia/despidieron-quiso-tirarse-horno-fabrica-presidente-uia-20261219135756"
-  },
-  {
-    "titulo": "Por Mariano Martín",
-    "url": "https://www.eldestapeweb.com/perfil/mariano-martin"
-  },
-  {
-    "titulo": "A 25 años de 2001, la pobreza vuelve a acercarse a la que había antes del estallido",
-    "url": "https://www.eldestapeweb.com/economia/25-anos-2001-pobreza-vuelve-acercarse-habia-antes-estallido-20261219141327"
-  },
-  {
-    "titulo": "Fuerte mensaje de Villarruel contra Lemoine: \"El único maní que tiene adentro\"",
-    "url": "https://www.eldestapeweb.com/politica/unico-mani-tiene-adentro-quiso-decir-villarruel-lemoine-20261219141848"
-  },
-  {
-    "titulo": "River enfrenta a Belgrano por el cierre del año del fútbol argentino",
-    "url": "https://www.eldestapeweb.com/centroatras/futbol/river-enfrenta-belgrano-cierre-ano-futbol-argentino-trofeo-campeones-20261219141432"
   }
 ]
