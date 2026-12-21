@@ -1,6 +1,90 @@
 {
-  "actualizado": "2026-12-21T13:39:17.831Z",
+  "actualizado": "2026-12-21T23:51:55.780Z",
   "items": [
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/2647-gastronomicos-cct-389-04-se-acuerdan-nuevos-basicos-y-pagos-no-remunerativos-hasta-abril-de-2027.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Gastronómicos CCT 389/04: se acuerdan nuevos básicos y pagos no remunerativos hasta abril de 2027.",
+      "url": "https://jorgevega.com.ar/laboral/2647-gastronomicos-cct-389-04-se-acuerdan-nuevos-basicos-y-pagos-no-remunerativos-hasta-abril-de-2027.html",
+      "detectado": "2026-12-21T23:51:50.861Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/gastronomicos-uthgra-fehgra-acuerdo-diciembre-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "Gastronómicos: nuevo acuerdo UTHGRA–FEHGRA con sumas no remunerativas y retroactivos",
+      "url": "https://www.ignacioonline.com.ar/gastronomicos-uthgra-fehgra-acuerdo-diciembre-2026/",
+      "detectado": "2026-12-21T23:51:51.105Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/bcra-financia-pesos-dolares-gobierno-mercado-desconfia-20261221204028",
+      "sitio": "El Destape",
+      "titulo": "El BCRA financia con pesos y dólares al Gobierno y el mercado desconfía",
+      "url": "https://www.eldestapeweb.com/economia/bcra-financia-pesos-dolares-gobierno-mercado-desconfia-20261221204028",
+      "detectado": "2026-12-21T23:51:54.888Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Alonso",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "detectado": "2026-12-21T23:51:54.888Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/ingreso-trabajadores-registrados-privados-derrumbo-casi-20-milei-presidente-20261221185956",
+      "sitio": "El Destape",
+      "titulo": "El ingreso de los trabajadores registrados privados se derrumbó casi 20% con Milei",
+      "url": "https://www.eldestapeweb.com/economia/ingreso-trabajadores-registrados-privados-derrumbo-casi-20-milei-presidente-20261221185956",
+      "detectado": "2026-12-21T23:51:54.888Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-apura-tratado-entrega-eeuu-gobierno-dice-tiene-votos-senado-quiere-sesion-diputados-antes-fin-ano-20261221170207",
+      "sitio": "El Destape",
+      "titulo": "Tratado con EEUU: el Gobierno quiere la ley antes de fin de año",
+      "url": "https://www.eldestapeweb.com/politica/milei-apura-tratado-entrega-eeuu-gobierno-dice-tiene-votos-senado-quiere-sesion-diputados-antes-fin-ano-20261221170207",
+      "detectado": "2026-12-21T23:51:54.888Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "sitio": "El Destape",
+      "titulo": "Por Jonathan Heguier",
+      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "detectado": "2026-12-21T23:51:54.888Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/rigi-proyectos-aprobados-vista-energy-trafigura-vaca-muerta-bahia-blanca/",
+      "sitio": "Blog del Contador",
+      "titulo": "RIGI: el Gobierno aprobó dos proyectos por más de US$ 6.000 millones de Vista Energy y Trafigura",
+      "url": "https://blogdelcontador.com.ar/rigi-proyectos-aprobados-vista-energy-trafigura-vaca-muerta-bahia-blanca/",
+      "detectado": "2026-12-21T23:51:55.780Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/mendoza-ley-impositiva-2027-sellos-075-baja-gradual-2030/",
+      "sitio": "Blog del Contador",
+      "titulo": "Mendoza: se publicó la Ley Impositiva 2027, con Sellos al 0,75% y una baja gradual hasta 2030",
+      "url": "https://blogdelcontador.com.ar/mendoza-ley-impositiva-2027-sellos-075-baja-gradual-2030/",
+      "detectado": "2026-12-21T23:51:55.780Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/iva-al-18-una-buena-medida-que-necesita-un-acuerdo-con-las-provincias/",
+      "sitio": "Blog del Contador",
+      "titulo": "IVA al 18%: una buena medida que necesita un acuerdo con las provincias",
+      "url": "https://blogdelcontador.com.ar/iva-al-18-una-buena-medida-que-necesita-un-acuerdo-con-las-provincias/",
+      "detectado": "2026-12-21T23:51:55.780Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/iva-mandioca-fecula-harina-alimentos-alicuota-reducida-febrero/",
+      "sitio": "Blog del Contador",
+      "titulo": "IVA: se oficializó la baja al 10,5% para los derivados de la mandioca",
+      "url": "https://blogdelcontador.com.ar/iva-mandioca-fecula-harina-alimentos-alicuota-reducida-febrero/",
+      "detectado": "2026-12-21T23:51:55.780Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-empleados-saldo-f-1359-pago-vep-sin-declaracion-jurada/",
+      "sitio": "Blog del Contador",
+      "titulo": "Ganancias de los empleados: ¿se puede pagar por VEP el saldo del F. 1359 sin presentar la declaración jurada?",
+      "url": "https://blogdelcontador.com.ar/ganancias-empleados-saldo-f-1359-pago-vep-sin-declaracion-jurada/",
+      "detectado": "2026-12-21T23:51:55.780Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/ley-27-834-prohiben-la-publicidad-de-apuestas-en-linea-y-restringen-las-plataformas-de-juego/",
       "sitio": "Contadores en Red",
@@ -336,90 +420,6 @@
       "titulo": "Selección Argentina",
       "url": "https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
       "detectado": "2026-12-19T16:07:12.441Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/deuda-tiene-genero-mujeres-cargan-mayor-peso-endeudamiento-20261219000517",
-      "sitio": "El Destape",
-      "titulo": "Mujeres y endeudamiento: menos acceso al crédito y más dificultades para pagar",
-      "url": "https://www.eldestapeweb.com/economia/deuda-tiene-genero-mujeres-cargan-mayor-peso-endeudamiento-20261219000517",
-      "detectado": "2026-12-19T11:07:11.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
-      "sitio": "El Destape",
-      "titulo": "Por Eugenia Rodríguez",
-      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
-      "detectado": "2026-12-19T11:07:11.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gesto-espera-gobierno-entrevista-milei-rosemblat-20261219000517",
-      "sitio": "El Destape",
-      "titulo": "Cómo se gestó y qué espera el Gobierno de la entrevista Milei-Rosemblat",
-      "url": "https://www.eldestapeweb.com/politica/gesto-espera-gobierno-entrevista-milei-rosemblat-20261219000517",
-      "detectado": "2026-12-19T11:07:11.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "sitio": "El Destape",
-      "titulo": "Por Jonathan Heguier",
-      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "detectado": "2026-12-19T11:07:11.272Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/desempleo-estallo-zona-poblada-pais-llego-doble-digito-despues-pandemia-quien-afecta-crisis-20261218201549",
-      "sitio": "El Destape",
-      "titulo": "El desempleo estalló en el conurbano bonaerense y llegó a doble dígito",
-      "url": "https://www.eldestapeweb.com/economia/desempleo-estallo-zona-poblada-pais-llego-doble-digito-despues-pandemia-quien-afecta-crisis-20261218201549",
-      "detectado": "2026-12-19T02:50:09.195Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-apunto-periodismo-definio-episodio-ypf-intento-asesinato-20261218205351",
-      "sitio": "El Destape",
-      "titulo": "Milei habló de \"intento de asesinato\" por el explosivo en YPF",
-      "url": "https://www.eldestapeweb.com/politica/milei-apunto-periodismo-definio-episodio-ypf-intento-asesinato-20261218205351",
-      "detectado": "2026-12-19T02:50:09.196Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/crimen-ramiro-sosa-san-fernando-detuvieron-ultimo-profugo-cuatro-detenidos-20261218211127",
-      "sitio": "El Destape",
-      "titulo": "Crimen de Ramiro: detuvieron al último prófugo en San Fernando",
-      "url": "https://www.eldestapeweb.com/sociedad/crimen-ramiro-sosa-san-fernando-detuvieron-ultimo-profugo-cuatro-detenidos-20261218211127",
-      "detectado": "2026-12-19T02:50:09.196Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/leve-baja-morosidad-redujo-credito-consumo-20261218190550",
-      "sitio": "El Destape",
-      "titulo": "Datos oficiales del BCRA",
-      "url": "https://www.eldestapeweb.com/economia/leve-baja-morosidad-redujo-credito-consumo-20261218190550",
-      "detectado": "2026-12-19T02:50:09.196Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/revelaron-decia-mensaje-estaba-junto-explosivos-ypf-correo-argentino-20261218200623",
-      "sitio": "El Destape",
-      "titulo": "Revelaron qué decía el mensaje que estaba con los explosivos en YPF y Correo Argentino",
-      "url": "https://www.eldestapeweb.com/politica/revelaron-decia-mensaje-estaba-junto-explosivos-ypf-correo-argentino-20261218200623",
-      "detectado": "2026-12-19T02:50:09.196Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/vacaciones-2027-dias-antiguedad-calculo-pago-reforma-laboral/",
-      "sitio": "Blog del Contador",
-      "titulo": "Vacaciones 2027: cuántos días corresponden según la antigüedad, cómo se calcula el pago y qué cambió con la reforma laboral",
-      "url": "https://blogdelcontador.com.ar/vacaciones-2027-dias-antiguedad-calculo-pago-reforma-laboral/",
-      "detectado": "2026-12-19T02:50:10.219Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/recategorizacion-monotributo-febrero-2027-plazo-parametros-tramite/",
-      "sitio": "Blog del Contador",
-      "titulo": "Recategorización del Monotributo: hasta cuándo se puede hacer en febrero de 2027 y qué revisar antes",
-      "url": "https://blogdelcontador.com.ar/recategorizacion-monotributo-febrero-2027-plazo-parametros-tramite/",
-      "detectado": "2026-12-19T02:50:10.219Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/feriados-2027-argentina-calendario-fines-de-semana-largos/",
-      "sitio": "Blog del Contador",
-      "titulo": "Feriados 2027: el calendario de feriados nacionales y cuándo caen los fines de semana largos",
-      "url": "https://blogdelcontador.com.ar/feriados-2027-argentina-calendario-fines-de-semana-largos/",
-      "detectado": "2026-12-19T02:50:10.219Z"
     }
   ]
 }
