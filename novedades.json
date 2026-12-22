@@ -1,6 +1,27 @@
 {
-  "actualizado": "2026-12-21T23:51:55.780Z",
+  "actualizado": "2026-12-22T04:32:53.521Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gobernadores-peronistas-piden-senado-rechace-acuerdo-ee-uu-absolutamente-asimetrico-20261221214138",
+      "sitio": "El Destape",
+      "titulo": "Gobernadores peronistas piden que el Senado rechace el acuerdo con EE.UU.",
+      "url": "https://www.eldestapeweb.com/politica/gobernadores-peronistas-piden-senado-rechace-acuerdo-ee-uu-absolutamente-asimetrico-20261221214138",
+      "detectado": "2026-12-22T04:32:52.527Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/libra-fiscal-recurre-corte-pide-reincorpore-victimas-querellantes-20261222000559",
+      "sitio": "El Destape",
+      "titulo": "$LIBRA: fiscal recurre a la Corte y pide se reincorpore a las víctimas como querellantes",
+      "url": "https://www.eldestapeweb.com/politica/libra-fiscal-recurre-corte-pide-reincorpore-victimas-querellantes-20261222000559",
+      "detectado": "2026-12-22T04:32:52.527Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "sitio": "El Destape",
+      "titulo": "Por Franco Mizrahi",
+      "url": "https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "detectado": "2026-12-22T04:32:52.527Z"
+    },
     {
       "id": "jorgevega|https://jorgevega.com.ar/laboral/2647-gastronomicos-cct-389-04-se-acuerdan-nuevos-basicos-y-pagos-no-remunerativos-hasta-abril-de-2027.html",
       "sitio": "Jorge Vega",
@@ -398,27 +419,6 @@
       "sitio": "El Destape",
       "titulo": "Midieron el balotaje entre Kicillof, Massa y Milei: diferencia de 5 puntos",
       "url": "https://www.eldestapeweb.com/politica/encuestas-milei-vs-kicillof-massa-quien-gana-balotaje-2027-20261219110028",
-      "detectado": "2026-12-19T16:07:12.441Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/adorni-zafo-investigacon-corrupcion-sigue-caso-20261219123015",
-      "sitio": "El Destape",
-      "titulo": "Adorni ahora solo será investigado por evasión: Lijo descartó el enriquecimiento ilícito",
-      "url": "https://www.eldestapeweb.com/politica/adorni-zafo-investigacon-corrupcion-sigue-caso-20261219123015",
-      "detectado": "2026-12-19T16:07:12.441Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-19-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261219094113",
-      "sitio": "El Destape",
-      "titulo": "Milei volvió a cargar contra los medios: \"Gobernar no es para cobardes\"",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-19-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261219094113",
-      "detectado": "2026-12-19T16:07:12.441Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
-      "sitio": "El Destape",
-      "titulo": "Selección Argentina",
-      "url": "https://www.eldestapeweb.com/centroatras/futbol/seleccion-argentina",
       "detectado": "2026-12-19T16:07:12.441Z"
     }
   ]
