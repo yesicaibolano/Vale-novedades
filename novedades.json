@@ -1,6 +1,97 @@
 {
-  "actualizado": "2026-12-22T04:32:53.521Z",
+  "actualizado": "2026-12-22T13:02:50.471Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/igj-plan-de-modernizacion-para-digitalizar-el-100-de-los-tramites/",
+      "sitio": "Contadores en Red",
+      "titulo": "IGJ: plan de modernización para digitalizar el 100% de los trámites",
+      "url": "https://contadoresenred.com/igj-plan-de-modernizacion-para-digitalizar-el-100-de-los-tramites/",
+      "detectado": "2026-12-22T13:02:45.824Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/igj-plan-modernizacion-tramites-digitales-soda-resolucion-612-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "IGJ: constitución de sociedades 100% digital y reducción de costos en el nuevo plan de modernización",
+      "url": "https://www.ignacioonline.com.ar/igj-plan-modernizacion-tramites-digitales-soda-resolucion-612-2026/",
+      "detectado": "2026-12-22T13:02:46.825Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/pensiones-no-contributivas-invalidez-suspension-rehabilitacion-resolucion-3942-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "Pensiones no contributivas por invalidez laboral: se suspenden prestaciones restablecidas por una cautelar",
+      "url": "https://www.ignacioonline.com.ar/pensiones-no-contributivas-invalidez-suspension-rehabilitacion-resolucion-3942-2026/",
+      "detectado": "2026-12-22T13:02:46.825Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/ignacio-torres-tampoco-tendra-competir-listas-lla-chubut-20261222000559",
+      "sitio": "El Destape",
+      "titulo": "Ignacio Torres tampoco tendrá que competir contra listas de LLA en Chubut",
+      "url": "https://www.eldestapeweb.com/politica/ignacio-torres-tampoco-tendra-competir-listas-lla-chubut-20261222000559",
+      "detectado": "2026-12-22T13:02:49.776Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Cibeira",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "detectado": "2026-12-22T13:02:49.776Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/tablero-2027-recalienta-acuerdo-lla-guino-milei-bullrich-disputa-caba-limites-pro-20261222000559",
+      "sitio": "El Destape",
+      "titulo": "Del menú de Milei a las dudas de Bullrich: cómo se reacomoda el oficialismo rumbo a 2027",
+      "url": "https://www.eldestapeweb.com/politica/tablero-2027-recalienta-acuerdo-lla-guino-milei-bullrich-disputa-caba-limites-pro-20261222000559",
+      "detectado": "2026-12-22T13:02:49.776Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gobierno-libero-426-000-millones-funcionamiento-obras-sociales-20261222091219",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno liberó $426.000 millones para el funcionamiento de las obras sociales",
+      "url": "https://www.eldestapeweb.com/politica/gobierno-libero-426-000-millones-funcionamiento-obras-sociales-20261222091219",
+      "detectado": "2026-12-22T13:02:49.776Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "sitio": "El Destape",
+      "titulo": "Seguimiento Minuto A Minuto",
+      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
+      "detectado": "2026-12-22T13:02:49.776Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-consultas-frecuentes-aclaraciones/",
+      "sitio": "Blog del Contador",
+      "titulo": "Fondo de Asistencia Laboral: ARCA publicó consultas frecuentes y aclaró cómo declarar, calcular y pagar el aporte",
+      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-consultas-frecuentes-aclaraciones/",
+      "detectado": "2026-12-22T13:02:50.470Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/facturas-consumidores-finales-leyenda-ingresos-brutos-caba-buenos-aires/",
+      "sitio": "Blog del Contador",
+      "titulo": "Facturas a consumidores finales: ¿corresponde la leyenda de Ingresos Brutos de CABA si se emiten desde Buenos Aires?",
+      "url": "https://blogdelcontador.com.ar/facturas-consumidores-finales-leyenda-ingresos-brutos-caba-buenos-aires/",
+      "detectado": "2026-12-22T13:02:50.470Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/ingresos-brutos-santa-fe-plazo-junio-2027-exencion-profesionales/",
+      "sitio": "Blog del Contador",
+      "titulo": "Ingresos Brutos en Santa Fe: hay plazo hasta junio de 2027 para inscribirse y pedir la exención",
+      "url": "https://blogdelcontador.com.ar/ingresos-brutos-santa-fe-plazo-junio-2027-exencion-profesionales/",
+      "detectado": "2026-12-22T13:02:50.470Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/trabajadores-cemento-portland-aumento-diciembre-enero-cct-53-89-54-89/",
+      "sitio": "Blog del Contador",
+      "titulo": "Trabajadores del cemento portland: acordaron aumentos del 3% en diciembre y del 3,5% en enero",
+      "url": "https://blogdelcontador.com.ar/trabajadores-cemento-portland-aumento-diciembre-enero-cct-53-89-54-89/",
+      "detectado": "2026-12-22T13:02:50.470Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/empleados-construccion-cordoba-aumento-diciembre-enero-febrero-cct-735-15/",
+      "sitio": "Blog del Contador",
+      "titulo": "Empleados de la construcción de Córdoba: acordaron aumentos del 2% en diciembre y del 1,8% en enero y febrero",
+      "url": "https://blogdelcontador.com.ar/empleados-construccion-cordoba-aumento-diciembre-enero-febrero-cct-735-15/",
+      "detectado": "2026-12-22T13:02:50.470Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/gobernadores-peronistas-piden-senado-rechace-acuerdo-ee-uu-absolutamente-asimetrico-20261221214138",
       "sitio": "El Destape",
@@ -275,13 +366,6 @@
       "detectado": "2026-12-20T16:24:11.597Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Cibeira",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "detectado": "2026-12-20T16:24:11.597Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/opinion/trampas-mileismo-20261219213240",
       "sitio": "El Destape",
       "titulo": "Las trampas del mileísmo",
@@ -336,90 +420,6 @@
       "titulo": "Pacto Brasil-México-Canadá: ¿knock out para el Mercosur y el Nafta?",
       "url": "https://www.eldestapeweb.com/internacionales/pacto-tres-paises-puede-dejar-ko-mercosur-20261219174319",
       "detectado": "2026-12-20T02:32:25.448Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/lapidaria-advertencia-duhalde-rumbo-milei-crisis-financiera-argentina-20261219185333",
-      "sitio": "El Destape",
-      "titulo": "Al recordar el 2001, Duhalde cruzó a Milei y advirtió por una \"crisis de usura\"",
-      "url": "https://www.eldestapeweb.com/politica/lapidaria-advertencia-duhalde-rumbo-milei-crisis-financiera-argentina-20261219185333",
-      "detectado": "2026-12-20T02:32:25.448Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-id-incorrecto-como-corregirlo/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: ARCA aclara qué hacer si el ID FAL informado es incorrecto",
-      "url": "https://www.ignacioonline.com.ar/fal-id-incorrecto-como-corregirlo/",
-      "detectado": "2026-12-19T20:38:27.825Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/artilugios-sujecion-economica-politica-total-estados-unidos-20261219170247",
-      "sitio": "El Destape",
-      "titulo": "La soberanía jaqueada",
-      "url": "https://www.eldestapeweb.com/economia/artilugios-sujecion-economica-politica-total-estados-unidos-20261219170247",
-      "detectado": "2026-12-19T20:38:32.150Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
-      "sitio": "El Destape",
-      "titulo": "Por Sebastián Premici",
-      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
-      "detectado": "2026-12-19T20:38:32.150Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/atucha-3-abren-licitacion-privada-nueva-central-nuclear-zarate-20261219170131",
-      "sitio": "El Destape",
-      "titulo": "Abren licitación privada para una nueva central nucelar junto a Atucha 1 y 2",
-      "url": "https://www.eldestapeweb.com/politica/atucha-3-abren-licitacion-privada-nueva-central-nuclear-zarate-20261219170131",
-      "detectado": "2026-12-19T20:38:32.150Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/prision-preventiva-dos-detenidosa-intento-robo-auto-oficial-rosatti-20261219154024",
-      "sitio": "El Destape",
-      "titulo": "Elevación a juicio",
-      "url": "https://www.eldestapeweb.com/sociedad/prision-preventiva-dos-detenidosa-intento-robo-auto-oficial-rosatti-20261219154024",
-      "detectado": "2026-12-19T20:38:32.150Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/espectaculos/tristeza-espectaculo-murio-luis-landriscina-91-anos-20261219145019",
-      "sitio": "El Destape",
-      "titulo": "Tristeza en el espéctaculo: Murió Luis Landriscina a los 91 años",
-      "url": "https://www.eldestapeweb.com/espectaculos/tristeza-espectaculo-murio-luis-landriscina-91-anos-20261219145019",
-      "detectado": "2026-12-19T20:38:32.150Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/trabajo-en-negro-indemnizacion-16-sueldos-monotributista-camara-laboral/",
-      "sitio": "Blog del Contador",
-      "titulo": "Modernización laboral: sin multas por trabajo en negro, la Justicia igual condenó a pagar 16 sueldos extra y aplicó la tasa pasiva",
-      "url": "https://blogdelcontador.com.ar/trabajo-en-negro-indemnizacion-16-sueldos-monotributista-camara-laboral/",
-      "detectado": "2026-12-19T20:38:33.353Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/reajuste-jubilaciones-retroactivo-18-millones-sin-ganancias/",
-      "sitio": "Blog del Contador",
-      "titulo": "Reajuste de jubilaciones: la Justicia aprobó un retroactivo de $18,2 millones y lo liberó de Ganancias",
-      "url": "https://blogdelcontador.com.ar/reajuste-jubilaciones-retroactivo-18-millones-sin-ganancias/",
-      "detectado": "2026-12-19T20:38:33.353Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/vencimientos-enero-2027-iva-monotributo-autonomos-empleadores-cuit/",
-      "sitio": "Blog del Contador",
-      "titulo": "Vencimientos de enero 2027: las fechas de IVA, Monotributo, autónomos y empleadores según la terminación de CUIT",
-      "url": "https://blogdelcontador.com.ar/vencimientos-enero-2027-iva-monotributo-autonomos-empleadores-cuit/",
-      "detectado": "2026-12-19T20:38:33.353Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-subsidios-tesla-musk-milei-resucitado-encuestas-sigue-interna-peronista-cristina-empoderada-justicia-m-20261219112118",
-      "sitio": "El Destape",
-      "titulo": "Subsidios para Musk, Milei resucitado y Cristina empoderada por la \"Justicia M\"",
-      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-subsidios-tesla-musk-milei-resucitado-encuestas-sigue-interna-peronista-cristina-empoderada-justicia-m-20261219112118",
-      "detectado": "2026-12-19T16:07:12.441Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/encuestas-milei-vs-kicillof-massa-quien-gana-balotaje-2027-20261219110028",
-      "sitio": "El Destape",
-      "titulo": "Midieron el balotaje entre Kicillof, Massa y Milei: diferencia de 5 puntos",
-      "url": "https://www.eldestapeweb.com/politica/encuestas-milei-vs-kicillof-massa-quien-gana-balotaje-2027-20261219110028",
-      "detectado": "2026-12-19T16:07:12.441Z"
     }
   ]
 }
