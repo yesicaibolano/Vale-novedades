@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-23T22:20:30.768Z",
+  "actualizado": "2026-12-24T03:50:54.587Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/aceiteros-cct-420-05-bono-extraordinario-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "Aceiteros CCT 420/05: bono extraordinario de $2.443.340 para 2026",
+      "url": "https://www.ignacioonline.com.ar/aceiteros-cct-420-05-bono-extraordinario-2026/",
+      "detectado": "2026-12-24T03:50:49.283Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/congreso-baja-persiana-cierre-tenso-dejo-proyectos-clave-aire-20261223191938",
+      "sitio": "El Destape",
+      "titulo": "El Congreso baja la persiana: cuales son los temas que quedaron pendientes",
+      "url": "https://www.eldestapeweb.com/politica/congreso-baja-persiana-cierre-tenso-dejo-proyectos-clave-aire-20261223191938",
+      "detectado": "2026-12-24T03:50:53.438Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "sitio": "El Destape",
+      "titulo": "Por Federico Pokorowski",
+      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "detectado": "2026-12-24T03:50:53.438Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/dejo-mano-mano-milei-rosemblat-cifras-falsas-libra-tension-final-20261223194514",
+      "sitio": "El Destape",
+      "titulo": "Mentiras a mansalva, ficción demócrata y memes: secuelas de una entrevista imposible",
+      "url": "https://www.eldestapeweb.com/politica/dejo-mano-mano-milei-rosemblat-cifras-falsas-libra-tension-final-20261223194514",
+      "detectado": "2026-12-24T03:50:53.438Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/detras-vale-cuatro-bullrich-jugo-truco-redes-interna-libertaria-proyeccion-2027-20261223205939",
+      "sitio": "El Destape",
+      "titulo": "El \"vale cuatro\" de Bullrich: truco en redes, interna libertaria y 2027",
+      "url": "https://www.eldestapeweb.com/politica/detras-vale-cuatro-bullrich-jugo-truco-redes-interna-libertaria-proyeccion-2027-20261223205939",
+      "detectado": "2026-12-24T03:50:53.438Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/cada-mentira-javier-milei-entrevista-pedro-rosemblat-20261223223709",
+      "sitio": "El Destape",
+      "titulo": "Una por una, las mentiras de Javier Milei en la entrevista con Pedro Rosemblat",
+      "url": "https://www.eldestapeweb.com/politica/cada-mentira-javier-milei-entrevista-pedro-rosemblat-20261223223709",
+      "detectado": "2026-12-24T03:50:53.438Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/simplifica-la-presentacion-de-estados-contables-para-asociaciones-civiles-y-entidades-sin-fines-de-lucro-de-cordoba-y-chaco/",
       "sitio": "Contadores en Red",
@@ -378,48 +420,6 @@
       "titulo": "Ingresos Brutos en Santa Fe: hay plazo hasta junio de 2027 para inscribirse y pedir la exención",
       "url": "https://blogdelcontador.com.ar/ingresos-brutos-santa-fe-plazo-junio-2027-exencion-profesionales/",
       "detectado": "2026-12-22T13:02:50.470Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/trabajadores-cemento-portland-aumento-diciembre-enero-cct-53-89-54-89/",
-      "sitio": "Blog del Contador",
-      "titulo": "Trabajadores del cemento portland: acordaron aumentos del 3% en diciembre y del 3,5% en enero",
-      "url": "https://blogdelcontador.com.ar/trabajadores-cemento-portland-aumento-diciembre-enero-cct-53-89-54-89/",
-      "detectado": "2026-12-22T13:02:50.470Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/empleados-construccion-cordoba-aumento-diciembre-enero-febrero-cct-735-15/",
-      "sitio": "Blog del Contador",
-      "titulo": "Empleados de la construcción de Córdoba: acordaron aumentos del 2% en diciembre y del 1,8% en enero y febrero",
-      "url": "https://blogdelcontador.com.ar/empleados-construccion-cordoba-aumento-diciembre-enero-febrero-cct-735-15/",
-      "detectado": "2026-12-22T13:02:50.470Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gobernadores-peronistas-piden-senado-rechace-acuerdo-ee-uu-absolutamente-asimetrico-20261221214138",
-      "sitio": "El Destape",
-      "titulo": "Gobernadores peronistas piden que el Senado rechace el acuerdo con EE.UU.",
-      "url": "https://www.eldestapeweb.com/politica/gobernadores-peronistas-piden-senado-rechace-acuerdo-ee-uu-absolutamente-asimetrico-20261221214138",
-      "detectado": "2026-12-22T04:32:52.527Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/libra-fiscal-recurre-corte-pide-reincorpore-victimas-querellantes-20261222000559",
-      "sitio": "El Destape",
-      "titulo": "$LIBRA: fiscal recurre a la Corte y pide se reincorpore a las víctimas como querellantes",
-      "url": "https://www.eldestapeweb.com/politica/libra-fiscal-recurre-corte-pide-reincorpore-victimas-querellantes-20261222000559",
-      "detectado": "2026-12-22T04:32:52.527Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/franco-mizrahi",
-      "sitio": "El Destape",
-      "titulo": "Por Franco Mizrahi",
-      "url": "https://www.eldestapeweb.com/perfil/franco-mizrahi",
-      "detectado": "2026-12-22T04:32:52.527Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2647-gastronomicos-cct-389-04-se-acuerdan-nuevos-basicos-y-pagos-no-remunerativos-hasta-abril-de-2027.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Gastronómicos CCT 389/04: se acuerdan nuevos básicos y pagos no remunerativos hasta abril de 2027.",
-      "url": "https://jorgevega.com.ar/laboral/2647-gastronomicos-cct-389-04-se-acuerdan-nuevos-basicos-y-pagos-no-remunerativos-hasta-abril-de-2027.html",
-      "detectado": "2026-12-21T23:51:50.861Z"
     }
   ]
 }
