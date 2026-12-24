@@ -1,6 +1,76 @@
 {
-  "actualizado": "2026-12-24T03:50:54.587Z",
+  "actualizado": "2026-12-24T12:52:28.748Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/cortes-luz-amba-preocupante-cifra-usuarios-edesur-edenor-servicio-nochebuena-20261224094603",
+      "sitio": "El Destape",
+      "titulo": "Nochebuena sin luz",
+      "url": "https://www.eldestapeweb.com/sociedad/cortes-luz-amba-preocupante-cifra-usuarios-edesur-edenor-servicio-nochebuena-20261224094603",
+      "detectado": "2026-12-24T12:52:27.758Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/pobreza-volvio-subir-final-ano-otras-dos-mediciones-complican-milei-20261224000523",
+      "sitio": "El Destape",
+      "titulo": "La pobreza volvió a subir al final del año: otras dos mediciones complican a Milei",
+      "url": "https://www.eldestapeweb.com/economia/pobreza-volvio-subir-final-ano-otras-dos-mediciones-complican-milei-20261224000523",
+      "detectado": "2026-12-24T12:52:27.758Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523",
+      "sitio": "El Destape",
+      "titulo": "El peronismo se encamina a una PASO en Santa Fe con el objetivo de desbancar a Pullaro",
+      "url": "https://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523",
+      "detectado": "2026-12-24T12:52:27.758Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Cibeira",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "detectado": "2026-12-24T12:52:27.758Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/caputo-bausili-lupa-bcra-vuelve-violar-carta-organica-le-compra-deuda-primaria-gobierno-20261223210622",
+      "sitio": "El Destape",
+      "titulo": "El BCRA vuelve a violar la Carta Orgánica y le compra deuda primaria al Gobierno",
+      "url": "https://www.eldestapeweb.com/economia/caputo-bausili-lupa-bcra-vuelve-violar-carta-organica-le-compra-deuda-primaria-gobierno-20261223210622",
+      "detectado": "2026-12-24T12:52:27.758Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/dolar-hoy-nochebuena-24-diciembre-2026-blue-1705-riesgo-pais-794/",
+      "sitio": "Blog del Contador",
+      "titulo": "Dólar hoy en Nochebuena: el blue arranca en $1.705 y el riesgo país sube a 794 puntos",
+      "url": "https://blogdelcontador.com.ar/dolar-hoy-nochebuena-24-diciembre-2026-blue-1705-riesgo-pais-794/",
+      "detectado": "2026-12-24T12:52:28.748Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/beneficiarios-finales-arca-reporte-trimestral-organismos-publicos-2027-rg-5941/",
+      "sitio": "Blog del Contador",
+      "titulo": "Beneficiarios finales: ARCA estableció un reporte trimestral para los organismos públicos desde 2027",
+      "url": "https://blogdelcontador.com.ar/beneficiarios-finales-arca-reporte-trimestral-organismos-publicos-2027-rg-5941/",
+      "detectado": "2026-12-24T12:52:28.748Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/ingresos-brutos-en-mendoza-la-corte-declaro-inconstitucional-exigir-radicacion-industrial-para-aplicar-una-alicuota-menor/",
+      "sitio": "Blog del Contador",
+      "titulo": "Ingresos Brutos en Mendoza: la Corte declaró inconstitucional exigir radicación industrial para aplicar una alícuota menor",
+      "url": "https://blogdelcontador.com.ar/ingresos-brutos-en-mendoza-la-corte-declaro-inconstitucional-exigir-radicacion-industrial-para-aplicar-una-alicuota-menor/",
+      "detectado": "2026-12-24T12:52:28.748Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/bienes-personales-2026-que-revisar-antes-del-cierre-contribuyentes-cumplidores/",
+      "sitio": "Blog del Contador",
+      "titulo": "Bienes Personales 2026: qué revisar antes del cierre del período fiscal y qué cambia para los contribuyentes cumplidores",
+      "url": "https://blogdelcontador.com.ar/bienes-personales-2026-que-revisar-antes-del-cierre-contribuyentes-cumplidores/",
+      "detectado": "2026-12-24T12:52:28.748Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/monotributo-escribana-fondos-terceros-sellos-tasas-exclusion/",
+      "sitio": "Blog del Contador",
+      "titulo": "Monotributo: los fondos de terceros que cobra una escribana pueden quedar fuera del cálculo para la exclusión",
+      "url": "https://blogdelcontador.com.ar/monotributo-escribana-fondos-terceros-sellos-tasas-exclusion/",
+      "detectado": "2026-12-24T12:52:28.748Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/aceiteros-cct-420-05-bono-extraordinario-2026/",
       "sitio": "Ignacio Online",
@@ -350,76 +420,6 @@
       "titulo": "IGJ: plan de modernización para digitalizar el 100% de los trámites",
       "url": "https://contadoresenred.com/igj-plan-de-modernizacion-para-digitalizar-el-100-de-los-tramites/",
       "detectado": "2026-12-22T13:02:45.824Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/igj-plan-modernizacion-tramites-digitales-soda-resolucion-612-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "IGJ: constitución de sociedades 100% digital y reducción de costos en el nuevo plan de modernización",
-      "url": "https://www.ignacioonline.com.ar/igj-plan-modernizacion-tramites-digitales-soda-resolucion-612-2026/",
-      "detectado": "2026-12-22T13:02:46.825Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/pensiones-no-contributivas-invalidez-suspension-rehabilitacion-resolucion-3942-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "Pensiones no contributivas por invalidez laboral: se suspenden prestaciones restablecidas por una cautelar",
-      "url": "https://www.ignacioonline.com.ar/pensiones-no-contributivas-invalidez-suspension-rehabilitacion-resolucion-3942-2026/",
-      "detectado": "2026-12-22T13:02:46.825Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/ignacio-torres-tampoco-tendra-competir-listas-lla-chubut-20261222000559",
-      "sitio": "El Destape",
-      "titulo": "Ignacio Torres tampoco tendrá que competir contra listas de LLA en Chubut",
-      "url": "https://www.eldestapeweb.com/politica/ignacio-torres-tampoco-tendra-competir-listas-lla-chubut-20261222000559",
-      "detectado": "2026-12-22T13:02:49.776Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Cibeira",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "detectado": "2026-12-22T13:02:49.776Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/tablero-2027-recalienta-acuerdo-lla-guino-milei-bullrich-disputa-caba-limites-pro-20261222000559",
-      "sitio": "El Destape",
-      "titulo": "Del menú de Milei a las dudas de Bullrich: cómo se reacomoda el oficialismo rumbo a 2027",
-      "url": "https://www.eldestapeweb.com/politica/tablero-2027-recalienta-acuerdo-lla-guino-milei-bullrich-disputa-caba-limites-pro-20261222000559",
-      "detectado": "2026-12-22T13:02:49.776Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gobierno-libero-426-000-millones-funcionamiento-obras-sociales-20261222091219",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno liberó $426.000 millones para el funcionamiento de las obras sociales",
-      "url": "https://www.eldestapeweb.com/politica/gobierno-libero-426-000-millones-funcionamiento-obras-sociales-20261222091219",
-      "detectado": "2026-12-22T13:02:49.776Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "sitio": "El Destape",
-      "titulo": "Seguimiento Minuto A Minuto",
-      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "detectado": "2026-12-22T13:02:49.776Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-consultas-frecuentes-aclaraciones/",
-      "sitio": "Blog del Contador",
-      "titulo": "Fondo de Asistencia Laboral: ARCA publicó consultas frecuentes y aclaró cómo declarar, calcular y pagar el aporte",
-      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-consultas-frecuentes-aclaraciones/",
-      "detectado": "2026-12-22T13:02:50.470Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/facturas-consumidores-finales-leyenda-ingresos-brutos-caba-buenos-aires/",
-      "sitio": "Blog del Contador",
-      "titulo": "Facturas a consumidores finales: ¿corresponde la leyenda de Ingresos Brutos de CABA si se emiten desde Buenos Aires?",
-      "url": "https://blogdelcontador.com.ar/facturas-consumidores-finales-leyenda-ingresos-brutos-caba-buenos-aires/",
-      "detectado": "2026-12-22T13:02:50.470Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ingresos-brutos-santa-fe-plazo-junio-2027-exencion-profesionales/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ingresos Brutos en Santa Fe: hay plazo hasta junio de 2027 para inscribirse y pedir la exención",
-      "url": "https://blogdelcontador.com.ar/ingresos-brutos-santa-fe-plazo-junio-2027-exencion-profesionales/",
-      "detectado": "2026-12-22T13:02:50.470Z"
     }
   ]
 }
