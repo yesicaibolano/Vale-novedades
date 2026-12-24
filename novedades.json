@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-24T12:52:28.748Z",
+  "actualizado": "2026-12-24T22:15:54.757Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/habra-cenas-solidarias-nochebuena-distintos-puntos-pais-ninguna-familia-navidad-20261224190028",
+      "sitio": "El Destape",
+      "titulo": "Cenas solidarias de Nochebuena en distintos puntos del país: \"Ninguna familia sin Navidad\"",
+      "url": "https://www.eldestapeweb.com/politica/habra-cenas-solidarias-nochebuena-distintos-puntos-pais-ninguna-familia-navidad-20261224190028",
+      "detectado": "2026-12-24T22:15:53.338Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
+      "sitio": "El Destape",
+      "titulo": "Javier Milei presidente",
+      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
+      "detectado": "2026-12-24T22:15:53.338Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-pasara-navidad-olivos-no-tomara-vacaciones-activo-operativo-axel-kicillof-20261224124941",
+      "sitio": "El Destape",
+      "titulo": "La Navidad de Milei, no se toma vacaciones y desafió a Kicillof con una entrevista",
+      "url": "https://www.eldestapeweb.com/politica/milei-pasara-navidad-olivos-no-tomara-vacaciones-activo-operativo-axel-kicillof-20261224124941",
+      "detectado": "2026-12-24T22:15:53.338Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "sitio": "El Destape",
+      "titulo": "Por Jonathan Heguier",
+      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
+      "detectado": "2026-12-24T22:15:53.338Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/piden-ampliar-juicio-politico-milei-autoincriminacion-causa-libra-20261224164308",
+      "sitio": "El Destape",
+      "titulo": "Piden ampliar el juicio político a Milei por su autoincriminación en la causa $Libra",
+      "url": "https://www.eldestapeweb.com/politica/piden-ampliar-juicio-politico-milei-autoincriminacion-causa-libra-20261224164308",
+      "detectado": "2026-12-24T22:15:53.338Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-declarar-pagar-contribucion-f931/",
+      "sitio": "Blog del Contador",
+      "titulo": "Fondo de Asistencia Laboral: cómo se declara y se paga la contribución del empleador en el F. 931",
+      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-declarar-pagar-contribucion-f931/",
+      "detectado": "2026-12-24T22:15:54.757Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/sociedad/cortes-luz-amba-preocupante-cifra-usuarios-edesur-edenor-servicio-nochebuena-20261224094603",
       "sitio": "El Destape",
@@ -359,13 +401,6 @@
       "detectado": "2026-12-22T22:33:22.364Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "sitio": "El Destape",
-      "titulo": "Por Jonathan Heguier",
-      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "detectado": "2026-12-22T22:33:22.364Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/tag/diego-armando-maradona",
       "sitio": "El Destape",
       "titulo": "Diego Armando Maradona",
@@ -385,41 +420,6 @@
       "titulo": "Súper RIGI: el Congreso sancionó el régimen de beneficios fiscales para inversiones de más de US$ 1.000 millones en nuevas industrias",
       "url": "https://blogdelcontador.com.ar/super-rigi-ley-grandes-inversiones-nuevas-industrias/",
       "detectado": "2026-12-22T22:33:23.245Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/presupuesto-2027-diputados-ley-universidades-9-3-billones/",
-      "sitio": "Blog del Contador",
-      "titulo": "Presupuesto 2027: Diputados convirtió en ley el proyecto con $9,3 billones para las universidades",
-      "url": "https://blogdelcontador.com.ar/presupuesto-2027-diputados-ley-universidades-9-3-billones/",
-      "detectado": "2026-12-22T22:33:23.245Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/seguros-autos-motos-destruccion-total-reparar-indemnizar-ssn/",
-      "sitio": "Blog del Contador",
-      "titulo": "Seguros de autos y motos: cambiaron las reglas de destrucción total y las aseguradoras podrán elegir entre reparar o indemnizar",
-      "url": "https://blogdelcontador.com.ar/seguros-autos-motos-destruccion-total-reparar-indemnizar-ssn/",
-      "detectado": "2026-12-22T22:33:23.245Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ingresos-brutos-caba-entre-rios-compensacion-saldos-a-favor-agip-ater/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ingresos Brutos: CABA y Entre Ríos permitirán usar saldos a favor de una jurisdicción para pagar anticipos en la otra",
-      "url": "https://blogdelcontador.com.ar/ingresos-brutos-caba-entre-rios-compensacion-saldos-a-favor-agip-ater/",
-      "detectado": "2026-12-22T22:33:23.245Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-jubilaciones-justicia-ordeno-arca-dejar-retener-devolver-salta-cordoba/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ganancias sobre las jubilaciones: la Justicia ordenó a ARCA dejar de retener y devolver lo descontado a dos jubiladas",
-      "url": "https://blogdelcontador.com.ar/ganancias-jubilaciones-justicia-ordeno-arca-dejar-retener-devolver-salta-cordoba/",
-      "detectado": "2026-12-22T22:33:23.245Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/igj-plan-de-modernizacion-para-digitalizar-el-100-de-los-tramites/",
-      "sitio": "Contadores en Red",
-      "titulo": "IGJ: plan de modernización para digitalizar el 100% de los trámites",
-      "url": "https://contadoresenred.com/igj-plan-de-modernizacion-para-digitalizar-el-100-de-los-tramites/",
-      "detectado": "2026-12-22T13:02:45.824Z"
     }
   ]
 }
