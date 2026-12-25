@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-25T12:43:48.272Z",
+  "actualizado": "2026-12-25T22:14:35.177Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/navidad-2026-compras-importados-chinos-multiplicaron-seis-dos-anos-hay-preocupacion-comercio-local-20261225190032",
+      "sitio": "El Destape",
+      "titulo": "Navidad: fuerte avance en las compras de importados chinos",
+      "url": "https://www.eldestapeweb.com/economia/navidad-2026-compras-importados-chinos-multiplicaron-seis-dos-anos-hay-preocupacion-comercio-local-20261225190032",
+      "detectado": "2026-12-25T22:14:33.764Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-cierra-filas-prepara-2027-modo-campana-20261225092823",
+      "sitio": "El Destape",
+      "titulo": "Milei agradeció a los argentinos en Navidad: \"La inflación se acerca a su final\"",
+      "url": "https://www.eldestapeweb.com/politica/milei-cierra-filas-prepara-2027-modo-campana-20261225092823",
+      "detectado": "2026-12-25T22:14:33.764Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/inundaciones-gobierno-repartio-apenas-19-500-millones-cinco-provincias-20261225112104",
+      "sitio": "El Destape",
+      "titulo": "Inundaciones: el Gobierno repartió apenas $19.500 millones entre cinco provincias",
+      "url": "https://www.eldestapeweb.com/economia/inundaciones-gobierno-repartio-apenas-19-500-millones-cinco-provincias-20261225112104",
+      "detectado": "2026-12-25T22:14:33.764Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/leonardo-torresi",
+      "sitio": "El Destape",
+      "titulo": "Por Leonardo Torresi",
+      "url": "https://www.eldestapeweb.com/perfil/leonardo-torresi",
+      "detectado": "2026-12-25T22:14:33.764Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523",
+      "sitio": "El Destape",
+      "titulo": "El peronismo se encamina a una PASO en Santa Fe con el objetivo de desbancar a Pullaro",
+      "url": "https://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523",
+      "detectado": "2026-12-25T22:14:33.764Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/tag/transporte-publico",
       "sitio": "El Destape",
@@ -90,13 +125,6 @@
       "sitio": "El Destape",
       "titulo": "Nochebuena sin luz",
       "url": "https://www.eldestapeweb.com/sociedad/cortes-luz-amba-preocupante-cifra-usuarios-edesur-edenor-servicio-nochebuena-20261224094603",
-      "detectado": "2026-12-24T12:52:27.758Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523",
-      "sitio": "El Destape",
-      "titulo": "El peronismo se encamina a una PASO en Santa Fe con el objetivo de desbancar a Pullaro",
-      "url": "https://www.eldestapeweb.com/politica/peronismo-encamina-paso-santa-fe-objetivo-desbancar-pullaro-20261224000523",
       "detectado": "2026-12-24T12:52:27.758Z"
     },
     {
@@ -392,34 +420,6 @@
       "titulo": "Milei reconoció que fueron \"18 meses difíciles\" y lo adjudicó a causas externas",
       "url": "https://www.eldestapeweb.com/politica/milei-reconocio-fueron-18-meses-dificiles-adjudico-causas-externas-20261222211222",
       "detectado": "2026-12-23T03:46:54.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/gobierno-no-tiene-dolares-pesos-comprarlos-pagar-bonistas-20261222220640",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno no tiene dólares ni los pesos para comprarlos y pagar a bonistas",
-      "url": "https://www.eldestapeweb.com/economia/gobierno-no-tiene-dolares-pesos-comprarlos-pagar-bonistas-20261222220640",
-      "detectado": "2026-12-23T03:46:54.326Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/1889-recibo-uthgra-comedores-paritarias-2026-diciembre.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Recibo de Sueldo Empleados UTHGRA - COMEDORES 401/05 (con Acuerdo de Diciembre 2026)",
-      "url": "https://jorgevega.com.ar/laboral/1889-recibo-uthgra-comedores-paritarias-2026-diciembre.html",
-      "detectado": "2026-12-22T22:33:18.210Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2648-gastronomicos-comedores-401-05-se-acordaron-nuevos-basicos-y-sumas-no-remunerativas-enero-2027-a-junio-2027.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Gastronómicos - Comedores 401/05: se acordaron nuevos básicos y sumas no remunerativas (Enero 2027 a Junio 2027)",
-      "url": "https://jorgevega.com.ar/laboral/2648-gastronomicos-comedores-401-05-se-acordaron-nuevos-basicos-y-sumas-no-remunerativas-enero-2027-a-junio-2027.html",
-      "detectado": "2026-12-22T22:33:18.210Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/santa-fe-ley-impositiva-2027-14504/",
-      "sitio": "Ignacio Online",
-      "titulo": "Santa Fe: Ley Impositiva 2027, nuevas escalas de Ingresos Brutos y beneficios fiscales",
-      "url": "https://www.ignacioonline.com.ar/santa-fe-ley-impositiva-2027-14504/",
-      "detectado": "2026-12-22T22:33:18.468Z"
     }
   ]
 }
