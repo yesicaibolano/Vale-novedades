@@ -1,6 +1,13 @@
 {
-  "actualizado": "2026-12-26T11:59:57.314Z",
+  "actualizado": "2026-12-26T17:22:52.206Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-26-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261226100114",
+      "sitio": "El Destape",
+      "titulo": "Milei respaldó un video de EEUU contra Cuba en medio de la tensión",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-26-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261226100114",
+      "detectado": "2026-12-26T17:22:50.787Z"
+    },
     {
       "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-liquidacion-diciembre-2026/",
       "sitio": "Ignacio Online",
@@ -412,13 +419,6 @@
       "sitio": "Blog del Contador",
       "titulo": "Reforma laboral: la Justicia suspendió el pago en cuotas de las condenas y la responsabilidad de los abogados por reclamar de más",
       "url": "https://blogdelcontador.com.ar/reforma-laboral-justicia-suspendio-pago-en-cuotas-condenas-pluspeticion/",
-      "detectado": "2026-12-23T12:46:45.516Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/feria-fiscal-agip-enero-2027-suspension-plazos-tramites-tributarios-caba/",
-      "sitio": "Blog del Contador",
-      "titulo": "Feria fiscal de AGIP: entre el 4 y el 15 de enero de 2027 se suspenden los plazos de los trámites tributarios en CABA",
-      "url": "https://blogdelcontador.com.ar/feria-fiscal-agip-enero-2027-suspension-plazos-tramites-tributarios-caba/",
       "detectado": "2026-12-23T12:46:45.516Z"
     }
   ]
