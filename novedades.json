@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-25T22:14:35.177Z",
+  "actualizado": "2026-12-26T03:32:29.318Z",
   "items": [
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/empleados-de-comercio-liquidacion-diciembre-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "Empleados de Comercio: liquidación diciembre 2026",
+      "url": "https://www.ignacioonline.com.ar/empleados-de-comercio-liquidacion-diciembre-2026/",
+      "detectado": "2026-12-26T03:32:22.819Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/mitad-hogares-argentinos-recurrio-ahorros-ventas-ayuda-llegar-fin-mes-2026-20261226000544",
+      "sitio": "El Destape",
+      "titulo": "La clase media ya vende sus pertenencias tanto como los sectores más pobres",
+      "url": "https://www.eldestapeweb.com/economia/mitad-hogares-argentinos-recurrio-ahorros-ventas-ayuda-llegar-fin-mes-2026-20261226000544",
+      "detectado": "2026-12-26T03:32:27.902Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "sitio": "El Destape",
+      "titulo": "Por Eugenia Rodríguez",
+      "url": "https://www.eldestapeweb.com/perfil/eugenia-rodriguez",
+      "detectado": "2026-12-26T03:32:27.902Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/agua-cuello-aysa-river-cuentas-caputo-7-provincias-inundadas-20261226000544",
+      "sitio": "El Destape",
+      "titulo": "Con el agua al cuello: AySA, River y las cuentas de Caputo con 7 provincias inundadas",
+      "url": "https://www.eldestapeweb.com/politica/agua-cuello-aysa-river-cuentas-caputo-7-provincias-inundadas-20261226000544",
+      "detectado": "2026-12-26T03:32:27.902Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/ano-judicial-milei-avanzada-200-designaciones-control-danos-causas-sensibles-20261226000544",
+      "sitio": "El Destape",
+      "titulo": "El año judicial de Milei: 200 designaciones y control de daños en causas “sensibles”",
+      "url": "https://www.eldestapeweb.com/politica/ano-judicial-milei-avanzada-200-designaciones-control-danos-causas-sensibles-20261226000544",
+      "detectado": "2026-12-26T03:32:27.902Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "sitio": "El Destape",
+      "titulo": "Por Franco Mizrahi",
+      "url": "https://www.eldestapeweb.com/perfil/franco-mizrahi",
+      "detectado": "2026-12-26T03:32:27.902Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/navidad-2026-compras-importados-chinos-multiplicaron-seis-dos-anos-hay-preocupacion-comercio-local-20261225190032",
       "sitio": "El Destape",
@@ -378,48 +420,6 @@
       "titulo": "Feria fiscal de AGIP: entre el 4 y el 15 de enero de 2027 se suspenden los plazos de los trámites tributarios en CABA",
       "url": "https://blogdelcontador.com.ar/feria-fiscal-agip-enero-2027-suspension-plazos-tramites-tributarios-caba/",
       "detectado": "2026-12-23T12:46:45.516Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/asociaciones-civiles-cordoba-chaco-estado-recursos-gastos-arca/",
-      "sitio": "Blog del Contador",
-      "titulo": "Asociaciones civiles de Córdoba y Chaco: podrán presentar ante ARCA el Estado de Recursos y Gastos en lugar del balance",
-      "url": "https://blogdelcontador.com.ar/asociaciones-civiles-cordoba-chaco-estado-recursos-gastos-arca/",
-      "detectado": "2026-12-23T12:46:45.516Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/combustibles-impuestos-postergados-febrero-2027-decreto-1525/",
-      "sitio": "Blog del Contador",
-      "titulo": "Impuestos a los combustibles: el Gobierno postergó al 1° de febrero de 2027 los aumentos pendientes para naftas y gasoil",
-      "url": "https://blogdelcontador.com.ar/combustibles-impuestos-postergados-febrero-2027-decreto-1525/",
-      "detectado": "2026-12-23T12:46:45.516Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/industriales-apoyan-plan-economico-milei-destruye-20261223000322",
-      "sitio": "El Destape",
-      "titulo": "La Unión de la Desindustrialización Argentina",
-      "url": "https://www.eldestapeweb.com/economia/industriales-apoyan-plan-economico-milei-destruye-20261223000322",
-      "detectado": "2026-12-23T03:46:54.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/peso-embajadas-extranjeras-medios-argentinos-operan-agendas-diplomaticas-20261223000504",
-      "sitio": "El Destape",
-      "titulo": "El peso de las embajadas extranjeras en los medios argentinos",
-      "url": "https://www.eldestapeweb.com/politica/peso-embajadas-extranjeras-medios-argentinos-operan-agendas-diplomaticas-20261223000504",
-      "detectado": "2026-12-23T03:46:54.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/medio-inundaciones-historicas-golpe-letal-instituto-nacional-agua-20261222235523",
-      "sitio": "El Destape",
-      "titulo": "En medio de inundaciones históricas, golpe letal al Instituto Nacional del Agua",
-      "url": "https://www.eldestapeweb.com/sociedad/medio-inundaciones-historicas-golpe-letal-instituto-nacional-agua-20261222235523",
-      "detectado": "2026-12-23T03:46:54.326Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-reconocio-fueron-18-meses-dificiles-adjudico-causas-externas-20261222211222",
-      "sitio": "El Destape",
-      "titulo": "Milei reconoció que fueron \"18 meses difíciles\" y lo adjudicó a causas externas",
-      "url": "https://www.eldestapeweb.com/politica/milei-reconocio-fueron-18-meses-dificiles-adjudico-causas-externas-20261222211222",
-      "detectado": "2026-12-23T03:46:54.326Z"
     }
   ]
 }
