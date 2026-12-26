@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-26T17:22:52.206Z",
+  "actualizado": "2026-12-26T21:08:29.152Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/limosnas-califico-oposicion-envio-dinero-milei-inundaciones-20261226163747",
+      "sitio": "El Destape",
+      "titulo": "Fuerte mensaje de la oposición por la poca ayuda de Milei en las inundaciones: \"Limosnas\"",
+      "url": "https://www.eldestapeweb.com/politica/limosnas-califico-oposicion-envio-dinero-milei-inundaciones-20261226163747",
+      "detectado": "2026-12-26T21:08:27.911Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/eeuu-agrede-constantemente-cuba-20261226172111",
+      "sitio": "El Destape",
+      "titulo": "¿Por qué EEUU agrede constantemente a Cuba?",
+      "url": "https://www.eldestapeweb.com/internacionales/eeuu-agrede-constantemente-cuba-20261226172111",
+      "detectado": "2026-12-26T21:08:27.911Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/compras-navidenas-reflejaron-recesion-norte-cortes-luz-complicaron-todo-20261226142402",
+      "sitio": "El Destape",
+      "titulo": "Frente al año pasado",
+      "url": "https://www.eldestapeweb.com/economia/compras-navidenas-reflejaron-recesion-norte-cortes-luz-complicaron-todo-20261226142402",
+      "detectado": "2026-12-26T21:08:27.911Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "sitio": "El Destape",
+      "titulo": "Por Sebastián Premici",
+      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "detectado": "2026-12-26T21:08:27.911Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-sabado-26-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261226100114",
       "sitio": "El Destape",
@@ -392,34 +420,6 @@
       "titulo": "IGJ: el 29 de diciembre vence la tasa anual 2026",
       "url": "https://www.ignacioonline.com.ar/igj-tasa-anual-2026-vencimiento-29-diciembre/",
       "detectado": "2026-12-23T12:46:40.745Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/presupuesto-2027-dice-ley-universidades-discapacidad-colectivos-peajes-20261223092941",
-      "sitio": "El Destape",
-      "titulo": "La letra chica de la ley",
-      "url": "https://www.eldestapeweb.com/politica/presupuesto-2027-dice-ley-universidades-discapacidad-colectivos-peajes-20261223092941",
-      "detectado": "2026-12-23T12:46:44.598Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/atencion-jubilados-anses-decreto-n-1524-2026-definio-futuro-bono-70-000-minima-20261223091900",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno volvió a congelar el bono de $ 70.000 para jubilados en enero",
-      "url": "https://www.eldestapeweb.com/economia/atencion-jubilados-anses-decreto-n-1524-2026-definio-futuro-bono-70-000-minima-20261223091900",
-      "detectado": "2026-12-23T12:46:44.598Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/tasa-anual-igj-2026-vence-29-diciembre-sociedades-por-acciones/",
-      "sitio": "Blog del Contador",
-      "titulo": "Tasa anual de la IGJ: las sociedades por acciones tienen hasta el 29 de diciembre para pagar la de 2026",
-      "url": "https://blogdelcontador.com.ar/tasa-anual-igj-2026-vence-29-diciembre-sociedades-por-acciones/",
-      "detectado": "2026-12-23T12:46:45.516Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/reforma-laboral-justicia-suspendio-pago-en-cuotas-condenas-pluspeticion/",
-      "sitio": "Blog del Contador",
-      "titulo": "Reforma laboral: la Justicia suspendió el pago en cuotas de las condenas y la responsabilidad de los abogados por reclamar de más",
-      "url": "https://blogdelcontador.com.ar/reforma-laboral-justicia-suspendio-pago-en-cuotas-condenas-pluspeticion/",
-      "detectado": "2026-12-23T12:46:45.516Z"
     }
   ]
 }
