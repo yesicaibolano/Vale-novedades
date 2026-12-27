@@ -1,6 +1,62 @@
 {
-  "actualizado": "2026-12-27T12:13:17.302Z",
+  "actualizado": "2026-12-27T21:37:35.139Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/cnv-prorrogan-el-plazo-para-que-los-alyc-adecuen-sus-sistemas-contables-rg-1185-2026/",
+      "sitio": "Contadores en Red",
+      "titulo": "CNV: prorrogan el plazo para que los ALyC adecuen sus sistemas contables. RG 1185/2026",
+      "url": "https://contadoresenred.com/cnv-prorrogan-el-plazo-para-que-los-alyc-adecuen-sus-sistemas-contables-rg-1185-2026/",
+      "detectado": "2026-12-27T21:37:28.565Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/arca-desde-2027-los-organismos-publicos-deberan-informar-trimestralmente-los-beneficiarios-finales/",
+      "sitio": "Contadores en Red",
+      "titulo": "ARCA: desde 2027 los organismos públicos deberán informar trimestralmente los beneficiarios finales",
+      "url": "https://contadoresenred.com/arca-desde-2027-los-organismos-publicos-deberan-informar-trimestralmente-los-beneficiarios-finales/",
+      "detectado": "2026-12-27T21:37:28.565Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/el-contador-y-la-piedra-de-sisifo/",
+      "sitio": "Ignacio Online",
+      "titulo": "El contador y la piedra de Sísifo",
+      "url": "https://www.ignacioonline.com.ar/el-contador-y-la-piedra-de-sisifo/",
+      "detectado": "2026-12-27T21:37:29.728Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/aportes-del-tesoro-nacional",
+      "sitio": "El Destape",
+      "titulo": "Aportes del Tesoro Nacional",
+      "url": "https://www.eldestapeweb.com/tag/aportes-del-tesoro-nacional",
+      "detectado": "2026-12-27T21:37:33.779Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/inundaciones-milei-retiene-fondos-millonarios-18-veces-invertido-obras-hidricas-20261227183157",
+      "sitio": "El Destape",
+      "titulo": "Inundaciones: Milei retiene fondos por 18 veces lo invertido en obras hídricas",
+      "url": "https://www.eldestapeweb.com/economia/inundaciones-milei-retiene-fondos-millonarios-18-veces-invertido-obras-hidricas-20261227183157",
+      "detectado": "2026-12-27T21:37:33.779Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/tension-cuba-mexico-pj-caribe-rechazan-posible-intervencion-militar-ee-uu-20261227104300",
+      "sitio": "El Destape",
+      "titulo": "México, el PJ, el FA y CARICOM rechazan amenazas de intervención militar de EE.UU. a Cuba",
+      "url": "https://www.eldestapeweb.com/internacionales/tension-cuba-mexico-pj-caribe-rechazan-posible-intervencion-militar-ee-uu-20261227104300",
+      "detectado": "2026-12-27T21:37:33.779Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-domingo-27-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261227095642",
+      "sitio": "El Destape",
+      "titulo": "Karina Milei sobrevoló las zonas afectadas por las inundaciones en Corrientes y Chaco",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-domingo-27-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261227095642",
+      "detectado": "2026-12-27T21:37:33.779Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
+      "sitio": "El Destape",
+      "titulo": "Ataques a la prensa",
+      "url": "https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
+      "detectado": "2026-12-27T21:37:33.779Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/gobernadore-milei-sufren-falta-estado-cortes-20261227000501",
       "sitio": "El Destape",
@@ -55,13 +111,6 @@
       "sitio": "El Destape",
       "titulo": "La tardía reacción del Gobierno: con 7 provincias inundadas, ahora manda a Karina",
       "url": "https://www.eldestapeweb.com/politica/tardia-reaccion-gobierno-7-provincias-inundadas-ahora-manda-karina-20261226212948",
-      "detectado": "2026-12-27T03:00:11.442Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
-      "sitio": "El Destape",
-      "titulo": "Ataques a la prensa",
-      "url": "https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
       "detectado": "2026-12-27T03:00:11.442Z"
     },
     {
@@ -371,55 +420,6 @@
       "titulo": "Milei reconoció que fue un \"error\" haber publicado el tuit sobre $Libra",
       "url": "https://www.eldestapeweb.com/politica/milei-reconocio-fue-error-haber-publicado-tuit-libra-20261223181328",
       "detectado": "2026-12-23T22:20:29.344Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-23-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261223064205",
-      "sitio": "El Destape",
-      "titulo": "Tras la sanción del Presupuesto 2027",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-23-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261223064205",
-      "detectado": "2026-12-23T22:20:29.344Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-le-preguntaron-patria-respondio-mar-lago-20261223173601",
-      "sitio": "El Destape",
-      "titulo": "A Milei le preguntaron por la Patria y respondió con Estados Unidos y una canción de timba",
-      "url": "https://www.eldestapeweb.com/politica/milei-le-preguntaron-patria-respondio-mar-lago-20261223173601",
-      "detectado": "2026-12-23T22:20:29.344Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/me-interiorice-argumento-milei-defender-cambio-discurso-malvinas-20261223181407",
-      "sitio": "El Destape",
-      "titulo": "Qué respondió sobre Thatcher",
-      "url": "https://www.eldestapeweb.com/politica/me-interiorice-argumento-milei-defender-cambio-discurso-malvinas-20261223181407",
-      "detectado": "2026-12-23T22:20:29.344Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/campo-cayo-30-expectativa-inversion-crece-descontento-milei-20261223133401",
-      "sitio": "El Destape",
-      "titulo": "Ni el campo le cree a Milei: cayó 30% la expectativa de inversión agropecuaria",
-      "url": "https://www.eldestapeweb.com/economia/campo-cayo-30-expectativa-inversion-crece-descontento-milei-20261223133401",
-      "detectado": "2026-12-23T22:20:29.344Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/dolar-hoy-23-diciembre-2026-blue-1705-riesgo-pais-792-merval/",
-      "sitio": "Blog del Contador",
-      "titulo": "Dólar y mercados hoy: el blue cerró estable en $1.705, el riesgo país quedó en 792 puntos y el Merval bajó 0,9%",
-      "url": "https://blogdelcontador.com.ar/dolar-hoy-23-diciembre-2026-blue-1705-riesgo-pais-792-merval/",
-      "detectado": "2026-12-23T22:20:30.768Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/bancos-24-y-31-de-diciembre-atencion-horario-habitual-asueto/",
-      "sitio": "Blog del Contador",
-      "titulo": "Bancos el 24 y 31 de diciembre: atenderán en horario habitual porque el asueto no alcanza a las entidades financieras",
-      "url": "https://blogdelcontador.com.ar/bancos-24-y-31-de-diciembre-atencion-horario-habitual-asueto/",
-      "detectado": "2026-12-23T22:20:30.768Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/cuentas-financieras-arca-regimen-informacion-crs-fatca-2027-rg-5938/",
-      "sitio": "Blog del Contador",
-      "titulo": "Cuentas financieras: ARCA unificó el régimen de información CRS y FATCA que regirá desde el período 2027",
-      "url": "https://blogdelcontador.com.ar/cuentas-financieras-arca-regimen-informacion-crs-fatca-2027-rg-5938/",
-      "detectado": "2026-12-23T22:20:30.768Z"
     }
   ]
 }
