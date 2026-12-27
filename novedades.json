@@ -1,6 +1,34 @@
 {
-  "actualizado": "2026-12-27T03:00:12.365Z",
+  "actualizado": "2026-12-27T12:13:17.302Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/gobernadore-milei-sufren-falta-estado-cortes-20261227000501",
+      "sitio": "El Destape",
+      "titulo": "Inundaciones y cortes de luz",
+      "url": "https://www.eldestapeweb.com/politica/gobernadore-milei-sufren-falta-estado-cortes-20261227000501",
+      "detectado": "2026-12-27T12:13:15.856Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Cibeira",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
+      "detectado": "2026-12-27T12:13:15.856Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/economia-milei-siete-factores-explican-derrumbe-inversion-privada-20261227000501",
+      "sitio": "El Destape",
+      "titulo": "Derrumbe de la inversión",
+      "url": "https://www.eldestapeweb.com/economia/economia-milei-siete-factores-explican-derrumbe-inversion-privada-20261227000501",
+      "detectado": "2026-12-27T12:13:15.856Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/trama-secreta-negocio-siglo-caputo-enviados-trump-desconfianza-lamelas-20261227000501",
+      "sitio": "El Destape",
+      "titulo": "La trama secreta del negocio del siglo: Caputo y los enviados \"full time\" de Trump",
+      "url": "https://www.eldestapeweb.com/politica/trama-secreta-negocio-siglo-caputo-enviados-trump-desconfianza-lamelas-20261227000501",
+      "detectado": "2026-12-27T12:13:15.856Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/mayoria-votantes-milei-no-tiene-plata-vacaciones-20261226161440",
       "sitio": "El Destape",
@@ -240,13 +268,6 @@
       "detectado": "2026-12-24T12:52:27.758Z"
     },
     {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Cibeira",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "detectado": "2026-12-24T12:52:27.758Z"
-    },
-    {
       "id": "eldestape|https://www.eldestapeweb.com/economia/caputo-bausili-lupa-bcra-vuelve-violar-carta-organica-le-compra-deuda-primaria-gobierno-20261223210622",
       "sitio": "El Destape",
       "titulo": "El BCRA vuelve a violar la Carta Orgánica y le compra deuda primaria al Gobierno",
@@ -399,27 +420,6 @@
       "titulo": "Cuentas financieras: ARCA unificó el régimen de información CRS y FATCA que regirá desde el período 2027",
       "url": "https://blogdelcontador.com.ar/cuentas-financieras-arca-regimen-informacion-crs-fatca-2027-rg-5938/",
       "detectado": "2026-12-23T22:20:30.768Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/santa-fe-api-calendario-vencimientos-impositivos-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Santa Fe: la API fijó el calendario de vencimientos impositivos de 2027 para Ingresos Brutos, Inmobiliario, Patentes y Sellos",
-      "url": "https://blogdelcontador.com.ar/santa-fe-api-calendario-vencimientos-impositivos-2027/",
-      "detectado": "2026-12-23T22:20:30.768Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/bienes-personales-un-buen-momento-para-controlar-si-los-clientes-pueden-solicitar-la-baja/",
-      "sitio": "Contadores en Red",
-      "titulo": "Bienes Personales. Un buen momento para controlar si los clientes pueden solicitar la baja.",
-      "url": "https://contadoresenred.com/bienes-personales-un-buen-momento-para-controlar-si-los-clientes-pueden-solicitar-la-baja/",
-      "detectado": "2026-12-23T12:46:40.052Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/regimen-de-intercambio-automatico-de-informacion-financiera-operaciones-y-datos-a-informar-desde-2027/",
-      "sitio": "Contadores en Red",
-      "titulo": "Régimen de Intercambio Automático de Información Financiera, operaciones y datos a informar desde 2027",
-      "url": "https://contadoresenred.com/regimen-de-intercambio-automatico-de-informacion-financiera-operaciones-y-datos-a-informar-desde-2027/",
-      "detectado": "2026-12-23T12:46:40.052Z"
     }
   ]
 }
