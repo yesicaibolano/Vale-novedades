@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-26T21:08:29.152Z",
+  "actualizado": "2026-12-27T03:00:12.365Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/mayoria-votantes-milei-no-tiene-plata-vacaciones-20261226161440",
+      "sitio": "El Destape",
+      "titulo": "La mayoría de los votantes de Milei no tiene plata para vacaciones",
+      "url": "https://www.eldestapeweb.com/politica/mayoria-votantes-milei-no-tiene-plata-vacaciones-20261226161440",
+      "detectado": "2026-12-27T03:00:11.441Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/nicolas-lantos",
+      "sitio": "El Destape",
+      "titulo": "Por Nicolás Lantos",
+      "url": "https://www.eldestapeweb.com/perfil/nicolas-lantos",
+      "detectado": "2026-12-27T03:00:11.442Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/interna-pro-puja-acuerdistas-puros-sorpresa-santilli-20261226181153",
+      "sitio": "El Destape",
+      "titulo": "Arde la Interna en el PRO: cómo está la puja entre acuerdistas y puros",
+      "url": "https://www.eldestapeweb.com/politica/interna-pro-puja-acuerdistas-puros-sorpresa-santilli-20261226181153",
+      "detectado": "2026-12-27T03:00:11.442Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/tardia-reaccion-gobierno-7-provincias-inundadas-ahora-manda-karina-20261226212948",
+      "sitio": "El Destape",
+      "titulo": "La tardía reacción del Gobierno: con 7 provincias inundadas, ahora manda a Karina",
+      "url": "https://www.eldestapeweb.com/politica/tardia-reaccion-gobierno-7-provincias-inundadas-ahora-manda-karina-20261226212948",
+      "detectado": "2026-12-27T03:00:11.442Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
+      "sitio": "El Destape",
+      "titulo": "Ataques a la prensa",
+      "url": "https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
+      "detectado": "2026-12-27T03:00:11.442Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/limosnas-califico-oposicion-envio-dinero-milei-inundaciones-20261226163747",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "Régimen de Intercambio Automático de Información Financiera, operaciones y datos a informar desde 2027",
       "url": "https://contadoresenred.com/regimen-de-intercambio-automatico-de-informacion-financiera-operaciones-y-datos-a-informar-desde-2027/",
       "detectado": "2026-12-23T12:46:40.052Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/tasa-anual-igj-2026-ya-se-puede-descargar-y-vence-el-29-de-diciembre/",
-      "sitio": "Contadores en Red",
-      "titulo": "Tasa Anual IGJ 2026. Ya se puede descargar y vence el 29 de diciembre.",
-      "url": "https://contadoresenred.com/tasa-anual-igj-2026-ya-se-puede-descargar-y-vence-el-29-de-diciembre/",
-      "detectado": "2026-12-23T12:46:40.052Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/arca-rg-5938-intercambio-automatico-informacion-financiera-crs-fatca-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "ARCA amplía el intercambio automático de información financiera a billeteras y criptoactivos",
-      "url": "https://www.ignacioonline.com.ar/arca-rg-5938-intercambio-automatico-informacion-financiera-crs-fatca-2027/",
-      "detectado": "2026-12-23T12:46:40.745Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/santa-fe-calendario-impositivo-2027-api/",
-      "sitio": "Ignacio Online",
-      "titulo": "Santa Fe: calendario impositivo 2027 de API, todos los vencimientos",
-      "url": "https://www.ignacioonline.com.ar/santa-fe-calendario-impositivo-2027-api/",
-      "detectado": "2026-12-23T12:46:40.745Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/arca-asociaciones-civiles-cordoba-chaco-rg-5939-5940-simplificacion-contable/",
-      "sitio": "Ignacio Online",
-      "titulo": "ARCA simplifica la presentación contable de asociaciones civiles y fundaciones de Córdoba y Chaco",
-      "url": "https://www.ignacioonline.com.ar/arca-asociaciones-civiles-cordoba-chaco-rg-5939-5940-simplificacion-contable/",
-      "detectado": "2026-12-23T12:46:40.745Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/igj-tasa-anual-2026-vencimiento-29-diciembre/",
-      "sitio": "Ignacio Online",
-      "titulo": "IGJ: el 29 de diciembre vence la tasa anual 2026",
-      "url": "https://www.ignacioonline.com.ar/igj-tasa-anual-2026-vencimiento-29-diciembre/",
-      "detectado": "2026-12-23T12:46:40.745Z"
     }
   ]
 }
