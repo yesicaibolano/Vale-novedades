@@ -1,6 +1,83 @@
 {
-  "actualizado": "2026-12-29T14:04:18.111Z",
+  "actualizado": "2026-12-29T22:53:57.453Z",
   "items": [
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/2652-programa-puente-al-empleo-se-extiende-su-aplicacion-hasta-el-31-12-2027.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Programa Puente al Empleo: se extiende su aplicación hasta el 31.12.2027",
+      "url": "https://jorgevega.com.ar/laboral/2652-programa-puente-al-empleo-se-extiende-su-aplicacion-hasta-el-31-12-2027.html",
+      "detectado": "2026-12-29T22:53:52.714Z"
+    },
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/2651-educacion-privada-contribuciones-patronales-se-extiende-tratamiento-diferencial-hasta-el-31-12-2027.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Educación Privada - Contribuciones Patronales: se extiende tratamiento diferencial hasta el 31.12.2027",
+      "url": "https://jorgevega.com.ar/laboral/2651-educacion-privada-contribuciones-patronales-se-extiende-tratamiento-diferencial-hasta-el-31-12-2027.html",
+      "detectado": "2026-12-29T22:53:52.715Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/setia-escala-salarial-diciembre-2026-marzo-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "SETIA: aumento salarial y nuevas escalas de diciembre 2026 a marzo 2027",
+      "url": "https://www.ignacioonline.com.ar/setia-escala-salarial-diciembre-2026-marzo-2027/",
+      "detectado": "2026-12-29T22:53:52.958Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/miami-dubai-justicia-ordeno-inhibicion-bienes-adorni-le-prohibio-salida-pais-20261229162508",
+      "sitio": "El Destape",
+      "titulo": "Adorni no podrá pasar fin de año afuera: inhibieron sus bienes y salir del país",
+      "url": "https://www.eldestapeweb.com/politica/miami-dubai-justicia-ordeno-inhibicion-bienes-adorni-le-prohibio-salida-pais-20261229162508",
+      "detectado": "2026-12-29T22:53:56.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/karina-no-viajo-milei-estados-unidos-suspendio-reunion-mesa-politica-20261229150503",
+      "sitio": "El Destape",
+      "titulo": "Karina no viajó con Milei y suspendió la reunión de mesa política",
+      "url": "https://www.eldestapeweb.com/politica/karina-no-viajo-milei-estados-unidos-suspendio-reunion-mesa-politica-20261229150503",
+      "detectado": "2026-12-29T22:53:56.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/onu-argentina-defendio-ataque-estadounidense-cuba-habana-respaldo-montoneros-erp-20261229194407",
+      "sitio": "El Destape",
+      "titulo": "En la ONU, Argentina defendió el ataque estadounidense contra Cuba",
+      "url": "https://www.eldestapeweb.com/politica/onu-argentina-defendio-ataque-estadounidense-cuba-habana-respaldo-montoneros-erp-20261229194407",
+      "detectado": "2026-12-29T22:53:56.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/giro-silencioso-economia-antes-vencimiento-enero-dejo-mitad-plan-deuda-20261229164322",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno no logró créditos de los bancos privados ni con garantías internacionales",
+      "url": "https://www.eldestapeweb.com/economia/giro-silencioso-economia-antes-vencimiento-enero-dejo-mitad-plan-deuda-20261229164322",
+      "detectado": "2026-12-29T22:53:56.590Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "sitio": "El Destape",
+      "titulo": "Por Fernando Alonso",
+      "url": "https://www.eldestapeweb.com/perfil/fernando-alonso",
+      "detectado": "2026-12-29T22:53:56.590Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/agip-caba-prorroga-transparencia-fiscal-ingresos-brutos-junio-2027/",
+      "sitio": "Blog del Contador",
+      "titulo": "Ingresos Brutos en CABA: se oficializó la prórroga hasta el 30 de junio de 2027 para informar el impuesto en los tickets",
+      "url": "https://blogdelcontador.com.ar/agip-caba-prorroga-transparencia-fiscal-ingresos-brutos-junio-2027/",
+      "detectado": "2026-12-29T22:53:57.453Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/id-fal-no-aparece-validar-arca-simplificacion-registral-que-hacer/",
+      "sitio": "Blog del Contador",
+      "titulo": "ID FAL: qué hacer si todavía no está cargado y no aparece la opción para validarlo en ARCA",
+      "url": "https://blogdelcontador.com.ar/id-fal-no-aparece-validar-arca-simplificacion-registral-que-hacer/",
+      "detectado": "2026-12-29T22:53:57.453Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-beneficios-reduccion-contribuciones-rifl-puente-empleo-colegios/",
+      "sitio": "Blog del Contador",
+      "titulo": "Fondo de Asistencia Laboral: qué pasa con los beneficios de reducción de contribuciones y cuánto le cuesta al empleador",
+      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-beneficios-reduccion-contribuciones-rifl-puente-empleo-colegios/",
+      "detectado": "2026-12-29T22:53:57.453Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/ciudadania-argentina-por-inversion-establecen-los-montos-y-requisitos-para-solicitarla/",
       "sitio": "Contadores en Red",
@@ -343,83 +420,6 @@
       "titulo": "El año \"difícil\" de Milei, en números: así fue la crisis de la macro en 2026",
       "url": "https://www.eldestapeweb.com/economia/duro-balance-economico-milei-2026-recesion-desempleo-record-inflacion-triplico-previsto-20261228000524",
       "detectado": "2026-12-28T03:35:03.276Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/balance-legislativo-2026-ano-milei-adueno-congreso-leyes-carta-traje-medida-2027-20261227192703",
-      "sitio": "El Destape",
-      "titulo": "Milei, dueño del Congreso: leyes a la carta y un traje a medida para el 2027",
-      "url": "https://www.eldestapeweb.com/politica/balance-legislativo-2026-ano-milei-adueno-congreso-leyes-carta-traje-medida-2027-20261227192703",
-      "detectado": "2026-12-28T03:35:03.276Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "sitio": "El Destape",
-      "titulo": "Por Federico Pokorowski",
-      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
-      "detectado": "2026-12-28T03:35:03.276Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/medio-inundaciones-milei-vuelve-viajar-estados-unidos-reunirse-trump-20261227225408",
-      "sitio": "El Destape",
-      "titulo": "Escudo de las Américas",
-      "url": "https://www.eldestapeweb.com/politica/medio-inundaciones-milei-vuelve-viajar-estados-unidos-reunirse-trump-20261227225408",
-      "detectado": "2026-12-28T03:35:03.276Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/medio-amenazas-ejercicios-militares-trump-sostuvo-tenemos-oportunidad-liberar-cuba-20261227194205",
-      "sitio": "El Destape",
-      "titulo": "Trump lanzó una nueva amenaza: “Tenemos la oportunidad de liberar a Cuba\"",
-      "url": "https://www.eldestapeweb.com/internacionales/medio-amenazas-ejercicios-militares-trump-sostuvo-tenemos-oportunidad-liberar-cuba-20261227194205",
-      "detectado": "2026-12-28T03:35:03.276Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/bancos-bcra-asueto-31-diciembre-invitacion-entidades-adherir/",
-      "sitio": "Blog del Contador",
-      "titulo": "Bancos: tras la polémica, el BCRA dio marcha atrás y otorgó asueto el 31 de diciembre",
-      "url": "https://blogdelcontador.com.ar/bancos-bcra-asueto-31-diciembre-invitacion-entidades-adherir/",
-      "detectado": "2026-12-28T03:35:04.270Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/importaciones-alimentos-medicamentos-insumos-pymes-percepciones-ganancias-iva-junio-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Importaciones de alimentos, medicamentos e insumos de las pymes: ARCA extendió hasta el 30 de junio de 2027 la exclusión de las percepciones de Ganancias e IVA",
-      "url": "https://blogdelcontador.com.ar/importaciones-alimentos-medicamentos-insumos-pymes-percepciones-ganancias-iva-junio-2027/",
-      "detectado": "2026-12-28T03:35:04.270Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/regimen-penal-tributario-evasion-simple-delito-desde-2027-rg-5942/",
-      "sitio": "Blog del Contador",
-      "titulo": "Régimen Penal Tributario: la evasión simple de impuestos será delito desde $132.534.445,10 en 2027",
-      "url": "https://blogdelcontador.com.ar/regimen-penal-tributario-evasion-simple-delito-desde-2027-rg-5942/",
-      "detectado": "2026-12-28T03:35:04.270Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-arca-montos-incumplimientos-formales-2027-rg-5942/",
-      "sitio": "Blog del Contador",
-      "titulo": "Multas de ARCA: vuelven a aumentar en 2027 los montos por incumplimientos formales",
-      "url": "https://blogdelcontador.com.ar/multas-arca-montos-incumplimientos-formales-2027-rg-5942/",
-      "detectado": "2026-12-28T03:35:04.271Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/cnv-prorrogan-el-plazo-para-que-los-alyc-adecuen-sus-sistemas-contables-rg-1185-2026/",
-      "sitio": "Contadores en Red",
-      "titulo": "CNV: prorrogan el plazo para que los ALyC adecuen sus sistemas contables. RG 1185/2026",
-      "url": "https://contadoresenred.com/cnv-prorrogan-el-plazo-para-que-los-alyc-adecuen-sus-sistemas-contables-rg-1185-2026/",
-      "detectado": "2026-12-27T21:37:28.565Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/arca-desde-2027-los-organismos-publicos-deberan-informar-trimestralmente-los-beneficiarios-finales/",
-      "sitio": "Contadores en Red",
-      "titulo": "ARCA: desde 2027 los organismos públicos deberán informar trimestralmente los beneficiarios finales",
-      "url": "https://contadoresenred.com/arca-desde-2027-los-organismos-publicos-deberan-informar-trimestralmente-los-beneficiarios-finales/",
-      "detectado": "2026-12-27T21:37:28.565Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/el-contador-y-la-piedra-de-sisifo/",
-      "sitio": "Ignacio Online",
-      "titulo": "El contador y la piedra de Sísifo",
-      "url": "https://www.ignacioonline.com.ar/el-contador-y-la-piedra-de-sisifo/",
-      "detectado": "2026-12-27T21:37:29.728Z"
     }
   ]
 }
