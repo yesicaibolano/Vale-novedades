@@ -1,6 +1,125 @@
 {
-  "actualizado": "2026-12-29T01:19:07.920Z",
+  "actualizado": "2026-12-29T14:04:18.111Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/ciudadania-argentina-por-inversion-establecen-los-montos-y-requisitos-para-solicitarla/",
+      "sitio": "Contadores en Red",
+      "titulo": "Ciudadanía argentina por inversión: establecen los montos y requisitos para solicitarla",
+      "url": "https://contadoresenred.com/ciudadania-argentina-por-inversion-establecen-los-montos-y-requisitos-para-solicitarla/",
+      "detectado": "2026-12-29T14:04:09.263Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/puente-al-empleo-prorrogan-hasta-fines-de-2027-los-beneficios-de-reduccion-de-contribuciones-patronales/",
+      "sitio": "Contadores en Red",
+      "titulo": "Puente al Empleo: prorrogan hasta fines de 2027 los beneficios de reducción de contribuciones patronales",
+      "url": "https://contadoresenred.com/puente-al-empleo-prorrogan-hasta-fines-de-2027-los-beneficios-de-reduccion-de-contribuciones-patronales/",
+      "detectado": "2026-12-29T14:04:09.263Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/colegios-privados-prorrogan-el-beneficio-en-las-contribuciones-patronales/",
+      "sitio": "Contadores en Red",
+      "titulo": "Colegios privados: prorrogan el beneficio en las contribuciones patronales",
+      "url": "https://contadoresenred.com/colegios-privados-prorrogan-el-beneficio-en-las-contribuciones-patronales/",
+      "detectado": "2026-12-29T14:04:09.263Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/uom-cautelar-aporte-solidario-afac-2-por-ciento/",
+      "sitio": "Ignacio Online",
+      "titulo": "UOM: una cautelar mantiene el aporte solidario del 2% para empresas representadas por AFAC",
+      "url": "https://www.ignacioonline.com.ar/uom-cautelar-aporte-solidario-afac-2-por-ciento/",
+      "detectado": "2026-12-29T14:04:11.417Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/renatre-nuevos-modelos-certificados-de-deuda-resolucion-116-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "RENATRE aprueba nuevos modelos de certificados de deuda",
+      "url": "https://www.ignacioonline.com.ar/renatre-nuevos-modelos-certificados-de-deuda-resolucion-116-2026/",
+      "detectado": "2026-12-29T14:04:11.417Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/puente-al-empleo-prorroga-2027-reduccion-contribuciones-patronales/",
+      "sitio": "Ignacio Online",
+      "titulo": "Puente al Empleo: extienden el programa y la reducción de contribuciones patronales hasta 2027",
+      "url": "https://www.ignacioonline.com.ar/puente-al-empleo-prorroga-2027-reduccion-contribuciones-patronales/",
+      "detectado": "2026-12-29T14:04:11.417Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/contribuciones-patronales-2027-prorroga-educacion-privada/",
+      "sitio": "Ignacio Online",
+      "titulo": "Contribuciones patronales 2027: prorrogan la reducción de alícuotas para educación privada",
+      "url": "https://www.ignacioonline.com.ar/contribuciones-patronales-2027-prorroga-educacion-privada/",
+      "detectado": "2026-12-29T14:04:11.417Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/revelan-drones-mostro-trump-justificar-ataque-cuba-venden-amazon-20261229104031",
+      "sitio": "El Destape",
+      "titulo": "Revelan que los drones que mostró Trump para justificar el ataque se venden en Amazon",
+      "url": "https://www.eldestapeweb.com/internacionales/revelan-drones-mostro-trump-justificar-ataque-cuba-venden-amazon-20261229104031",
+      "detectado": "2026-12-29T14:04:16.759Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/estados-unido-ataco-cuba-vivo-ultimas-noticias-minuto-minuto-este-martes-29-diciembre-20261229064508",
+      "sitio": "El Destape",
+      "titulo": "La ONU se reúne de urgencia tras el ataque de Estados Unidos a Cuba",
+      "url": "https://www.eldestapeweb.com/internacionales/estados-unido-ataco-cuba-vivo-ultimas-noticias-minuto-minuto-este-martes-29-diciembre-20261229064508",
+      "detectado": "2026-12-29T14:04:16.759Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/gobierno-aumento-subsidios-luz-gas-2027-temor-inflacion-20261229085814",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno aumentó los subsidios energéticos en 2027 por temor a la inflación",
+      "url": "https://www.eldestapeweb.com/economia/gobierno-aumento-subsidios-luz-gas-2027-temor-inflacion-20261229085814",
+      "detectado": "2026-12-29T14:04:16.759Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/giro-londres-ataque-trump-cuba-dejo-offside-casa-blanca-20261229090911",
+      "sitio": "El Destape",
+      "titulo": "Hasta el Reino Unido rechaza el ataque de Trump en Cuba por falta de pruebas",
+      "url": "https://www.eldestapeweb.com/internacionales/giro-londres-ataque-trump-cuba-dejo-offside-casa-blanca-20261229090911",
+      "detectado": "2026-12-29T14:04:16.759Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/javier-milei-endurecio-ingreso-estado-nuevas-restricciones-despidos-indemnizaciones-20261229090028",
+      "sitio": "El Destape",
+      "titulo": "Despidos e indemnizaciones: el Gobierno suma a las contrataciones en el Estado",
+      "url": "https://www.eldestapeweb.com/politica/javier-milei-endurecio-ingreso-estado-nuevas-restricciones-despidos-indemnizaciones-20261229090028",
+      "detectado": "2026-12-29T14:04:16.759Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/dolar-hoy-29-diciembre-2026-blue-1720-brecha-ccl/",
+      "sitio": "Blog del Contador",
+      "titulo": "Dólar hoy: el blue arranca la jornada en $1.720 y la brecha con el contado con liquidación se mantiene debajo del 7%",
+      "url": "https://blogdelcontador.com.ar/dolar-hoy-29-diciembre-2026-blue-1720-brecha-ccl/",
+      "detectado": "2026-12-29T14:04:18.111Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/vencimientos-fin-de-ano-2026-igj-arca-arba-agip-prorrogas-2027/",
+      "sitio": "Blog del Contador",
+      "titulo": "Vencimientos de fin de año: hoy vence la tasa anual de la IGJ y el 31 de diciembre terminan moratorias y planes de ARBA, AGIP y la IGJ",
+      "url": "https://blogdelcontador.com.ar/vencimientos-fin-de-ano-2026-igj-arca-arba-agip-prorrogas-2027/",
+      "detectado": "2026-12-29T14:04:18.111Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/subsidios-luz-gas-2027-bonificacion-adicional-25-decreto-1541/",
+      "sitio": "Blog del Contador",
+      "titulo": "Subsidios de luz y gas: el Gobierno habilitó para 2027 una bonificación adicional de hasta 25% para los hogares beneficiarios de subsidios",
+      "url": "https://blogdelcontador.com.ar/subsidios-luz-gas-2027-bonificacion-adicional-25-decreto-1541/",
+      "detectado": "2026-12-29T14:04:18.111Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/balances-igj-quedan-tres-dias-moratoria-estados-contables-adeudados-31-diciembre/",
+      "sitio": "Blog del Contador",
+      "titulo": "Balances ante la IGJ: quedan tres días para regularizar los estados contables adeudados con la moratoria que vence el 31 de diciembre",
+      "url": "https://blogdelcontador.com.ar/balances-igj-quedan-tres-dias-moratoria-estados-contables-adeudados-31-diciembre/",
+      "detectado": "2026-12-29T14:04:18.111Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/rosario-ordenanzas-tributarias-2027-descuento-tgi-derecho-registro-inspeccion/",
+      "sitio": "Blog del Contador",
+      "titulo": "Rosario: las ordenanzas tributarias 2027 dan 15% de descuento por pago anual de la Tasa General de Inmuebles y cambian el Derecho de Registro e Inspección",
+      "url": "https://blogdelcontador.com.ar/rosario-ordenanzas-tributarias-2027-descuento-tgi-derecho-registro-inspeccion/",
+      "detectado": "2026-12-29T14:04:18.111Z"
+    },
     {
       "id": "jorgevega|https://jorgevega.com.ar/laboral/2650-riesgos-trabajo-cuota-diciembre-2026.html",
       "sitio": "Jorge Vega",
@@ -301,125 +420,6 @@
       "titulo": "El contador y la piedra de Sísifo",
       "url": "https://www.ignacioonline.com.ar/el-contador-y-la-piedra-de-sisifo/",
       "detectado": "2026-12-27T21:37:29.728Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/aportes-del-tesoro-nacional",
-      "sitio": "El Destape",
-      "titulo": "Aportes del Tesoro Nacional",
-      "url": "https://www.eldestapeweb.com/tag/aportes-del-tesoro-nacional",
-      "detectado": "2026-12-27T21:37:33.779Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/inundaciones-milei-retiene-fondos-millonarios-18-veces-invertido-obras-hidricas-20261227183157",
-      "sitio": "El Destape",
-      "titulo": "Inundaciones: Milei retiene fondos por 18 veces lo invertido en obras hídricas",
-      "url": "https://www.eldestapeweb.com/economia/inundaciones-milei-retiene-fondos-millonarios-18-veces-invertido-obras-hidricas-20261227183157",
-      "detectado": "2026-12-27T21:37:33.779Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/tension-cuba-mexico-pj-caribe-rechazan-posible-intervencion-militar-ee-uu-20261227104300",
-      "sitio": "El Destape",
-      "titulo": "México, el PJ, el FA y CARICOM rechazan amenazas de intervención militar de EE.UU. a Cuba",
-      "url": "https://www.eldestapeweb.com/internacionales/tension-cuba-mexico-pj-caribe-rechazan-posible-intervencion-militar-ee-uu-20261227104300",
-      "detectado": "2026-12-27T21:37:33.779Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-domingo-27-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261227095642",
-      "sitio": "El Destape",
-      "titulo": "Karina Milei sobrevoló las zonas afectadas por las inundaciones en Corrientes y Chaco",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-domingo-27-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261227095642",
-      "detectado": "2026-12-27T21:37:33.779Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
-      "sitio": "El Destape",
-      "titulo": "Ataques a la prensa",
-      "url": "https://www.eldestapeweb.com/tag/ataques-a-la-prensa",
-      "detectado": "2026-12-27T21:37:33.779Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gobernadore-milei-sufren-falta-estado-cortes-20261227000501",
-      "sitio": "El Destape",
-      "titulo": "Inundaciones y cortes de luz",
-      "url": "https://www.eldestapeweb.com/politica/gobernadore-milei-sufren-falta-estado-cortes-20261227000501",
-      "detectado": "2026-12-27T12:13:15.856Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "sitio": "El Destape",
-      "titulo": "Por Fernando Cibeira",
-      "url": "https://www.eldestapeweb.com/perfil/fernando-cibeira",
-      "detectado": "2026-12-27T12:13:15.856Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/economia-milei-siete-factores-explican-derrumbe-inversion-privada-20261227000501",
-      "sitio": "El Destape",
-      "titulo": "Derrumbe de la inversión",
-      "url": "https://www.eldestapeweb.com/economia/economia-milei-siete-factores-explican-derrumbe-inversion-privada-20261227000501",
-      "detectado": "2026-12-27T12:13:15.856Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/trama-secreta-negocio-siglo-caputo-enviados-trump-desconfianza-lamelas-20261227000501",
-      "sitio": "El Destape",
-      "titulo": "La trama secreta del negocio del siglo: Caputo y los enviados \"full time\" de Trump",
-      "url": "https://www.eldestapeweb.com/politica/trama-secreta-negocio-siglo-caputo-enviados-trump-desconfianza-lamelas-20261227000501",
-      "detectado": "2026-12-27T12:13:15.856Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/mayoria-votantes-milei-no-tiene-plata-vacaciones-20261226161440",
-      "sitio": "El Destape",
-      "titulo": "La mayoría de los votantes de Milei no tiene plata para vacaciones",
-      "url": "https://www.eldestapeweb.com/politica/mayoria-votantes-milei-no-tiene-plata-vacaciones-20261226161440",
-      "detectado": "2026-12-27T03:00:11.441Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/nicolas-lantos",
-      "sitio": "El Destape",
-      "titulo": "Por Nicolás Lantos",
-      "url": "https://www.eldestapeweb.com/perfil/nicolas-lantos",
-      "detectado": "2026-12-27T03:00:11.442Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/interna-pro-puja-acuerdistas-puros-sorpresa-santilli-20261226181153",
-      "sitio": "El Destape",
-      "titulo": "Arde la Interna en el PRO: cómo está la puja entre acuerdistas y puros",
-      "url": "https://www.eldestapeweb.com/politica/interna-pro-puja-acuerdistas-puros-sorpresa-santilli-20261226181153",
-      "detectado": "2026-12-27T03:00:11.442Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/tardia-reaccion-gobierno-7-provincias-inundadas-ahora-manda-karina-20261226212948",
-      "sitio": "El Destape",
-      "titulo": "La tardía reacción del Gobierno: con 7 provincias inundadas, ahora manda a Karina",
-      "url": "https://www.eldestapeweb.com/politica/tardia-reaccion-gobierno-7-provincias-inundadas-ahora-manda-karina-20261226212948",
-      "detectado": "2026-12-27T03:00:11.442Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/limosnas-califico-oposicion-envio-dinero-milei-inundaciones-20261226163747",
-      "sitio": "El Destape",
-      "titulo": "Fuerte mensaje de la oposición por la poca ayuda de Milei en las inundaciones: \"Limosnas\"",
-      "url": "https://www.eldestapeweb.com/politica/limosnas-califico-oposicion-envio-dinero-milei-inundaciones-20261226163747",
-      "detectado": "2026-12-26T21:08:27.911Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/eeuu-agrede-constantemente-cuba-20261226172111",
-      "sitio": "El Destape",
-      "titulo": "¿Por qué EEUU agrede constantemente a Cuba?",
-      "url": "https://www.eldestapeweb.com/internacionales/eeuu-agrede-constantemente-cuba-20261226172111",
-      "detectado": "2026-12-26T21:08:27.911Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/compras-navidenas-reflejaron-recesion-norte-cortes-luz-complicaron-todo-20261226142402",
-      "sitio": "El Destape",
-      "titulo": "Frente al año pasado",
-      "url": "https://www.eldestapeweb.com/economia/compras-navidenas-reflejaron-recesion-norte-cortes-luz-complicaron-todo-20261226142402",
-      "detectado": "2026-12-26T21:08:27.911Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
-      "sitio": "El Destape",
-      "titulo": "Por Sebastián Premici",
-      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
-      "detectado": "2026-12-26T21:08:27.911Z"
     }
   ]
 }
