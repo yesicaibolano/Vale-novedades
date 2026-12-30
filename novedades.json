@@ -1,6 +1,153 @@
 {
-  "actualizado": "2026-12-30T03:53:16.636Z",
+  "actualizado": "2026-12-30T13:15:58.129Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/caba-agip-vuelve-a-prorrogar-la-obligacion-de-informar-ingresos-brutos-en-las-facturas/",
+      "sitio": "Contadores en Red",
+      "titulo": "CABA: AGIP vuelve a prorrogar la obligación de informar Ingresos Brutos en las facturas",
+      "url": "https://contadoresenred.com/caba-agip-vuelve-a-prorrogar-la-obligacion-de-informar-ingresos-brutos-en-las-facturas/",
+      "detectado": "2026-12-30T13:15:51.124Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/fal-adecuan-las-tarifas-sustitutivas-de-seis-convenios-de-corresponsabilidad-gremial/",
+      "sitio": "Contadores en Red",
+      "titulo": "FAL: adecuan las tarifas sustitutivas de seis Convenios de Corresponsabilidad Gremial.",
+      "url": "https://contadoresenred.com/fal-adecuan-las-tarifas-sustitutivas-de-seis-convenios-de-corresponsabilidad-gremial/",
+      "detectado": "2026-12-30T13:15:51.124Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/base-imponible-sipa-enero-2027-minima-y-maxima/",
+      "sitio": "Contadores en Red",
+      "titulo": "Base Imponible SIPA Enero 2027. Mínima y máxima",
+      "url": "https://contadoresenred.com/base-imponible-sipa-enero-2027-minima-y-maxima/",
+      "detectado": "2026-12-30T13:15:51.124Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/arca-deja-sin-efecto-el-nuevo-regimen-de-intercambio-de-informacion-financiera/",
+      "sitio": "Contadores en Red",
+      "titulo": "ARCA deja sin efecto el nuevo régimen de intercambio de información financiera",
+      "url": "https://contadoresenred.com/arca-deja-sin-efecto-el-nuevo-regimen-de-intercambio-de-informacion-financiera/",
+      "detectado": "2026-12-30T13:15:51.124Z"
+    },
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2027-enero.html",
+      "sitio": "Jorge Vega",
+      "titulo": "ANSeS: Montos Asignaciones familiares - ENERO 2027",
+      "url": "https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2027-enero.html",
+      "detectado": "2026-12-30T13:15:52.144Z"
+    },
+    {
+      "id": "jorgevega|https://jorgevega.com.ar/laboral/699-jubilaciones-bases-imponibles-actualizacion-enero-2027.html",
+      "sitio": "Jorge Vega",
+      "titulo": "Jubilaciones y bases imponibles: actualización - Enero 2027",
+      "url": "https://jorgevega.com.ar/laboral/699-jubilaciones-bases-imponibles-actualizacion-enero-2027.html",
+      "detectado": "2026-12-30T13:15:52.144Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-convenios-corresponsabilidad-gremial-tarifas-sustitutivas-disposicion-19-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "FAL: incorporan el Fondo de Asistencia Laboral a 6 convenios de corresponsabilidad gremial",
+      "url": "https://www.ignacioonline.com.ar/fal-convenios-corresponsabilidad-gremial-tarifas-sustitutivas-disposicion-19-2026/",
+      "detectado": "2026-12-30T13:15:52.442Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/anses-bases-imponibles-minima-y-maxima-enero-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "ANSES: bases imponibles mínima y máxima y jubilaciones de enero 2027",
+      "url": "https://www.ignacioonline.com.ar/anses-bases-imponibles-minima-y-maxima-enero-2027/",
+      "detectado": "2026-12-30T13:15:52.442Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/asignaciones-familiares-enero-2027-montos-topes-anses/",
+      "sitio": "Ignacio Online",
+      "titulo": "Asignaciones familiares enero 2027: ANSES oficializó el aumento del 1,52% y nuevos topes",
+      "url": "https://www.ignacioonline.com.ar/asignaciones-familiares-enero-2027-montos-topes-anses/",
+      "detectado": "2026-12-30T13:15:52.442Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/renatre-prestacion-desempleo-rural-enero-2027-aumento-5-por-ciento/",
+      "sitio": "Ignacio Online",
+      "titulo": "RENATRE aumenta 5% la prestación por desempleo rural desde enero de 2027",
+      "url": "https://www.ignacioonline.com.ar/renatre-prestacion-desempleo-rural-enero-2027-aumento-5-por-ciento/",
+      "detectado": "2026-12-30T13:15:52.442Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/auh-anses-prorroga-libreta-hasta-31-marzo-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "AUH: ANSES prorroga hasta el 31 de marzo de 2027 la presentación de la Libreta",
+      "url": "https://www.ignacioonline.com.ar/auh-anses-prorroga-libreta-hasta-31-marzo-2027/",
+      "detectado": "2026-12-30T13:15:52.442Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/leon-xiv-pidio-dialogo-ee-uu-cuba-reclamo-respeto-soberania-nacional-20261230085907",
+      "sitio": "El Destape",
+      "titulo": "León XIV pidió diálogo entre EE.UU. y Cuba y reclamó respeto por la soberanía nacional",
+      "url": "https://www.eldestapeweb.com/internacionales/leon-xiv-pidio-dialogo-ee-uu-cuba-reclamo-respeto-soberania-nacional-20261230085907",
+      "detectado": "2026-12-30T13:15:56.753Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/fuerte-temporal-cordoba-granizo-inundaciones-cortes-luz-20261230072621",
+      "sitio": "El Destape",
+      "titulo": "Fuerte temporal en Córdoba: granizo, inundaciones y cortes de luz",
+      "url": "https://www.eldestapeweb.com/sociedad/fuerte-temporal-cordoba-granizo-inundaciones-cortes-luz-20261230072621",
+      "detectado": "2026-12-30T13:15:56.753Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/sociedad/hallaron-cuerpo-facundo-herrera-joven-cayo-rio-lujan-20261230080002",
+      "sitio": "El Destape",
+      "titulo": "Tras un intenso rastrillaje",
+      "url": "https://www.eldestapeweb.com/sociedad/hallaron-cuerpo-facundo-herrera-joven-cayo-rio-lujan-20261230080002",
+      "detectado": "2026-12-30T13:15:56.753Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-30-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261230065947",
+      "sitio": "El Destape",
+      "titulo": "El gobierno celebró el lineamiento de Milei con Trump",
+      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-30-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261230065947",
+      "detectado": "2026-12-30T13:15:56.753Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/paritarias-estatales-ate-reclama-500-000-advierte-paro-si-no-hay-respuesta-gobierno-20261230084650",
+      "sitio": "El Destape",
+      "titulo": "Paritarias estatales: el Gobierno convocó a los gremios y ATE reclama una suma de $500.000",
+      "url": "https://www.eldestapeweb.com/politica/paritarias-estatales-ate-reclama-500-000-advierte-paro-si-no-hay-respuesta-gobierno-20261230084650",
+      "detectado": "2026-12-30T13:15:56.753Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/auh-prorroga-libreta-31-marzo-2027-cobrar-20-retenido-anses-348/",
+      "sitio": "Blog del Contador",
+      "titulo": "AUH: ANSES prorrogó hasta el 31 de marzo de 2027 el plazo para presentar la Libreta y cobrar el 20% retenido",
+      "url": "https://blogdelcontador.com.ar/auh-prorroga-libreta-31-marzo-2027-cobrar-20-retenido-anses-348/",
+      "detectado": "2026-12-30T13:15:58.129Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/cuentas-financieras-arca-dejo-sin-efecto-regimen-crs-fatca-2027-rg-5944/",
+      "sitio": "Blog del Contador",
+      "titulo": "Cuentas financieras: ARCA dejó sin efecto el nuevo régimen de información CRS y FATCA que iba a regir desde 2027",
+      "url": "https://blogdelcontador.com.ar/cuentas-financieras-arca-dejo-sin-efecto-regimen-crs-fatca-2027-rg-5944/",
+      "detectado": "2026-12-30T13:15:58.129Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/apuestas-online-en-buenos-aires-se-publico-la-ley-que-suma-aportes-sobre-la-publicidad-y-los-premios-y-una-alicuota-mayor-de-ingresos-brutos/",
+      "sitio": "Blog del Contador",
+      "titulo": "Apuestas online en Buenos Aires: se publicó la ley que suma aportes sobre la publicidad y los premios y una alícuota mayor de Ingresos Brutos",
+      "url": "https://blogdelcontador.com.ar/apuestas-online-en-buenos-aires-se-publico-la-ley-que-suma-aportes-sobre-la-publicidad-y-los-premios-y-una-alicuota-mayor-de-ingresos-brutos/",
+      "detectado": "2026-12-30T13:15:58.129Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/bases-imponibles-asignaciones-familiares-enero-2027-topes-montos/",
+      "sitio": "Blog del Contador",
+      "titulo": "Bases imponibles y asignaciones familiares: ANSES fijó los nuevos topes y montos de enero de 2027",
+      "url": "https://blogdelcontador.com.ar/bases-imponibles-asignaciones-familiares-enero-2027-topes-montos/",
+      "detectado": "2026-12-30T13:15:58.129Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/despido-perdida-de-confianza-extravio-encomienda-bariloche/",
+      "sitio": "Blog del Contador",
+      "titulo": "Despido por pérdida de confianza: la Justicia consideró insuficiente el extravío de una encomienda para justificarlo",
+      "url": "https://blogdelcontador.com.ar/despido-perdida-de-confianza-extravio-encomienda-bariloche/",
+      "detectado": "2026-12-30T13:15:58.129Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/bombas-cuba-veto-epstein-doble-crisis-acorrala-trump-complica-milei-20261230000516",
       "sitio": "El Destape",
@@ -273,153 +420,6 @@
       "titulo": "Riesgos del Trabajo - La Cuota Fija aumenta a $ 2.063 en Diciembre 2026 (vencimiento Enero 2027)",
       "url": "https://jorgevega.com.ar/laboral/2650-riesgos-trabajo-cuota-diciembre-2026.html",
       "detectado": "2026-12-29T01:19:01.392Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "sitio": "El Destape",
-      "titulo": "Javier Milei presidente",
-      "url": "https://www.eldestapeweb.com/tag/javier-milei-presidente",
-      "detectado": "2026-12-29T01:19:06.730Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/reves-senado-javier-milei-viaja-esta-noche-mar-lago-respaldar-trump-ataque-cuba-20261228172037",
-      "sitio": "El Destape",
-      "titulo": "No iba a viajar, pero Milei tiene que ir a EEUU tras el ataque a Cuba",
-      "url": "https://www.eldestapeweb.com/politica/reves-senado-javier-milei-viaja-esta-noche-mar-lago-respaldar-trump-ataque-cuba-20261228172037",
-      "detectado": "2026-12-29T01:19:06.730Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "sitio": "El Destape",
-      "titulo": "Por Jonathan Heguier",
-      "url": "https://www.eldestapeweb.com/perfil/jonathan-heguier",
-      "detectado": "2026-12-29T01:19:06.730Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/gana-pierde-milei-2027-ultimas-encuestas-opinaia-zuban-cordoba-uba-20261228093918",
-      "sitio": "El Destape",
-      "titulo": "Reelección o derrota: qué dicen las últimas encuestas sobre Milei en 2027",
-      "url": "https://www.eldestapeweb.com/politica/gana-pierde-milei-2027-ultimas-encuestas-opinaia-zuban-cordoba-uba-20261228093918",
-      "detectado": "2026-12-29T01:19:06.730Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/perfil/leonel-manganielo",
-      "sitio": "El Destape",
-      "titulo": "Por Leonel Manganielo",
-      "url": "https://www.eldestapeweb.com/perfil/leonel-manganielo",
-      "detectado": "2026-12-29T01:19:06.730Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/dolar-hoy-cierre-28-diciembre-2026-blue-1720-riesgo-pais-794-merval/",
-      "sitio": "Blog del Contador",
-      "titulo": "Dólar hoy: el blue cerró en $1.720, el riesgo país subió a 794 puntos y el Merval bajó 2,1%",
-      "url": "https://blogdelcontador.com.ar/dolar-hoy-cierre-28-diciembre-2026-blue-1720-riesgo-pais-794-merval/",
-      "detectado": "2026-12-29T01:19:07.920Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/multas-arca-pocos-dias-pagar-sin-aumento-montos-enero-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Multas formales de ARCA: las sanciones de 2026 pendientes de pago se actualizan desde el 1° de enero",
-      "url": "https://blogdelcontador.com.ar/multas-arca-pocos-dias-pagar-sin-aumento-montos-enero-2027/",
-      "detectado": "2026-12-29T01:19:07.920Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/impuestos-oficina-presupuesto-congreso-proyecta-presion-tributaria-21-70-pbi-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Impuestos: la Oficina de Presupuesto del Congreso proyecta que la presión tributaria subirá a 21,70% del producto en 2027",
-      "url": "https://blogdelcontador.com.ar/impuestos-oficina-presupuesto-congreso-proyecta-presion-tributaria-21-70-pbi-2027/",
-      "detectado": "2026-12-29T01:19:07.920Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/jujuy-asociaciones-civiles-fundaciones-chicas-exentas-ingresos-brutos-tramite-simplificado/",
-      "sitio": "Blog del Contador",
-      "titulo": "Jujuy: las asociaciones civiles y fundaciones más chicas quedan exentas de Ingresos Brutos y tendrán un trámite simplificado",
-      "url": "https://blogdelcontador.com.ar/jujuy-asociaciones-civiles-fundaciones-chicas-exentas-ingresos-brutos-tramite-simplificado/",
-      "detectado": "2026-12-29T01:19:07.920Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/retenciones-agro-cronograma-bajas-enero-2027-soja-maiz-sorgo-girasol/",
-      "sitio": "Blog del Contador",
-      "titulo": "Retenciones al agro: desde enero empieza el cronograma de bajas para soja, maíz, sorgo y girasol",
-      "url": "https://blogdelcontador.com.ar/retenciones-agro-cronograma-bajas-enero-2027-soja-maiz-sorgo-girasol/",
-      "detectado": "2026-12-29T01:19:07.920Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/microempresas-finaliza-el-beneficio-para-computar-el-30-del-impuesto-al-cheque-contra-contribuciones-patronales/",
-      "sitio": "Contadores en Red",
-      "titulo": "Microempresas. Finaliza el beneficio para computar el 30% del impuesto al cheque contra contribuciones patronales.",
-      "url": "https://contadoresenred.com/microempresas-finaliza-el-beneficio-para-computar-el-30-del-impuesto-al-cheque-contra-contribuciones-patronales/",
-      "detectado": "2026-12-28T14:56:17.565Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/prorroga-hasta-el-30-de-junio-de-2027-la-excepcion-de-percepciones-de-iva-y-ganancias-para-determinadas-importaciones/",
-      "sitio": "Contadores en Red",
-      "titulo": "Prórroga hasta el 30 de junio de 2027 la excepción de percepciones de IVA y Ganancias para determinadas importaciones",
-      "url": "https://contadoresenred.com/prorroga-hasta-el-30-de-junio-de-2027-la-excepcion-de-percepciones-de-iva-y-ganancias-para-determinadas-importaciones/",
-      "detectado": "2026-12-28T14:56:17.566Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/valor-suma-fija-art-diciembre-2026-disposicion-12-2026/",
-      "sitio": "Contadores en Red",
-      "titulo": "Valor Suma Fija ART Diciembre 2026. Disposición 12/2026",
-      "url": "https://contadoresenred.com/valor-suma-fija-art-diciembre-2026-disposicion-12-2026/",
-      "detectado": "2026-12-28T14:56:17.566Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/presentar-las-ddjj-fuera-de-termino-sera-mas-caro-en-2027-se-actualizan-las-multas-y-los-montos-del-regimen-penal-tributario/",
-      "sitio": "Contadores en Red",
-      "titulo": "Presentar las DDJJ fuera de término será más caro en 2027. Se actualizan las multas y los montos del Régimen Penal Tributario",
-      "url": "https://contadoresenred.com/presentar-las-ddjj-fuera-de-termino-sera-mas-caro-en-2027-se-actualizan-las-multas-y-los-montos-del-regimen-penal-tributario/",
-      "detectado": "2026-12-28T14:56:17.566Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/impuestos/2649-inocencia-fiscal-arca-actualizo-umbrales-de-punibilidad-y-multas-para-2027.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Inocencia Fiscal: ARCA actualizó umbrales de punibilidad y multas para 2027",
-      "url": "https://jorgevega.com.ar/impuestos/2649-inocencia-fiscal-arca-actualizo-umbrales-de-punibilidad-y-multas-para-2027.html",
-      "detectado": "2026-12-28T14:56:18.133Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/reforma-laboral-leyes-derogadas-enero-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "Reforma laboral: las ocho normas laborales que se derogan el 1 de enero de 2027",
-      "url": "https://www.ignacioonline.com.ar/reforma-laboral-leyes-derogadas-enero-2027/",
-      "detectado": "2026-12-28T14:56:19.004Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/arca-multas-2027-montos-rg-5942/",
-      "sitio": "Ignacio Online",
-      "titulo": "Multas ARCA 2027: nuevos montos y actualización del Régimen Penal Tributario",
-      "url": "https://www.ignacioonline.com.ar/arca-multas-2027-montos-rg-5942/",
-      "detectado": "2026-12-28T14:56:19.004Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/srt-suma-fija-art-ffep-diciembre-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "SRT: la suma fija de ART será de $2.063 para diciembre 2026",
-      "url": "https://www.ignacioonline.com.ar/srt-suma-fija-art-ffep-diciembre-2026/",
-      "detectado": "2026-12-28T14:56:19.004Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/arca-percepciones-iva-ganancias-importaciones-junio-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "ARCA prorroga la excepción de percepciones de IVA y Ganancias en importaciones hasta junio de 2027",
-      "url": "https://www.ignacioonline.com.ar/arca-percepciones-iva-ganancias-importaciones-junio-2027/",
-      "detectado": "2026-12-28T14:56:19.004Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/estados-unidos-ataco-cuba",
-      "sitio": "El Destape",
-      "titulo": "Estados Unidos atacó Cuba",
-      "url": "https://www.eldestapeweb.com/tag/estados-unidos-ataco-cuba",
-      "detectado": "2026-12-28T14:56:22.684Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/rusia-brasil-iran-sudafrica-condenaron-ataque-estados-unidos-cuba-20261228082522",
-      "sitio": "El Destape",
-      "titulo": "Masivo repudio en todo el mundo al ataque de Estados Unidos a Cuba",
-      "url": "https://www.eldestapeweb.com/internacionales/rusia-brasil-iran-sudafrica-condenaron-ataque-estados-unidos-cuba-20261228082522",
-      "detectado": "2026-12-28T14:56:22.684Z"
     }
   ]
 }
