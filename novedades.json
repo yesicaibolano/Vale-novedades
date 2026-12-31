@@ -1,6 +1,41 @@
 {
-  "actualizado": "2026-12-30T23:00:42.021Z",
+  "actualizado": "2026-12-31T03:59:37.589Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/areas-inundadas-litoral-aumentaron-181-frente-desidia-mileista-20261230182142",
+      "sitio": "El Destape",
+      "titulo": "El fenómeno de El Niño",
+      "url": "https://www.eldestapeweb.com/economia/areas-inundadas-litoral-aumentaron-181-frente-desidia-mileista-20261230182142",
+      "detectado": "2026-12-31T03:59:36.583Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "sitio": "El Destape",
+      "titulo": "Por Sebastián Premici",
+      "url": "https://www.eldestapeweb.com/perfil/sebastian-premici",
+      "detectado": "2026-12-31T03:59:36.584Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/oposicion-diputados-pidio-explicaciones-pasaporte-dorado-milei-20261230200931",
+      "sitio": "El Destape",
+      "titulo": "La oposición de Diputados pidió explicaciones sobre el \"pasaporte dorado\" de Milei",
+      "url": "https://www.eldestapeweb.com/politica/oposicion-diputados-pidio-explicaciones-pasaporte-dorado-milei-20261230200931",
+      "detectado": "2026-12-31T03:59:36.584Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "sitio": "El Destape",
+      "titulo": "Por Federico Pokorowski",
+      "url": "https://www.eldestapeweb.com/perfil/federico-pokorowski",
+      "detectado": "2026-12-31T03:59:36.584Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/villarruel-otra-pista-2027-cuando-me-candidatee-20261230214402",
+      "sitio": "El Destape",
+      "titulo": "Villarruel y otra pista sobre su 2027: \"Cuando me candidatee\"",
+      "url": "https://www.eldestapeweb.com/politica/villarruel-otra-pista-2027-cuando-me-candidatee-20261230214402",
+      "detectado": "2026-12-31T03:59:36.584Z"
+    },
     {
       "id": "jorgevega|https://jorgevega.com.ar/laboral/2610-excel-recibo-decreto-407-2026-version-multiple.html",
       "sitio": "Jorge Vega",
@@ -385,41 +420,6 @@
       "titulo": "Colegios privados: prorrogan el beneficio en las contribuciones patronales",
       "url": "https://contadoresenred.com/colegios-privados-prorrogan-el-beneficio-en-las-contribuciones-patronales/",
       "detectado": "2026-12-29T14:04:09.263Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/uom-cautelar-aporte-solidario-afac-2-por-ciento/",
-      "sitio": "Ignacio Online",
-      "titulo": "UOM: una cautelar mantiene el aporte solidario del 2% para empresas representadas por AFAC",
-      "url": "https://www.ignacioonline.com.ar/uom-cautelar-aporte-solidario-afac-2-por-ciento/",
-      "detectado": "2026-12-29T14:04:11.417Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/renatre-nuevos-modelos-certificados-de-deuda-resolucion-116-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "RENATRE aprueba nuevos modelos de certificados de deuda",
-      "url": "https://www.ignacioonline.com.ar/renatre-nuevos-modelos-certificados-de-deuda-resolucion-116-2026/",
-      "detectado": "2026-12-29T14:04:11.417Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/puente-al-empleo-prorroga-2027-reduccion-contribuciones-patronales/",
-      "sitio": "Ignacio Online",
-      "titulo": "Puente al Empleo: extienden el programa y la reducción de contribuciones patronales hasta 2027",
-      "url": "https://www.ignacioonline.com.ar/puente-al-empleo-prorroga-2027-reduccion-contribuciones-patronales/",
-      "detectado": "2026-12-29T14:04:11.417Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/contribuciones-patronales-2027-prorroga-educacion-privada/",
-      "sitio": "Ignacio Online",
-      "titulo": "Contribuciones patronales 2027: prorrogan la reducción de alícuotas para educación privada",
-      "url": "https://www.ignacioonline.com.ar/contribuciones-patronales-2027-prorroga-educacion-privada/",
-      "detectado": "2026-12-29T14:04:11.417Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/revelan-drones-mostro-trump-justificar-ataque-cuba-venden-amazon-20261229104031",
-      "sitio": "El Destape",
-      "titulo": "Revelan que los drones que mostró Trump para justificar el ataque se venden en Amazon",
-      "url": "https://www.eldestapeweb.com/internacionales/revelan-drones-mostro-trump-justificar-ataque-cuba-venden-amazon-20261229104031",
-      "detectado": "2026-12-29T14:04:16.759Z"
     }
   ]
 }
