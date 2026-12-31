@@ -1,6 +1,48 @@
 {
-  "actualizado": "2026-12-31T13:34:04.839Z",
+  "actualizado": "2026-12-31T22:53:36.776Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/cierre-programa-milei-lupa-atraso-cambiario-deuda-rojo-riesgo-pais-20261231190022",
+      "sitio": "El Destape",
+      "titulo": "Dólar, bonos y riesgo país: qué balance deja el mercado financiero en 2026",
+      "url": "https://www.eldestapeweb.com/economia/cierre-programa-milei-lupa-atraso-cambiario-deuda-rojo-riesgo-pais-20261231190022",
+      "detectado": "2026-12-31T22:53:35.794Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/perfil/cristian-carrillo",
+      "sitio": "El Destape",
+      "titulo": "Por Cristian Carrillo",
+      "url": "https://www.eldestapeweb.com/perfil/cristian-carrillo",
+      "detectado": "2026-12-31T22:53:35.794Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/ano-nuevo-olivos-milei-arranca-2027-decide-si-sigue-cuatro-anos-20261231155545",
+      "sitio": "El Destape",
+      "titulo": "Año Nuevo en Olivos: Milei arranca el 2027 en el que se decide si sigue cuatro años más",
+      "url": "https://www.eldestapeweb.com/politica/ano-nuevo-olivos-milei-arranca-2027-decide-si-sigue-cuatro-anos-20261231155545",
+      "detectado": "2026-12-31T22:53:35.794Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/milei-desvio-recursos-obra-publica-aumento-pago-intereses-deuda-20261231165241",
+      "sitio": "El Destape",
+      "titulo": "La crueldad avanza",
+      "url": "https://www.eldestapeweb.com/economia/milei-desvio-recursos-obra-publica-aumento-pago-intereses-deuda-20261231165241",
+      "detectado": "2026-12-31T22:53:35.794Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/hackeo-prisma-filtracion-datos-tarjetas-visa-mastercard-american-express-20261231165518",
+      "sitio": "El Destape",
+      "titulo": "Hackean Prisma y filtran datos de tarjetas Visa, Master y American Express",
+      "url": "https://www.eldestapeweb.com/economia/hackeo-prisma-filtracion-datos-tarjetas-visa-mastercard-american-express-20261231165518",
+      "detectado": "2026-12-31T22:53:35.794Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/feriados-2027-el-gobierno-todavia-no-publico-los-dias-no-laborables-con-fines-turisticos/",
+      "sitio": "Blog del Contador",
+      "titulo": "El Gobierno decidió no habilitar feriados puente turísticos en 2027",
+      "url": "https://blogdelcontador.com.ar/feriados-2027-el-gobierno-todavia-no-publico-los-dias-no-laborables-con-fines-turisticos/",
+      "detectado": "2026-12-31T22:53:36.776Z"
+    },
     {
       "id": "contadoresenred|https://contadoresenred.com/uif-simplifica-los-controles-antilavado-para-empresas-de-transporte-de-caudales/",
       "sitio": "Contadores en Red",
@@ -378,48 +420,6 @@
       "titulo": "La ceguera de Milei ante el ocaso de Trump",
       "url": "https://www.eldestapeweb.com/politica/bombas-cuba-veto-epstein-doble-crisis-acorrala-trump-complica-milei-20261230000516",
       "detectado": "2026-12-30T03:53:15.289Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/economia-milei-2026-fue-malo-2027-sera-peor-20261230000516",
-      "sitio": "El Destape",
-      "titulo": "Se viene otro año de ajuste",
-      "url": "https://www.eldestapeweb.com/economia/economia-milei-2026-fue-malo-2027-sera-peor-20261230000516",
-      "detectado": "2026-12-30T03:53:15.289Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/patricia-bullrich-alineo-javier-milei-rumbo-2027-entorno-agito-armado-societario-redes-20261230000516",
-      "sitio": "El Destape",
-      "titulo": "Señales de fórmula y cierre de año en sociedad: el mensaje del bullrichismo hacia Milei",
-      "url": "https://www.eldestapeweb.com/politica/patricia-bullrich-alineo-javier-milei-rumbo-2027-entorno-agito-armado-societario-redes-20261230000516",
-      "detectado": "2026-12-30T03:53:15.289Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "sitio": "El Destape",
-      "titulo": "Seguimiento Minuto A Minuto",
-      "url": "https://www.eldestapeweb.com/tag/seguimiento-minuto-a-minuto",
-      "detectado": "2026-12-30T03:53:15.289Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-29-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261229061934",
-      "sitio": "El Destape",
-      "titulo": "Milei se alineó a Trump tras el ataque a Cuba: “Han sido un factor desestabilizador\"",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-martes-29-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261229061934",
-      "detectado": "2026-12-30T03:53:15.289Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/abl-caba-exencion-enero-junio-2027-gastronomia-hoteles-librerias-agip-576/",
-      "sitio": "Blog del Contador",
-      "titulo": "ABL en CABA: AGIP reglamentó la exención de enero a junio de 2027 para restaurantes, bares, hoteles y librerías, que pueden pedirla hasta el 31 de marzo",
-      "url": "https://blogdelcontador.com.ar/abl-caba-exencion-enero-junio-2027-gastronomia-hoteles-librerias-agip-576/",
-      "detectado": "2026-12-30T03:53:16.636Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/reforma-laboral-estatutos-periodistas-viajantes-peluqueros-teletrabajo-enero-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Reforma laboral: el 1° de enero de 2027 dejan de regir los estatutos de periodistas, viajantes de comercio y peluqueros y el régimen de teletrabajo",
-      "url": "https://blogdelcontador.com.ar/reforma-laboral-estatutos-periodistas-viajantes-peluqueros-teletrabajo-enero-2027/",
-      "detectado": "2026-12-30T03:53:16.636Z"
     }
   ]
 }
