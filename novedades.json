@@ -1,6 +1,118 @@
 {
-  "actualizado": "2026-12-31T03:59:37.589Z",
+  "actualizado": "2026-12-31T13:34:04.839Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/uif-simplifica-los-controles-antilavado-para-empresas-de-transporte-de-caudales/",
+      "sitio": "Contadores en Red",
+      "titulo": "UIF simplifica los controles antilavado para empresas de transporte de caudales",
+      "url": "https://contadoresenred.com/uif-simplifica-los-controles-antilavado-para-empresas-de-transporte-de-caudales/",
+      "detectado": "2026-12-31T13:33:57.363Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/cnv-las-tenencias-accionarias-de-directores-seran-publicas-desde-marzo-de-2027/",
+      "sitio": "Contadores en Red",
+      "titulo": "CNV: las tenencias accionarias de directores serán públicas desde marzo de 2027",
+      "url": "https://contadoresenred.com/cnv-las-tenencias-accionarias-de-directores-seran-publicas-desde-marzo-de-2027/",
+      "detectado": "2026-12-31T13:33:57.363Z"
+    },
+    {
+      "id": "contadoresenred|https://contadoresenred.com/renatre-nuevo-plan-de-facilidades-de-pago-para-2027/",
+      "sitio": "Contadores en Red",
+      "titulo": "RENATRE: nuevo plan de facilidades de pago para 2027.",
+      "url": "https://contadoresenred.com/renatre-nuevo-plan-de-facilidades-de-pago-para-2027/",
+      "detectado": "2026-12-31T13:33:57.363Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/cnv-tenencias-participaciones-accionarias-rg-1186-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "CNV: nuevo régimen de información y publicidad de tenencias accionarias desde marzo 2027",
+      "url": "https://www.ignacioonline.com.ar/cnv-tenencias-participaciones-accionarias-rg-1186-2026/",
+      "detectado": "2026-12-31T13:33:58.538Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/auh-anses-verificacion-automatica-controles-salud-febrero-2027/",
+      "sitio": "Ignacio Online",
+      "titulo": "AUH: ANSES amplía la acreditación automática de los controles de salud desde febrero de 2027",
+      "url": "https://www.ignacioonline.com.ar/auh-anses-verificacion-automatica-controles-salud-febrero-2027/",
+      "detectado": "2026-12-31T13:33:58.538Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/inacap-medida-cautelar-decreto-407-2026-contribucion-obligatoria/",
+      "sitio": "Ignacio Online",
+      "titulo": "INACAP: la Justicia amplía la medida cautelar y la contribución sigue vigente",
+      "url": "https://www.ignacioonline.com.ar/inacap-medida-cautelar-decreto-407-2026-contribucion-obligatoria/",
+      "detectado": "2026-12-31T13:33:58.538Z"
+    },
+    {
+      "id": "ignacioonline|https://www.ignacioonline.com.ar/renatre-plan-de-pagos-2027-resolucion-123-2026/",
+      "sitio": "Ignacio Online",
+      "titulo": "RENATRE: nuevo plan de pagos 2027, hasta 12 cuotas y quita de intereses",
+      "url": "https://www.ignacioonline.com.ar/renatre-plan-de-pagos-2027-resolucion-123-2026/",
+      "detectado": "2026-12-31T13:33:58.538Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/inflacion-dejo-bajar-cerro-2026-mismo-nivel-2025-20261231092040",
+      "sitio": "El Destape",
+      "titulo": "La inflación dejó de bajar y cerró 2026 al mismo nivel que 2025",
+      "url": "https://www.eldestapeweb.com/economia/inflacion-dejo-bajar-cerro-2026-mismo-nivel-2025-20261231092040",
+      "detectado": "2026-12-31T13:34:03.297Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/luz-gas-gobierno-definio-aumentos-pasara-facturas-enero-20261231090915",
+      "sitio": "El Destape",
+      "titulo": "Luz y gas: el Gobierno definió aumentos y qué pasará con las facturas en enero",
+      "url": "https://www.eldestapeweb.com/economia/luz-gas-gobierno-definio-aumentos-pasara-facturas-enero-20261231090915",
+      "detectado": "2026-12-31T13:34:03.297Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/javier-milei-avanza-tierras-ferroviarias-cordoba-bahia-blanca-profundiza-remate-bienes-publicos-20261231092524",
+      "sitio": "El Destape",
+      "titulo": "Liquidación de tierras públicas",
+      "url": "https://www.eldestapeweb.com/politica/javier-milei-avanza-tierras-ferroviarias-cordoba-bahia-blanca-profundiza-remate-bienes-publicos-20261231092524",
+      "detectado": "2026-12-31T13:34:03.297Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/edenor-fue-autorizado-gobierno-comprar-70-metrogas-20261231102935",
+      "sitio": "El Destape",
+      "titulo": "Edenor fue autorizado por el Gobierno a comprar el 70% de Metrogas",
+      "url": "https://www.eldestapeweb.com/economia/edenor-fue-autorizado-gobierno-comprar-70-metrogas-20261231102935",
+      "detectado": "2026-12-31T13:34:03.297Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/reforma-laboral-inconstitucionalidad-quita-33-actualizacion-creditos-laborales-ley-27802/",
+      "sitio": "Blog del Contador",
+      "titulo": "Reforma laboral: la Justicia declaró inconstitucional la quita del 33% en el piso de actualización de las indemnizaciones laborales",
+      "url": "https://blogdelcontador.com.ar/reforma-laboral-inconstitucionalidad-quita-33-actualizacion-creditos-laborales-ley-27802/",
+      "detectado": "2026-12-31T13:34:04.839Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/salario-minimo-enero-2027-414200-pesos-hora-prestacion-desempleo/",
+      "sitio": "Blog del Contador",
+      "titulo": "Salario mínimo de enero 2027: sube 1,92%, llega a $414.200 mensuales y actualiza los topes de la prestación por desempleo",
+      "url": "https://blogdelcontador.com.ar/salario-minimo-enero-2027-414200-pesos-hora-prestacion-desempleo/",
+      "detectado": "2026-12-31T13:34:04.839Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/impuestos-la-rioja-2027-ley-impositiva-10939-ingresos-brutos-calendario-dgip/",
+      "sitio": "Blog del Contador",
+      "titulo": "Impuestos en La Rioja: publicaron la Ley Impositiva 2027 con alícuota general del 3% en Ingresos Brutos y el calendario anual de vencimientos",
+      "url": "https://blogdelcontador.com.ar/impuestos-la-rioja-2027-ley-impositiva-10939-ingresos-brutos-calendario-dgip/",
+      "detectado": "2026-12-31T13:34:04.839Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/saldos-a-favor-ganancias-amparo-por-mora-fallo-ferrero-camara-federal/",
+      "sitio": "Blog del Contador",
+      "titulo": "Saldos a favor de Ganancias: la Justicia confirmó que el amparo por mora no procede si la devolución ya fue autorizada, pero eximió de costas al contribuyente",
+      "url": "https://blogdelcontador.com.ar/saldos-a-favor-ganancias-amparo-por-mora-fallo-ferrero-camara-federal/",
+      "detectado": "2026-12-31T13:34:04.839Z"
+    },
+    {
+      "id": "blogdelcontador|https://blogdelcontador.com.ar/paritarias-homologadas-encargados-edificios-industria-pintura-disposiciones-1266-1258/",
+      "sitio": "Blog del Contador",
+      "titulo": "Paritarias homologadas: oficializaron acuerdos salariales de encargados de edificios y de la industria de la pintura",
+      "url": "https://blogdelcontador.com.ar/paritarias-homologadas-encargados-edificios-industria-pintura-disposiciones-1266-1258/",
+      "detectado": "2026-12-31T13:34:04.839Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/areas-inundadas-litoral-aumentaron-181-frente-desidia-mileista-20261230182142",
       "sitio": "El Destape",
@@ -308,118 +420,6 @@
       "titulo": "Reforma laboral: el 1° de enero de 2027 dejan de regir los estatutos de periodistas, viajantes de comercio y peluqueros y el régimen de teletrabajo",
       "url": "https://blogdelcontador.com.ar/reforma-laboral-estatutos-periodistas-viajantes-peluqueros-teletrabajo-enero-2027/",
       "detectado": "2026-12-30T03:53:16.636Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/afa-casacion-confirmo-procesamientos-tapia-toviggino-retenciones-no-depositadas/",
-      "sitio": "Blog del Contador",
-      "titulo": "AFA: Casación confirmó los procesamientos de Claudio Tapia y Pablo Toviggino por retenciones no depositadas y la causa sigue hacia el juicio oral",
-      "url": "https://blogdelcontador.com.ar/afa-casacion-confirmo-procesamientos-tapia-toviggino-retenciones-no-depositadas/",
-      "detectado": "2026-12-30T03:53:16.636Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/ganancias-empleados-arca-controles-deducciones-siradig-rectificar-marzo-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ganancias de los empleados: ARCA refuerza los controles sobre las deducciones declaradas en el SiRADIG y los trabajadores pueden rectificarlas hasta el 31 de marzo",
-      "url": "https://blogdelcontador.com.ar/ganancias-empleados-arca-controles-deducciones-siradig-rectificar-marzo-2027/",
-      "detectado": "2026-12-30T03:53:16.636Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/microempresas-impuesto-al-cheque-pago-a-cuenta-contribuciones-vence-diciembre-2026/",
-      "sitio": "Blog del Contador",
-      "titulo": "Contribuciones patronales: el beneficio que permite a las microempresas usar el impuesto al cheque como pago a cuenta vence el 31 de diciembre y todavía no hay prórroga",
-      "url": "https://blogdelcontador.com.ar/microempresas-impuesto-al-cheque-pago-a-cuenta-contribuciones-vence-diciembre-2026/",
-      "detectado": "2026-12-30T03:53:16.636Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2652-programa-puente-al-empleo-se-extiende-su-aplicacion-hasta-el-31-12-2027.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Programa Puente al Empleo: se extiende su aplicación hasta el 31.12.2027",
-      "url": "https://jorgevega.com.ar/laboral/2652-programa-puente-al-empleo-se-extiende-su-aplicacion-hasta-el-31-12-2027.html",
-      "detectado": "2026-12-29T22:53:52.714Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/2651-educacion-privada-contribuciones-patronales-se-extiende-tratamiento-diferencial-hasta-el-31-12-2027.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Educación Privada - Contribuciones Patronales: se extiende tratamiento diferencial hasta el 31.12.2027",
-      "url": "https://jorgevega.com.ar/laboral/2651-educacion-privada-contribuciones-patronales-se-extiende-tratamiento-diferencial-hasta-el-31-12-2027.html",
-      "detectado": "2026-12-29T22:53:52.715Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/setia-escala-salarial-diciembre-2026-marzo-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "SETIA: aumento salarial y nuevas escalas de diciembre 2026 a marzo 2027",
-      "url": "https://www.ignacioonline.com.ar/setia-escala-salarial-diciembre-2026-marzo-2027/",
-      "detectado": "2026-12-29T22:53:52.958Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/miami-dubai-justicia-ordeno-inhibicion-bienes-adorni-le-prohibio-salida-pais-20261229162508",
-      "sitio": "El Destape",
-      "titulo": "Adorni no podrá pasar fin de año afuera: inhibieron sus bienes y salir del país",
-      "url": "https://www.eldestapeweb.com/politica/miami-dubai-justicia-ordeno-inhibicion-bienes-adorni-le-prohibio-salida-pais-20261229162508",
-      "detectado": "2026-12-29T22:53:56.590Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/karina-no-viajo-milei-estados-unidos-suspendio-reunion-mesa-politica-20261229150503",
-      "sitio": "El Destape",
-      "titulo": "Karina no viajó con Milei y suspendió la reunión de mesa política",
-      "url": "https://www.eldestapeweb.com/politica/karina-no-viajo-milei-estados-unidos-suspendio-reunion-mesa-politica-20261229150503",
-      "detectado": "2026-12-29T22:53:56.590Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/onu-argentina-defendio-ataque-estadounidense-cuba-habana-respaldo-montoneros-erp-20261229194407",
-      "sitio": "El Destape",
-      "titulo": "En la ONU, Argentina defendió el ataque estadounidense contra Cuba",
-      "url": "https://www.eldestapeweb.com/politica/onu-argentina-defendio-ataque-estadounidense-cuba-habana-respaldo-montoneros-erp-20261229194407",
-      "detectado": "2026-12-29T22:53:56.590Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/economia/giro-silencioso-economia-antes-vencimiento-enero-dejo-mitad-plan-deuda-20261229164322",
-      "sitio": "El Destape",
-      "titulo": "El Gobierno no logró créditos de los bancos privados ni con garantías internacionales",
-      "url": "https://www.eldestapeweb.com/economia/giro-silencioso-economia-antes-vencimiento-enero-dejo-mitad-plan-deuda-20261229164322",
-      "detectado": "2026-12-29T22:53:56.590Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/agip-caba-prorroga-transparencia-fiscal-ingresos-brutos-junio-2027/",
-      "sitio": "Blog del Contador",
-      "titulo": "Ingresos Brutos en CABA: se oficializó la prórroga hasta el 30 de junio de 2027 para informar el impuesto en los tickets",
-      "url": "https://blogdelcontador.com.ar/agip-caba-prorroga-transparencia-fiscal-ingresos-brutos-junio-2027/",
-      "detectado": "2026-12-29T22:53:57.453Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/id-fal-no-aparece-validar-arca-simplificacion-registral-que-hacer/",
-      "sitio": "Blog del Contador",
-      "titulo": "ID FAL: qué hacer si todavía no está cargado y no aparece la opción para validarlo en ARCA",
-      "url": "https://blogdelcontador.com.ar/id-fal-no-aparece-validar-arca-simplificacion-registral-que-hacer/",
-      "detectado": "2026-12-29T22:53:57.453Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/fondo-asistencia-laboral-beneficios-reduccion-contribuciones-rifl-puente-empleo-colegios/",
-      "sitio": "Blog del Contador",
-      "titulo": "Fondo de Asistencia Laboral: qué pasa con los beneficios de reducción de contribuciones y cuánto le cuesta al empleador",
-      "url": "https://blogdelcontador.com.ar/fondo-asistencia-laboral-beneficios-reduccion-contribuciones-rifl-puente-empleo-colegios/",
-      "detectado": "2026-12-29T22:53:57.453Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/ciudadania-argentina-por-inversion-establecen-los-montos-y-requisitos-para-solicitarla/",
-      "sitio": "Contadores en Red",
-      "titulo": "Ciudadanía argentina por inversión: establecen los montos y requisitos para solicitarla",
-      "url": "https://contadoresenred.com/ciudadania-argentina-por-inversion-establecen-los-montos-y-requisitos-para-solicitarla/",
-      "detectado": "2026-12-29T14:04:09.263Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/puente-al-empleo-prorrogan-hasta-fines-de-2027-los-beneficios-de-reduccion-de-contribuciones-patronales/",
-      "sitio": "Contadores en Red",
-      "titulo": "Puente al Empleo: prorrogan hasta fines de 2027 los beneficios de reducción de contribuciones patronales",
-      "url": "https://contadoresenred.com/puente-al-empleo-prorrogan-hasta-fines-de-2027-los-beneficios-de-reduccion-de-contribuciones-patronales/",
-      "detectado": "2026-12-29T14:04:09.263Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/colegios-privados-prorrogan-el-beneficio-en-las-contribuciones-patronales/",
-      "sitio": "Contadores en Red",
-      "titulo": "Colegios privados: prorrogan el beneficio en las contribuciones patronales",
-      "url": "https://contadoresenred.com/colegios-privados-prorrogan-el-beneficio-en-las-contribuciones-patronales/",
-      "detectado": "2026-12-29T14:04:09.263Z"
     }
   ]
 }
