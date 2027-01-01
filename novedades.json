@@ -1,6 +1,13 @@
 {
-  "actualizado": "2027-01-01T04:15:38.372Z",
+  "actualizado": "2027-01-01T14:01:19.525Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/alfredo-berti-revelo-operacion-macri-cuando-estaba-boca-fue-danino-20261231141200",
+      "sitio": "El Destape",
+      "titulo": "Alfredo Berti reveló una \"operación\" de Macri cuando estaba en Boca: \"Fue muy dañino\"",
+      "url": "https://www.eldestapeweb.com/centroatras/futbol/alfredo-berti-revelo-operacion-macri-cuando-estaba-boca-fue-danino-20261231141200",
+      "detectado": "2027-01-01T14:01:18.552Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/economia/confirma-indec-milei-2026-todos-perdieron-precios-millones-no-pueden-poner-plato-mesa-20270101000522",
       "sitio": "El Destape",
@@ -412,13 +419,6 @@
       "sitio": "Blog del Contador",
       "titulo": "AUH: ANSES prorrogó hasta el 31 de marzo de 2027 el plazo para presentar la Libreta y cobrar el 20% retenido",
       "url": "https://blogdelcontador.com.ar/auh-prorroga-libreta-31-marzo-2027-cobrar-20-retenido-anses-348/",
-      "detectado": "2026-12-30T13:15:58.129Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/cuentas-financieras-arca-dejo-sin-efecto-regimen-crs-fatca-2027-rg-5944/",
-      "sitio": "Blog del Contador",
-      "titulo": "Cuentas financieras: ARCA dejó sin efecto el nuevo régimen de información CRS y FATCA que iba a regir desde 2027",
-      "url": "https://blogdelcontador.com.ar/cuentas-financieras-arca-dejo-sin-efecto-regimen-crs-fatca-2027-rg-5944/",
       "detectado": "2026-12-30T13:15:58.129Z"
     }
   ]
