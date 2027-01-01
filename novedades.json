@@ -1,6 +1,41 @@
 {
-  "actualizado": "2027-01-01T14:01:19.525Z",
+  "actualizado": "2027-01-01T22:57:26.191Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/senadores-arrancan-ano-aumentazo-cuanto-cobraran-partir-enero-20270101193540",
+      "sitio": "El Destape",
+      "titulo": "El desmarque de Villarruel",
+      "url": "https://www.eldestapeweb.com/politica/senadores-arrancan-ano-aumentazo-cuanto-cobraran-partir-enero-20270101193540",
+      "detectado": "2027-01-01T22:57:25.226Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/mes-mes-cronograma-deuda-tiene-pagar-gobierno-milei-este-ano-20270101182610",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno deberá pagar en 2027 vencimientos de deuda por US$ 26.000 millones",
+      "url": "https://www.eldestapeweb.com/economia/mes-mes-cronograma-deuda-tiene-pagar-gobierno-milei-este-ano-20270101182610",
+      "detectado": "2027-01-01T22:57:25.226Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/treffinger-desobedece-milei-sera-candidato-chubut-fuera-lla-20270101185947",
+      "sitio": "El Destape",
+      "titulo": "Treffinger desobedece a los Milei y será candidato en Chubut por fuera de LLA",
+      "url": "https://www.eldestapeweb.com/politica/treffinger-desobedece-milei-sera-candidato-chubut-fuera-lla-20270101185947",
+      "detectado": "2027-01-01T22:57:25.226Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/golpe-bolsillo-aumentos-superan-inflacion-rigen-enero-20270101160939",
+      "sitio": "El Destape",
+      "titulo": "Golpe al bolsillo: los aumentos que superan la inflación y rigen desde enero",
+      "url": "https://www.eldestapeweb.com/economia/golpe-bolsillo-aumentos-superan-inflacion-rigen-enero-20270101160939",
+      "detectado": "2027-01-01T22:57:25.226Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/economia/derrumbe-textil-historica-fabrica-san-juan-cerro-casi-40-anos-actividad-20270101163908",
+      "sitio": "El Destape",
+      "titulo": "La industria sigue en caída libre",
+      "url": "https://www.eldestapeweb.com/economia/derrumbe-textil-historica-fabrica-san-juan-cerro-casi-40-anos-actividad-20270101163908",
+      "detectado": "2027-01-01T22:57:25.226Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/centroatras/futbol/alfredo-berti-revelo-operacion-macri-cuando-estaba-boca-fue-danino-20261231141200",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "León XIV pidió diálogo entre EE.UU. y Cuba y reclamó respeto por la soberanía nacional",
       "url": "https://www.eldestapeweb.com/internacionales/leon-xiv-pidio-dialogo-ee-uu-cuba-reclamo-respeto-soberania-nacional-20261230085907",
       "detectado": "2026-12-30T13:15:56.753Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/fuerte-temporal-cordoba-granizo-inundaciones-cortes-luz-20261230072621",
-      "sitio": "El Destape",
-      "titulo": "Fuerte temporal en Córdoba: granizo, inundaciones y cortes de luz",
-      "url": "https://www.eldestapeweb.com/sociedad/fuerte-temporal-cordoba-granizo-inundaciones-cortes-luz-20261230072621",
-      "detectado": "2026-12-30T13:15:56.753Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/sociedad/hallaron-cuerpo-facundo-herrera-joven-cayo-rio-lujan-20261230080002",
-      "sitio": "El Destape",
-      "titulo": "Tras un intenso rastrillaje",
-      "url": "https://www.eldestapeweb.com/sociedad/hallaron-cuerpo-facundo-herrera-joven-cayo-rio-lujan-20261230080002",
-      "detectado": "2026-12-30T13:15:56.753Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-30-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261230065947",
-      "sitio": "El Destape",
-      "titulo": "El gobierno celebró el lineamiento de Milei con Trump",
-      "url": "https://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-miercoles-30-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-20261230065947",
-      "detectado": "2026-12-30T13:15:56.753Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/politica/paritarias-estatales-ate-reclama-500-000-advierte-paro-si-no-hay-respuesta-gobierno-20261230084650",
-      "sitio": "El Destape",
-      "titulo": "Paritarias estatales: el Gobierno convocó a los gremios y ATE reclama una suma de $500.000",
-      "url": "https://www.eldestapeweb.com/politica/paritarias-estatales-ate-reclama-500-000-advierte-paro-si-no-hay-respuesta-gobierno-20261230084650",
-      "detectado": "2026-12-30T13:15:56.753Z"
-    },
-    {
-      "id": "blogdelcontador|https://blogdelcontador.com.ar/auh-prorroga-libreta-31-marzo-2027-cobrar-20-retenido-anses-348/",
-      "sitio": "Blog del Contador",
-      "titulo": "AUH: ANSES prorrogó hasta el 31 de marzo de 2027 el plazo para presentar la Libreta y cobrar el 20% retenido",
-      "url": "https://blogdelcontador.com.ar/auh-prorroga-libreta-31-marzo-2027-cobrar-20-retenido-anses-348/",
-      "detectado": "2026-12-30T13:15:58.129Z"
     }
   ]
 }
