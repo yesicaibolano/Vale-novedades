@@ -1,6 +1,41 @@
 {
-  "actualizado": "2027-01-02T03:49:54.248Z",
+  "actualizado": "2027-01-02T12:42:32.661Z",
   "items": [
+    {
+      "id": "contadoresenred|https://contadoresenred.com/caba-los-vencimientos-de-ingresos-brutos-locales-se-unifican-con-convenio-multilateral-en-2027/",
+      "sitio": "Contadores en Red",
+      "titulo": "CABA: los vencimientos de Ingresos Brutos locales se unifican con Convenio Multilateral en 2027",
+      "url": "https://contadoresenred.com/caba-los-vencimientos-de-ingresos-brutos-locales-se-unifican-con-convenio-multilateral-en-2027/",
+      "detectado": "2027-01-02T12:42:25.210Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/trump-revelo-atacaron-cupula-iran-confirmo-uso-madre-todas-bombas-20270102005504",
+      "sitio": "El Destape",
+      "titulo": "Trump confirmó el ataque a la cúpula de Irán y el uso de la \"Madre de Todas las Bombas\"",
+      "url": "https://www.eldestapeweb.com/internacionales/trump-revelo-atacaron-cupula-iran-confirmo-uso-madre-todas-bombas-20270102005504",
+      "detectado": "2027-01-02T12:42:31.340Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/gadi-eisenkot-ataques-iran-nueva-realidad-oriente-medio-20270102093542",
+      "sitio": "El Destape",
+      "titulo": "Gadi Eisenkot, tras los ataques a Irán: \"Una nueva realidad en Oriente Medio\"",
+      "url": "https://www.eldestapeweb.com/internacionales/gadi-eisenkot-ataques-iran-nueva-realidad-oriente-medio-20270102093542",
+      "detectado": "2027-01-02T12:42:31.340Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/ee-uu-reanudo-operacion-furia-epica-iran-difundio-videos-ataques-20270101235511",
+      "sitio": "El Destape",
+      "titulo": "EE.UU. reanudó la Operación Furia Épica contra Irán y difundió videos de los ataques",
+      "url": "https://www.eldestapeweb.com/internacionales/ee-uu-reanudo-operacion-furia-epica-iran-difundio-videos-ataques-20270101235511",
+      "detectado": "2027-01-02T12:42:31.340Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/madre-todas-bombas-arma-donald-trump-amenaza-iran-20270101223852",
+      "sitio": "El Destape",
+      "titulo": "Qué es la \"madre de todas las bombas\", el arma con la que que Donald Trump atacó a Irán",
+      "url": "https://www.eldestapeweb.com/internacionales/madre-todas-bombas-arma-donald-trump-amenaza-iran-20270101223852",
+      "detectado": "2027-01-02T12:42:31.340Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/tag/conflicto-en-medio-oriente",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "FAL: adecuan las tarifas sustitutivas de seis Convenios de Corresponsabilidad Gremial.",
       "url": "https://contadoresenred.com/fal-adecuan-las-tarifas-sustitutivas-de-seis-convenios-de-corresponsabilidad-gremial/",
       "detectado": "2026-12-30T13:15:51.124Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/base-imponible-sipa-enero-2027-minima-y-maxima/",
-      "sitio": "Contadores en Red",
-      "titulo": "Base Imponible SIPA Enero 2027. Mínima y máxima",
-      "url": "https://contadoresenred.com/base-imponible-sipa-enero-2027-minima-y-maxima/",
-      "detectado": "2026-12-30T13:15:51.124Z"
-    },
-    {
-      "id": "contadoresenred|https://contadoresenred.com/arca-deja-sin-efecto-el-nuevo-regimen-de-intercambio-de-informacion-financiera/",
-      "sitio": "Contadores en Red",
-      "titulo": "ARCA deja sin efecto el nuevo régimen de intercambio de información financiera",
-      "url": "https://contadoresenred.com/arca-deja-sin-efecto-el-nuevo-regimen-de-intercambio-de-informacion-financiera/",
-      "detectado": "2026-12-30T13:15:51.124Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2027-enero.html",
-      "sitio": "Jorge Vega",
-      "titulo": "ANSeS: Montos Asignaciones familiares - ENERO 2027",
-      "url": "https://jorgevega.com.ar/laboral/284-asignaciones-familiares-anses-2027-enero.html",
-      "detectado": "2026-12-30T13:15:52.144Z"
-    },
-    {
-      "id": "jorgevega|https://jorgevega.com.ar/laboral/699-jubilaciones-bases-imponibles-actualizacion-enero-2027.html",
-      "sitio": "Jorge Vega",
-      "titulo": "Jubilaciones y bases imponibles: actualización - Enero 2027",
-      "url": "https://jorgevega.com.ar/laboral/699-jubilaciones-bases-imponibles-actualizacion-enero-2027.html",
-      "detectado": "2026-12-30T13:15:52.144Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/fal-convenios-corresponsabilidad-gremial-tarifas-sustitutivas-disposicion-19-2026/",
-      "sitio": "Ignacio Online",
-      "titulo": "FAL: incorporan el Fondo de Asistencia Laboral a 6 convenios de corresponsabilidad gremial",
-      "url": "https://www.ignacioonline.com.ar/fal-convenios-corresponsabilidad-gremial-tarifas-sustitutivas-disposicion-19-2026/",
-      "detectado": "2026-12-30T13:15:52.442Z"
     }
   ]
 }
