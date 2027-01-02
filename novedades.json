@@ -1,6 +1,41 @@
 {
-  "actualizado": "2027-01-01T22:57:26.191Z",
+  "actualizado": "2027-01-02T03:49:54.248Z",
   "items": [
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/tag/conflicto-en-medio-oriente",
+      "sitio": "El Destape",
+      "titulo": "Conflicto en Medio Oriente",
+      "url": "https://www.eldestapeweb.com/tag/conflicto-en-medio-oriente",
+      "detectado": "2027-01-02T03:49:53.030Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/guerra-estados-unidos-israel-yemen-iran-vivo-utlimas-noticias-ataque-conflicto-medio-oriente-20270101201000",
+      "sitio": "El Destape",
+      "titulo": "A dos días de perder el Congreso, Trump lanzó un ataque contra Irán: la operación",
+      "url": "https://www.eldestapeweb.com/internacionales/guerra-estados-unidos-israel-yemen-iran-vivo-utlimas-noticias-ataque-conflicto-medio-oriente-20270101201000",
+      "detectado": "2027-01-02T03:49:53.031Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/internacionales/estados-unidos-ataco-iran-minuto-minuto-vivo-conflicto-medio-oriente-situacion-israel-20270101204000",
+      "sitio": "El Destape",
+      "titulo": "Trump anunció un ataque contra Irán: \"La larga espera terminó\"",
+      "url": "https://www.eldestapeweb.com/internacionales/estados-unidos-ataco-iran-minuto-minuto-vivo-conflicto-medio-oriente-situacion-israel-20270101204000",
+      "detectado": "2027-01-02T03:49:53.031Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/fuerte-recomendacion-gobierno-argentino-ataque-estados-unidos-israel-iran-20270101215718",
+      "sitio": "El Destape",
+      "titulo": "El Gobierno argentino recomendó evitar viajes a Medio Oriente",
+      "url": "https://www.eldestapeweb.com/politica/fuerte-recomendacion-gobierno-argentino-ataque-estados-unidos-israel-iran-20270101215718",
+      "detectado": "2027-01-02T03:49:53.031Z"
+    },
+    {
+      "id": "eldestape|https://www.eldestapeweb.com/politica/elecciones-2027-provincias-hundidas-libertarios-alzados-lula-unge-axel-encuesta-amargo-ano-nuevo-milei-20261231193200",
+      "sitio": "El Destape",
+      "titulo": "Provincias hundidas, libertarios alzados, Lula con Axel y la encuesta que amargó a Milei",
+      "url": "https://www.eldestapeweb.com/politica/elecciones-2027-provincias-hundidas-libertarios-alzados-lula-unge-axel-encuesta-amargo-ano-nuevo-milei-20261231193200",
+      "detectado": "2027-01-02T03:49:53.031Z"
+    },
     {
       "id": "eldestape|https://www.eldestapeweb.com/politica/senadores-arrancan-ano-aumentazo-cuanto-cobraran-partir-enero-20270101193540",
       "sitio": "El Destape",
@@ -385,41 +420,6 @@
       "titulo": "FAL: incorporan el Fondo de Asistencia Laboral a 6 convenios de corresponsabilidad gremial",
       "url": "https://www.ignacioonline.com.ar/fal-convenios-corresponsabilidad-gremial-tarifas-sustitutivas-disposicion-19-2026/",
       "detectado": "2026-12-30T13:15:52.442Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/anses-bases-imponibles-minima-y-maxima-enero-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "ANSES: bases imponibles mínima y máxima y jubilaciones de enero 2027",
-      "url": "https://www.ignacioonline.com.ar/anses-bases-imponibles-minima-y-maxima-enero-2027/",
-      "detectado": "2026-12-30T13:15:52.442Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/asignaciones-familiares-enero-2027-montos-topes-anses/",
-      "sitio": "Ignacio Online",
-      "titulo": "Asignaciones familiares enero 2027: ANSES oficializó el aumento del 1,52% y nuevos topes",
-      "url": "https://www.ignacioonline.com.ar/asignaciones-familiares-enero-2027-montos-topes-anses/",
-      "detectado": "2026-12-30T13:15:52.442Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/renatre-prestacion-desempleo-rural-enero-2027-aumento-5-por-ciento/",
-      "sitio": "Ignacio Online",
-      "titulo": "RENATRE aumenta 5% la prestación por desempleo rural desde enero de 2027",
-      "url": "https://www.ignacioonline.com.ar/renatre-prestacion-desempleo-rural-enero-2027-aumento-5-por-ciento/",
-      "detectado": "2026-12-30T13:15:52.442Z"
-    },
-    {
-      "id": "ignacioonline|https://www.ignacioonline.com.ar/auh-anses-prorroga-libreta-hasta-31-marzo-2027/",
-      "sitio": "Ignacio Online",
-      "titulo": "AUH: ANSES prorroga hasta el 31 de marzo de 2027 la presentación de la Libreta",
-      "url": "https://www.ignacioonline.com.ar/auh-anses-prorroga-libreta-hasta-31-marzo-2027/",
-      "detectado": "2026-12-30T13:15:52.442Z"
-    },
-    {
-      "id": "eldestape|https://www.eldestapeweb.com/internacionales/leon-xiv-pidio-dialogo-ee-uu-cuba-reclamo-respeto-soberania-nacional-20261230085907",
-      "sitio": "El Destape",
-      "titulo": "León XIV pidió diálogo entre EE.UU. y Cuba y reclamó respeto por la soberanía nacional",
-      "url": "https://www.eldestapeweb.com/internacionales/leon-xiv-pidio-dialogo-ee-uu-cuba-reclamo-respeto-soberania-nacional-20261230085907",
-      "detectado": "2026-12-30T13:15:56.753Z"
     }
   ]
 }
